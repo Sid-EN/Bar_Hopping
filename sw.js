@@ -1,6 +1,6 @@
 // TAIWAN BAR BIBLE — Service Worker
 // 讓網站能離線使用。改版時把 VERSION 加一，舊快取會自動清掉。
-const VERSION = 'barbible-v2';   // 改版號會清掉舊快取（v1 曾誤存 401 回應）
+const VERSION = 'barbible-v3';   // 改版號會清掉舊快取（v1 曾誤存 401 回應）
 
 // 本站自己的檔案：安裝時就全部抓下來
 const CORE = [
@@ -50,7 +50,7 @@ self.addEventListener('fetch', e => {
   if (req.headers.get('Authorization')) return;
 
   // 地圖圖磚不快取：量大又會塞爆儲存空間，離線時就讓它顯示空白
-  if (url.hostname.endsWith('basemaps.cartocdn.com')) return;
+  if (url.hostname === 'tile.openstreetmap.org') return;
 
   // 本站檔案：優先用網路（確保拿到最新資料），失敗才回快取
   if (url.origin === self.location.origin) {

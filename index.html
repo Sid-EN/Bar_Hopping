@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>台灣微醺指南 | TAIWAN BAR BIBLE</title>
-    <meta name="description" content="全台 2,002 間知名酒吧查找指南，涵蓋全部 22 縣市。可依縣市、價位、營業時間篩選，支援地圖模式與跑吧路線規劃。">
+    <meta name="description" content="全台超過 2,400 間酒吧、餐酒館與日式居酒屋的查找指南，涵蓋全部 22 縣市。可依縣市、類型、價位、營業時間篩選，支援地圖模式與跑吧路線規劃。">
     <meta name="theme-color" content="#d4af37">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -337,6 +337,8 @@
         #mapView.active { display: block; }
         #map { height: 62vh; min-height: 420px; border-radius: 14px; border: 1px solid var(--line); background: #1a1a1a; }
         .map-note { font-size: 0.8rem; color: var(--muted); margin-top: 10px; text-align: center; }
+        /* 深色主題：把 OpenStreetMap 的淺色圖磚反轉成深色，圖釘不受影響 */
+        html:not([data-theme="light"]) .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.6); }
         .leaflet-popup-content-wrapper { background: var(--card); color: var(--text); border-radius: 10px; }
         .leaflet-popup-tip { background: var(--card); }
         .leaflet-popup-content { margin: 12px 14px; font-family: inherit; }
@@ -417,7 +419,7 @@
         <div class="toolbar-btns">
             <button class="btn btn-ghost" id="locateBtn" title="用定位找出離你最近的酒吧">📍 離我最近</button>
             <button class="btn btn-ghost" id="randomBtn" title="從目前篩選結果隨機抽一間">🎲 今晚喝哪間</button>
-            <button class="btn btn-ghost" id="addBtn" title="新增一間酒吧">➕ 新增酒吧</button>
+            <button class="btn btn-ghost" id="addBtn" title="新增一間店">➕ 新增店家</button>
             <button class="btn btn-ghost" id="myListBtn">📖 我的酒單</button>
             <button class="btn btn-ghost" id="recapBtn" title="看看自己跑了多少間">📊 回顧</button>
             <button class="btn btn-ghost" id="shareBtn" title="複製目前篩選條件的連結">🔗 分享</button>
@@ -497,7 +499,12 @@
 
     <div class="tag-filters">
         <div class="tag-row">
-            <span class="tag-row-label">🍸 酒類</span>
+            <span class="tag-row-label">🏠 類型</span>
+            <div class="chips" id="categoryChips"></div>
+            <span class="tag-hint">（可複選，符合任一類）</span>
+        </div>
+        <div class="tag-row">
+            <span class="tag-row-label">🥃 酒類</span>
             <div class="chips" id="typeChips"></div>
             <span class="tag-hint">（可複選，符合任一種）</span>
         </div>
@@ -575,7 +582,7 @@
                     <span id="syncStatus" class="gh-status"></span>
                 </div>
                 <div class="gh-help">
-                    存成 repo 裡的 <code>my-list.json</code>，需要先設定好存取權杖（在「➕ 新增酒吧」裡）。<br>
+                    存成 repo 裡的 <code>my-list.json</code>，需要先設定好存取權杖（在「➕ 新增店家」裡）。<br>
                     今晚路線也會一起同步，但它每天中午 12 點會自動重設。
                 </div>
             </div>
@@ -604,7 +611,7 @@
 <div class="modal-overlay" id="formOverlay" hidden>
     <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="formTitle">
         <button class="modal-close" id="formClose" aria-label="關閉">&times;</button>
-        <h2 class="modal-title" id="formTitle">➕ 新增酒吧</h2>
+        <h2 class="modal-title" id="formTitle">➕ 新增店家</h2>
         <p class="form-intro">
             只有<b>店名</b>和<b>縣市</b>是必填，其他查得到再填就好，沒填的欄位不會顯示在卡片上。
         </p>
@@ -636,6 +643,14 @@
                         <option value="一個人">一個人</option>
                         <option value="聚會">聚會</option>
                         <option value="聚會或一個人">聚會或一個人</option>
+                    </select>
+                </label>
+                <label>店家類型
+                    <select name="category">
+                        <option value="">（依店名自動判斷）</option>
+                        <option value="酒吧">🍸 酒吧</option>
+                        <option value="餐酒館">🍽️ 餐酒館</option>
+                        <option value="居酒屋">🏮 日式居酒屋</option>
                     </select>
                 </label>
                 <label>風格
@@ -679,6 +694,13 @@
                 </label>
                 <label class="f-wide">介紹／註記
                     <textarea name="note" rows="3" placeholder="招牌調酒、氛圍、為什麼推薦…"></textarea>
+                </label>
+                <label class="f-wide">營業狀態（歇業的店標記起來就好，不必刪除）
+                    <select name="status">
+                        <option value="">正常營業</option>
+                        <option value="CLOSED_TEMPORARILY">暫停營業</option>
+                        <option value="CLOSED_PERMANENTLY">已永久歇業</option>
+                    </select>
                 </label>
                 <label class="f-check f-wide">
                     <input type="checkbox" name="special"> ⭐ 標記為私心推薦
@@ -725,7 +747,7 @@
                 <div class="gh-diag" id="ghDiag" hidden></div>
                 <div class="gh-help">
                     權杖只存在這台瀏覽器，不會上傳。共用電腦請勿儲存，用完按「清除權杖」。<br>
-                    <a href="https://github.com/Sid-EN/Bar_Hopping#-儲存並寫回-repo" target="_blank" rel="noopener">
+                    <a href="https://github.com/Sid-EN/Bar_Hopping/blob/main/docs/github-token.md" target="_blank" rel="noopener">
                         如何產生或更換權杖 →</a>
                 </div>
             </div>

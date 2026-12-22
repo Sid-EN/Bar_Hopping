@@ -7,30 +7,15 @@
  */
 const fs = require('fs');
 const path = require('path');
-const ROOT = path.join(__dirname, '..');
+const { mismatch } = require('./geo_match.js');
+const { barKey, loadBars } = require('./data_io.js');
+
 const CACHE = path.join(__dirname, 'geocode_cache.json');
 const UA = 'BarHopping-TaiwanBarBible/1.0 (https://github.com/Sid-EN/Bar_Hopping)';
 
 const BOUNDS = { latMin: 21.5, latMax: 26.5, lngMin: 118.0, lngMax: 122.2 };
 const inTaiwan = (la, ln) => la > BOUNDS.latMin && la < BOUNDS.latMax && ln > BOUNDS.lngMin && ln < BOUNDS.lngMax;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-
-// 縣市別名（台/臺 兩種寫法都要認）
-const CITY_ALIAS = {
-  '台北市': ['臺北市', '台北市'], '新北市': ['新北市'], '基隆市': ['基隆市'], '桃園市': ['桃園市'],
-  '新竹市': ['新竹市'], '新竹縣': ['新竹縣', '新竹市'], '苗栗縣': ['苗栗縣'], '台中市': ['臺中市', '台中市'],
-  '彰化縣': ['彰化縣'], '南投縣': ['南投縣'], '雲林縣': ['雲林縣'], '嘉義市': ['嘉義市'], '嘉義縣': ['嘉義縣', '嘉義市'],
-  '台南市': ['臺南市', '台南市'], '高雄市': ['高雄市'], '屏東縣': ['屏東縣'], '宜蘭縣': ['宜蘭縣'],
-  '花蓮縣': ['花蓮縣'], '台東縣': ['臺東縣', '台東縣'], '澎湖縣': ['澎湖縣'], '金門縣': ['金門縣'], '連江縣': ['連江縣']
-};
-
-// Nominatim 常把「Light House」配到花蓮的燈塔這類完全不同的地方，
-// 所以比對回傳地址裡的縣市，對不上就視為查無，寧可留空也不要標錯位置。
-function cityMatches(bar, result) {
-  if (!result || !result.matched) return false;
-  return (CITY_ALIAS[bar.city] || [bar.city]).some(a => result.matched.includes(a));
-}
-
 
 async function query(q) {
   const url = 'https://nominatim.openstreetmap.org/search?' +
@@ -72,11 +57,10 @@ function variants(bar) {
 }
 
 (async () => {
-  const src = fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8');
-  const { BARS } = new Function(src + '; return { BARS };')();
+  const { BARS } = loadBars();
   const cache = JSON.parse(fs.readFileSync(CACHE, 'utf8'));
 
-  const misses = BARS.filter(b => cache[`${b.name}|${b.city}`] === null);
+  const misses = BARS.filter(b => cache[barKey(b)] === null);
   console.log(`原本查無 ${misses.length} 間，開始重試…`);
 
   let recovered = 0, i = 0;
@@ -86,11 +70,11 @@ function variants(bar) {
     for (const q of variants(bar)) {
       try { found = await query(q); } catch (e) { /* 忽略單次失敗 */ }
       await sleep(1100);
-      if (found && !cityMatches(bar, found)) found = null;   // 縣市對不上就不採用
+      if (found && mismatch(bar, found.matched)) found = null;   // 對不上就不採用
       if (found) break;
     }
     if (found) {
-      cache[`${bar.name}|${bar.city}`] = found;
+      cache[barKey(bar)] = found;
       recovered++;
       fs.writeFileSync(CACHE, JSON.stringify(cache, null, 2));
       console.log(`[${i}/${misses.length}] ✓ ${bar.name}  ${found.lat.toFixed(4)},${found.lng.toFixed(4)}`);

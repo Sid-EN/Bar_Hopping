@@ -12,6 +12,28 @@ const REGIONS = [
 ];
 const MAX_ROUTE = 8;                       // 一晚最多排幾攤
 
+// 店家類型：可複選，符合其中任一類即列入
+const CATEGORY_TAGS = [
+    { id: '酒吧',   label: '🍸 酒吧' },
+    { id: '餐酒館', label: '🍽️ 餐酒館' },
+    { id: '居酒屋', label: '🏮 日式居酒屋' }
+];
+
+// data.js 沒寫 category 時，依店名與風格判斷。順序有意義：
+// 「居酒屋 & Bar」「串燒餐酒館」這類混合店，以日式居酒屋優先，其次餐酒館。
+const IZAKAYA_RE = /居酒|居餃屋|串燒|串場|串炸|串物|手串|燒鳥|鳥燒|酒場|炉端|爐端|立吞|立飲|おでん|關東煮|割烹|小料理|炭火燒|izakaya|yakitori|robata|sakaba/i;
+const BISTRO_RE = /餐酒|酒食|食事|小酒館|餐館|餐廳|食堂|料理|私廚|熱炒|燒烤|烤肉|牛排|拉麵|炸雞|雞翅|披薩|漢堡|義式|泰式|韓式|台菜|bistro|gastro|brasserie|restaurant|kitchen|dining|grill|pizz|burger|tapas|steak|wings/i;
+const categoryCache = new WeakMap();    // 以酒吧物件為 key，編輯後會換成新物件，自然失效
+function categoryOf(b) {
+    if (b.category) return b.category;
+    if (!categoryCache.has(b)) {
+        const text = `${b.name} ${b.style || ''}`;
+        categoryCache.set(b, IZAKAYA_RE.test(text) ? '居酒屋'
+            : BISTRO_RE.test(text) || /餐酒館/.test(b.note || '') ? '餐酒館' : '酒吧');
+    }
+    return categoryCache.get(b);
+}
+
 // 酒類標籤：可複選，符合其中任一種即列入
 const TYPE_TAGS = [
     { id: '經典', label: '經典調酒' },
@@ -32,6 +54,7 @@ const TRAIT_TAGS = [
     { id: 'mrt',     label: '🚇 近捷運站', test: b => { const s = nearestStation(b); return !!s && s.km <= STATION_NEAR_KM; } }
 ];
 
+let selectedCategories = new Set();
 let selectedTypes = new Set();
 let selectedTraits = new Set();
 
@@ -57,8 +80,29 @@ function parseDays(spec) {
 
 const toMin = (h, m) => Number(h) * 60 + Number(m);
 
+// 把一個時段併進某一天。一天可以有好幾段（午餐一段、晚上一段），
+// open / close 是當天最早開門與最晚打烊，實際判斷有沒有開要看 sessions。
+function addSession(schedule, d, open, close) {
+    const all = [...(schedule[d] ? schedule[d].sessions : []), { open, close }].sort((a, b) => a.open - b.open);
+    const sessions = [];
+    for (const s of all) {
+        const last = sessions[sessions.length - 1];
+        if (last && s.open <= last.close) last.close = Math.max(last.close, s.close);
+        else sessions.push({ ...s });
+    }
+    schedule[d] = { open: sessions[0].open, close: sessions[sessions.length - 1].close, sessions };
+}
+
+// 每次篩選都會對兩千多間店各解析好幾遍，同一個字串的結果記起來重複用
+const hoursCache = new Map();
+
 function parseHours(str) {
     if (!str) return null;
+    if (!hoursCache.has(str)) hoursCache.set(str, parseHoursText(str));
+    return hoursCache.get(str);
+}
+
+function parseHoursText(str) {
     const t = str
         .replace(/[–—〜~－]/g, '-')
         .replace(/：/g, ':')
@@ -72,12 +116,14 @@ function parseHours(str) {
 
     const segs = main.split(/[、；;]/).map(s => s.trim()).filter(Boolean);
     const schedule = {};
-    let lastOpen = null, parsedAny = false;
+    let lastOpen = null, lastDays = null, parsedAny = false;
 
     for (const seg of segs) {
         const dayMatch = seg.match(/^(?:約\s*)?((?:(?:週|周|星期|禮拜)[一二三四五六日天至到、]+)+)/);
-        const days = dayMatch ? parseDays(dayMatch[1]) : [0, 1, 2, 3, 4, 5, 6];
+        // 沒寫星期的後續時段是接著前一段講的：「週三 10:00-18:00、20:00-23:30」都是週三
+        const days = dayMatch ? parseDays(dayMatch[1]) : (lastDays || [0, 1, 2, 3, 4, 5, 6]);
         if (!days.length) continue;
+        const another = !!lastDays && days.join() === lastDays.join();
 
         const range = seg.match(/(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/);
         const onlyClose = seg.match(/至\s*(\d{1,2}):(\d{2})/);
@@ -88,7 +134,12 @@ function parseHours(str) {
 
         if (close <= open) close += 1440;              // 跨夜
         if (close === 0) close = 1440;
-        for (const d of days) schedule[d] = { open, close };
+        for (const d of days) {
+            // 同樣的日子再講一段 = 當天的第二段；換了日子 = 那幾天另有時間，蓋掉前面的
+            if (!another || !range) delete schedule[d];
+            addSession(schedule, d, open, close);
+        }
+        lastDays = days;
         parsedAny = true;
     }
     if (!parsedAny) return null;
@@ -99,9 +150,11 @@ function parseHours(str) {
         const ov = note.match(/((?:週|周|星期)?[一二三四五六日天、至到]+?)[至到]\s*(\d{1,2}):(\d{2})/);
         if (ov) {
             for (const d of parseDays(ov[1])) if (schedule[d]) {
-                let c = toMin(ov[2], ov[3]);
-                if (c <= schedule[d].open) c += 1440;
-                schedule[d] = { open: schedule[d].open, close: c };
+                const sessions = schedule[d].sessions.map(s => ({ ...s }));
+                const last = sessions[sessions.length - 1];      // 延長的是當天最後一段
+                last.close = toMin(ov[2], ov[3]);
+                if (last.close <= last.open) last.close += 1440;
+                schedule[d] = { open: sessions[0].open, close: last.close, sessions };
             }
         }
         for (const m of note.matchAll(/((?:週|周|星期)?[一二三四五六日天、至到]+?)\s*(?:公休|店休|休息|休)(?![息])/g)) {
@@ -118,22 +171,24 @@ function parseHours(str) {
 
 // 目前營業狀態：open / closed / unknown
 function openState(bar, now) {
+    // 已歇業／暫停營業的店，營業時間寫得再完整都不算有開
+    if (bar.status) return { state: 'closed' };
     const p = parseHours(bar.hours);
     if (!p) return { state: 'unknown' };
     const day = now.getDay(), mins = now.getHours() * 60 + now.getMinutes();
     // 檢查今天的場次，以及昨天跨夜延續到現在的場次
     for (const [d, offset] of [[day, 0], [(day + 6) % 7, 1440]]) {
-        const s = p.schedule[d];
-        if (!s) continue;
         const cur = mins + offset;
-        if (cur >= s.open && cur < s.close) return { state: 'open', closesIn: s.close - cur, ...p };
+        const s = p.schedule[d] && p.schedule[d].sessions.find(x => cur >= x.open && cur < x.close);
+        if (s) return { state: 'open', closesIn: s.close - cur, ...p };
     }
-    const today = p.schedule[day];
-    if (today && mins < today.open) return { state: 'closed', opensIn: today.open - mins, ...p };
+    const next = p.schedule[day] && p.schedule[day].sessions.find(x => mins < x.open);
+    if (next) return { state: 'closed', opensIn: next.open - mins, ...p };
     return { state: 'closed', ...p };
 }
 
 function openPill(bar, now) {
+    if (statusText(bar)) return `<span class="open-pill closed">⛔ ${statusText(bar)}</span>`;
     const r = openState(bar, now);
     if (r.state === 'unknown') return '<span class="open-pill unknown">❔ 時間未知</span>';
     if (r.state === 'open') {
@@ -193,7 +248,9 @@ function loadStore() {
         const raw = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
         return {
             want: raw.want || {}, visited: raw.visited || {},
-            route: Array.isArray(raw.route) ? raw.route : []
+            route: Array.isArray(raw.route) ? raw.route : [],
+            // 少了這個，每次重新整理路線都會被當成過期而清空
+            ...(typeof raw.routeAt === 'number' ? { routeAt: raw.routeAt } : {})
         };
     } catch (e) { return { want: {}, visited: {}, route: [] }; }
 }
@@ -234,7 +291,12 @@ const myNote = b => (store.visited[barKey(b)] || {}).note || '';
 const visitLog = b => (store.visited[barKey(b)] || {}).visits || [];
 const inRoute = b => store.route.includes(barKey(b));
 
-const today = () => new Date().toISOString().slice(0, 10);
+// 用當地日期。toISOString() 是 UTC，台灣早上八點前會記成前一天——
+// 偏偏跑吧打卡最常在凌晨。
+const today = () => {
+    const d = new Date();
+    return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');
+};
 
 // 「上次來是 3 個月前」這種相對時間
 function sinceText(dateStr) {
@@ -383,7 +445,7 @@ let currentCity = 'all';
 
 function renderCityNav() {
     let html = `<div class="region-row"><div class="region-label">全台</div><div class="city-tabs">` +
-        `<button class="city-tab ${currentCity === 'all' ? 'active' : ''}" data-city="all">全部酒吧<span class="cnt">${BARS.length}</span></button></div></div>`;
+        `<button class="city-tab ${currentCity === 'all' ? 'active' : ''}" data-city="all">全部店家<span class="cnt">${BARS.length}</span></button></div></div>`;
     for (const region of REGIONS) {
         const cities = region.cities.filter(c => cityCount(c) > 0);
         if (!cities.length) continue;
@@ -398,6 +460,7 @@ function renderCityNav() {
 
 function selectCity(city) {
     currentCity = city;
+    districtSelect.value = 'all';
     renderCityNav();
     updateDistrictOptions();
     renderChips();
@@ -410,22 +473,45 @@ function updateDistrictOptions() {
     for (const b of pool) if (b.district) count[b.district] = (count[b.district] || 0) + 1;
 
     // 選了單一縣市時列出該縣市「所有」行政區，沒有酒吧的也列出來（標示 0），
-    // 這樣才看得出哪一區還沒收錄。選「全部酒吧」時只列有資料的，不然清單會爆長。
-    const districts = currentCity === 'all'
-        ? Object.keys(count)
-        : (DISTRICTS[currentCity] || Object.keys(count));
-
-    districtSelect.innerHTML = '<option value="all">所有行政區</option>' +
-        districts.map(d => {
-            const n = count[d] || 0;
-            return `<option value="${d}"${n ? '' : ' disabled'}>${d}（${n}）</option>`;
+    // 這樣才看得出哪一區還沒收錄。選「全部店家」時只列有資料的，並依縣市分組。
+    const option = (value, d, n) => `<option value="${value}"${n ? '' : ' disabled'}>${d}（${n}）</option>`;
+    let html;
+    if (currentCity === 'all') {
+        // 「東區」「信義區」好幾個縣市都有，全台檢視時要分開列，不然會混成一個選項
+        html = CITY_ORDER.filter(c => cityCount(c)).map(c => {
+            const n = {};
+            for (const b of BARS) if (b.city === c && b.district) n[b.district] = (n[b.district] || 0) + 1;
+            const order = (DISTRICTS[c] || []).concat(Object.keys(n)).filter((d, i, a) => n[d] && a.indexOf(d) === i);
+            return `<optgroup label="${c}">${order.map(d => option(`${c}|${d}`, d, n[d])).join('')}</optgroup>`;
         }).join('');
+    } else {
+        html = (DISTRICTS[currentCity] || Object.keys(count)).map(d => option(d, d, count[d] || 0)).join('');
+    }
+    // 重建選項會把選擇清掉；選的區還在就留著（否則分享連結帶來的行政區一啟動就不見了）
+    const keep = districtSelect.value;
+    districtSelect.innerHTML = '<option value="all">所有行政區</option>' + html;
+    districtSelect.value = keep;
+    if (districtSelect.value !== keep) districtSelect.value = 'all';
+}
+
+// 舊的分享連結只帶行政區名（dist=信義區），全台檢視時對到第一個同名的行政區
+function setDistrict(value) {
+    districtSelect.value = value;
+    if (districtSelect.value === value) return;
+    const same = [...districtSelect.options].find(o => o.value.endsWith('|' + value));
+    districtSelect.value = same ? same.value : 'all';
 }
 
 // ===== 多選標籤 =====
 // 每個標籤都標上「在目前縣市範圍內符合的間數」，避免點了才發現是空的
 function renderChips() {
     const pool = currentCity === 'all' ? BARS : BARS.filter(b => b.city === currentCity);
+    $('categoryChips').innerHTML = CATEGORY_TAGS.map(t => {
+        const n = pool.filter(b => categoryOf(b) === t.id).length;
+        const on = selectedCategories.has(t.id);
+        return `<button class="chip ${on ? 'on' : ''}" data-chip="category" data-id="${t.id}" aria-pressed="${on}"` +
+               `${n ? '' : ' disabled style="opacity:.35;cursor:default"'}>${t.label}<span class="n">${n}</span></button>`;
+    }).join('');
     $('typeChips').innerHTML = TYPE_TAGS.map(t => {
         const n = pool.filter(b => (b.type || '').includes(t.id)).length;
         return `<button class="chip ${selectedTypes.has(t.id) ? 'on' : ''}" data-chip="type" data-id="${t.id}"` +
@@ -439,10 +525,22 @@ function renderChips() {
 }
 
 function toggleChip(kind, id) {
-    const set = kind === 'type' ? selectedTypes : selectedTraits;
+    const set = { category: selectedCategories, type: selectedTypes, trait: selectedTraits }[kind];
     set.has(id) ? set.delete(id) : set.add(id);
     renderChips();
     update();
+}
+
+// ===== 搜尋 =====
+// 全形／半形、大小寫、臺／台 視為相同；空白隔開的多個關鍵字須全部符合（「信義 爵士」）
+const searchNorm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/臺/g, '台');
+const searchCache = new WeakMap();      // 以酒吧物件為 key，編輯後會換成新物件，自然失效
+function searchText(b) {
+    if (!searchCache.has(b)) {
+        searchCache.set(b, searchNorm([b.name, normName(b.name), b.note, b.city, b.district, b.style,
+                                       b.address, ...(b.awards || [])].filter(Boolean).join(' ')));
+    }
+    return searchCache.get(b);
 }
 
 // ===== 排序 =====
@@ -472,7 +570,7 @@ function renderCard(b, now) {
     if (b.special) badges.push('<span class="special-badge">⭐ 私心推薦</span>');
     if (hasAward(b)) badges.push('<span class="award-badge">🏆 獲獎名店</span>');
 
-    const infoParts = [b.city + (b.district ? ' ' + b.district : ''), b.type, b.style].filter(Boolean);
+    const infoParts = [b.city + (b.district ? ' ' + b.district : ''), categoryOf(b), b.type, b.style].filter(Boolean);
 
     const tags = (b.purpose || '').split('或').filter(Boolean).map(t => `<span class="tag">${t.trim()}</span>`);
     const note = b.note || '';
@@ -523,7 +621,7 @@ function openDetail(id) {
     currentDetailId = id;
     const now = new Date();
 
-    const meta = [b.city + (b.district ? ' ' + b.district : ''), b.type, b.style].filter(Boolean).map(esc).join('｜');
+    const meta = [b.city + (b.district ? ' ' + b.district : ''), categoryOf(b), b.type, b.style].filter(Boolean).map(esc).join('｜');
 
     const rows = [];
     rows.push(['目前狀態', openPill(b, now)]);
@@ -652,8 +750,6 @@ function applyTheme(mode) {
     // 手機瀏覽器的網址列顏色
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', mode === 'light' ? '#f7f4ec' : '#d4af37');
-    // 地圖底圖也要跟著換
-    if (mapReady) swapTiles(mode);
 }
 
 function toggleTheme() {
@@ -786,7 +882,7 @@ function exportBackup() {
     const url = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
     const a = document.createElement('a');
     a.href = url;
-    a.download = `bar-bible-備份-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `bar-bible-備份-${today()}.json`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast('已匯出備份檔');
@@ -801,6 +897,9 @@ function importBackup(file) {
             store.want = d.want && typeof d.want === 'object' ? d.want : {};
             store.visited = d.visited && typeof d.visited === 'object' ? d.visited : {};
             store.route = Array.isArray(d.route) ? d.route.filter(k => byKey[k]) : [];
+            // 沿用備份當時的時間，才分得出是今晚的路線還是上週的
+            store.routeAt = d.routeAt || Date.parse(d._exportedAt) || Date.now();
+            pruneRoute();
             saveStore(); renderList(); update();
             toast('備份已匯入');
         } catch (e) { toast('匯入失敗：檔案格式不正確'); }
@@ -822,6 +921,10 @@ function toast(msg) {
 // 想讓它變成正式資料，用「複製 data.js 格式」把那一行貼進 repo。
 const VALID_TYPES = ['經典', '特調', '經典特調', '啤酒'];
 const VALID_PURPOSES = ['一個人', '聚會', '聚會或一個人'];
+// data.js 的欄位順序。寫回時照這個順序輸出，表單也只處理這些欄位
+const BAR_KEYS = ['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'price', 'budget',
+                  'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
+                  'awards', 'special', 'status', 'note'];
 let editingKey = null;          // 正在編輯哪一筆（null = 新增）
 let formSnapshot = '';          // 開啟當下的表單內容，用來判斷有沒有改過
 
@@ -838,7 +941,7 @@ function readForm() {
     const f = $('barForm');
     const g = n => (f.elements[n] ? String(f.elements[n].value).trim() : '');
     const b = { name: g('name'), city: g('city') };
-    for (const k of ['district', 'type', 'purpose', 'style', 'budget', 'address', 'phone', 'hours', 'note']) {
+    for (const k of ['district', 'category', 'type', 'purpose', 'style', 'budget', 'address', 'phone', 'hours', 'status', 'note']) {
         if (g(k)) b[k] = g(k);
     }
     if (g('price')) b.price = Number(g('price'));
@@ -849,6 +952,9 @@ function readForm() {
     const aw = g('awards').split('\n').map(x => x.trim()).filter(Boolean);
     if (aw.length) b.awards = aw;
     if (f.elements.special && f.elements.special.checked) b.special = true;
+    // 表單上沒有的欄位（例如 friend）原樣帶著走，不然編輯一次就不見了
+    const prev = byKey[editingKey] || {};
+    for (const k of Object.keys(prev)) if (k !== '_id' && !BAR_KEYS.includes(k)) b[k] = prev[k];
     return b;
 }
 
@@ -868,8 +974,10 @@ function validateBar(b, originalKey) {
                 : `${b.city}已經有「${dup.name}」，看起來是同一間，請確認是否重複`);
         }
     }
+    if (b.category && !CATEGORY_TAGS.some(t => t.id === b.category)) errs.push('店家類型不合法');
     if (b.type && !VALID_TYPES.includes(b.type)) errs.push('酒類不合法');
     if (b.purpose && !VALID_PURPOSES.includes(b.purpose)) errs.push('適合場合不合法');
+    if (b.status && !STATUS_TEXT[b.status]) errs.push('營業狀態不合法');
     if (b.price !== undefined && ![1, 2, 3].includes(b.price)) errs.push('價位必須是 1、2 或 3');
     if (b.rating !== undefined && (isNaN(b.rating) || b.rating < 0 || b.rating > 5)) errs.push('評分必須介於 0 到 5');
     if (b.ratingCount !== undefined && (!Number.isInteger(b.ratingCount) || b.ratingCount < 0)) errs.push('評論數必須是非負整數');
@@ -885,10 +993,8 @@ function validateBar(b, originalKey) {
 
 // 產生可以直接貼進 data.js 的一行
 function toDataJsLine(b) {
-    const ORDER = ['name', 'city', 'district', 'type', 'purpose', 'style', 'price', 'budget',
-                   'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
-                   'awards', 'special', 'note'];
-    return '  {' + ORDER.filter(k => b[k] !== undefined)
+    const extra = Object.keys(b).filter(k => k !== '_id' && !BAR_KEYS.includes(k));
+    return '  {' + BAR_KEYS.concat(extra).filter(k => b[k] !== undefined)
         .map(k => `${k}: ${JSON.stringify(b[k])}`).join(', ') + '},';
 }
 
@@ -952,7 +1058,7 @@ function openForm(bar) {
         CITY_ORDER.map(c => `<option value="${c}">${c}</option>`).join('');
 
     editingKey = bar ? barKey(bar) : null;
-    $('formTitle').textContent = bar ? '✏️ 編輯酒吧' : '➕ 新增酒吧';
+    $('formTitle').textContent = bar ? '✏️ 編輯店家' : '➕ 新增店家';
     $('formDelete').hidden = !bar;
 
     // 一律走這個函式賦值：null / undefined / NaN 都轉成空字串，
@@ -964,8 +1070,8 @@ function openForm(bar) {
     };
 
     if (bar) {
-        for (const k of ['name', 'city', 'district', 'type', 'purpose', 'style', 'budget',
-                         'address', 'phone', 'hours', 'note', 'price', 'rating', 'ratingCount', 'lat', 'lng']) {
+        for (const k of ['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'budget',
+                         'address', 'phone', 'hours', 'status', 'note', 'price', 'rating', 'ratingCount', 'lat', 'lng']) {
             setVal(k, bar[k]);
         }
         setVal('awards', Array.isArray(bar.awards) ? bar.awards.join('\n') : '');
@@ -1226,10 +1332,10 @@ async function pushToRepo() {
         const before = byKey[editingKey];
         if (before) {
             const FIELD_NAMES = {
-                district: '行政區', type: '酒類', purpose: '適合場合', style: '風格',
+                district: '行政區', category: '店家類型', type: '酒類', purpose: '適合場合', style: '風格',
                 price: '價位', budget: '人均金額', address: '地址', phone: '電話',
                 hours: '營業時間', lat: '緯度', lng: '經度', rating: '評分',
-                ratingCount: '評論數', awards: '獲獎紀錄', special: '⭐ 私心推薦', note: '介紹'
+                ratingCount: '評論數', awards: '獲獎紀錄', special: '⭐ 私心推薦', status: '營業狀態', note: '介紹'
             };
             const dropped = Object.keys(FIELD_NAMES)
                 .filter(k => before[k] !== undefined && bar[k] === undefined)
@@ -1372,7 +1478,7 @@ function personalData() {
 }
 
 async function syncUp() {
-    if (!loadGh().token) { setSyncStatus('請先在「➕ 新增酒吧」裡設定存取權杖', 'err'); return; }
+    if (!loadGh().token) { setSyncStatus('請先在「➕ 新增店家」裡設定存取權杖', 'err'); return; }
     const noteCount = Object.values(store.visited).filter(v => v && v.note).length;
     const msg = `即將把你的酒單上傳到公開的 repo：\n\n` +
         `・收藏 ${Object.keys(store.want).length} 間\n` +
@@ -1403,7 +1509,7 @@ async function syncUp() {
 }
 
 async function syncDown() {
-    if (!loadGh().token) { setSyncStatus('請先在「➕ 新增酒吧」裡設定存取權杖', 'err'); return; }
+    if (!loadGh().token) { setSyncStatus('請先在「➕ 新增店家」裡設定存取權杖', 'err'); return; }
     setSyncStatus('讀取中…');
     try {
         const file = await ghFetch(`contents/${SYNC_FILE}`);
@@ -1970,6 +2076,7 @@ function stateToUrl() {
     put('districtFilter', 'dist'); put('purposeFilter', 'purpose');
     put('priceFilter', 'price'); put('stateFilter', 'state'); put('sortFilter', 'sort');
     put('radiusFilter', 'radius'); put('atTimeFilter', 'at');
+    if (selectedCategories.size) p.set('cat', [...selectedCategories].join(','));
     if (selectedTypes.size) p.set('types', [...selectedTypes].join(','));
     if (selectedTraits.size) p.set('traits', [...selectedTraits].join(','));
     const q = $('searchInput').value.trim();
@@ -1989,9 +2096,11 @@ function applyUrlState() {
     if (p.get('city')) currentCity = p.get('city');
     updateDistrictOptions();
     const set = (id, key) => { const v = p.get(key); if (v !== null) $(id).value = v; };
-    set('districtFilter', 'dist'); set('purposeFilter', 'purpose');
+    if (p.get('dist')) setDistrict(p.get('dist'));
+    set('purposeFilter', 'purpose');
     set('priceFilter', 'price'); set('stateFilter', 'state'); set('sortFilter', 'sort');
     set('radiusFilter', 'radius'); set('atTimeFilter', 'at');
+    if (p.get('cat')) selectedCategories = new Set(p.get('cat').split(',').filter(c => CATEGORY_TAGS.some(t => t.id === c)));
     if (p.get('types')) selectedTypes = new Set(p.get('types').split(',').filter(Boolean));
     if (p.get('traits')) selectedTraits = new Set(p.get('traits').split(',').filter(Boolean));
     if (p.get('q')) $('searchInput').value = p.get('q');
@@ -2034,20 +2143,11 @@ async function share() {
 }
 
 // ===== 地圖模式 =====
-let map = null, markerLayer = null, mapReady = false, tileLayer = null;
+let map = null, markerLayer = null, mapReady = false;
 
-const TILES = {
-    dark:  'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-    light: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png'
-};
-
-function swapTiles(mode) {
-    if (!mapReady || !tileLayer) return;
-    map.removeLayer(tileLayer);
-    tileLayer = L.tileLayer(TILES[mode] || TILES.dark, {
-        attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 19
-    }).addTo(map);
-}
+// OpenStreetMap 官方圖磚，不需要金鑰。深色主題由 index.html 的 CSS 濾鏡反轉同一份圖磚，
+// 所以切換主題時不用換圖層。（原本用的 CARTO 改成要金鑰了）
+const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
 function markerColor(b) {
     if (isVisited(b)) return '#5ac77f';
@@ -2060,9 +2160,8 @@ function markerColor(b) {
 function initMap() {
     if (mapReady || typeof L === 'undefined') return;
     map = L.map('map', { scrollWheelZoom: true }).setView([23.7, 121.0], 8);
-    const mode = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
-    tileLayer = L.tileLayer(TILES[mode], {
-        attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 19
+    L.tileLayer(TILE_URL, {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19
     }).addTo(map);
     // 台北一區就上百間，沒有聚合會擠成一團；沒載到 markercluster 就退回普通圖層
     markerLayer = (typeof L.markerClusterGroup === 'function')
@@ -2250,7 +2349,7 @@ function update(resetPage = true) {
     const pr = $('priceFilter').value;
     const st = $('stateFilter').value;
     const sort = $('sortFilter').value;
-    const q = $('searchInput').value.trim().toLowerCase();
+    const words = searchNorm($('searchInput').value).split(/\s+/).filter(Boolean);
     // 指定時段：填了就用那個時間點判斷營業狀態，沒填就用現在
     const atTime = timeToDate($('atTimeFilter').value, now);
     // 距離範圍：沒定位就無從判斷，一律視為不限（提示文字會說明）
@@ -2260,8 +2359,10 @@ function update(resetPage = true) {
     const filtered = BARS.filter(b => {
         const note = b.note || '';
         const matchCity = currentCity === 'all' || b.city === currentCity;
-        const matchDistrict = d === 'all' || b.district === d;
+        const matchDistrict = d === 'all' || b.district === d || `${b.city}|${b.district}` === d;
         const matchPurpose = p === 'all' || (b.purpose || '').includes(p) || (p === '約會' && note.includes('約會'));
+        // 店家類型：選了就要是其中任一類
+        const matchCategory = !selectedCategories.size || selectedCategories.has(categoryOf(b));
         // 酒類：選了就要符合其中任一種
         const matchType = !selectedTypes.size || [...selectedTypes].some(id => (b.type || '').includes(id));
         // 亮點：選了就要全部符合
@@ -2280,9 +2381,8 @@ function update(resetPage = true) {
             (st === 'want' && isWant(b)) ||
             (st === 'visited' && isVisited(b)) ||
             (st === 'unvisited' && !isVisited(b));
-        const haystack = [b.name, note, b.city, b.district, b.style, ...(b.awards || [])].filter(Boolean).join(' ').toLowerCase();
-        const matchSearch = !q || haystack.includes(q);
-        return matchCity && matchDistrict && matchPurpose && matchType && matchTraits &&
+        const matchSearch = words.every(w => searchText(b).includes(w));
+        return matchCity && matchDistrict && matchPurpose && matchCategory && matchType && matchTraits &&
                matchPrice && matchState && matchSearch && matchTime && matchRadius;
     });
 
@@ -2292,7 +2392,7 @@ function update(resetPage = true) {
     lastFiltered = sorted;
 
     const scope = currentCity === 'all' ? '全台' : currentCity;
-    countDisplay.textContent = `${scope}｜搜尋到 ${sorted.length} 間適合的酒吧`;
+    countDisplay.textContent = `${scope}｜搜尋到 ${sorted.length} 間適合的店`;
     if (resetPage) currentPage = 1;
     paintCards(now);
 

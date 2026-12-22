@@ -6,15 +6,18 @@
  *   node tools/geocode.js            # 抓取並寫回 data.js（會沿用快取）
  *   node tools/geocode.js --dry-run  # 只抓取，不改 data.js
  *
- * 注意：Nominatim 規定每秒最多 1 次查詢，所以 222 間大約要跑 5~10 分鐘。
+ * 注意：Nominatim 規定每秒最多 1 次查詢，新增 100 間大約要跑 5~10 分鐘。
  *      結果會邊抓邊存到 tools/geocode_cache.json，中斷後重跑不會白費。
  *      OSM 在台灣的門牌覆蓋不完整，查不到的店不會亂填，就是留空。
+ *      縣市、行政區、店名或路名對不上的結果也一律不採用（見 geo_match.js）。
+ *      data.js 裡已經有座標、快取卻沒有的店（人工填的）會直接沿用，不會重查。
  */
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.join(__dirname, '..');
-const DATA_JS = path.join(ROOT, 'data.js');
+const { mismatch } = require('./geo_match.js');
+const { barKey, round6, loadBars, writeBars } = require('./data_io.js');
+
 const CACHE = path.join(__dirname, 'geocode_cache.json');
 const UA = 'BarHopping-TaiwanBarBible/1.0 (https://github.com/Sid-EN/Bar_Hopping)';
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -24,23 +27,6 @@ const BOUNDS = { latMin: 21.5, latMax: 26.5, lngMin: 118.0, lngMax: 122.2 };
 const inTaiwan = (lat, lng) => lat > BOUNDS.latMin && lat < BOUNDS.latMax && lng > BOUNDS.lngMin && lng < BOUNDS.lngMax;
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-
-// 縣市別名（台/臺 兩種寫法都要認）
-const CITY_ALIAS = {
-  '台北市': ['臺北市', '台北市'], '新北市': ['新北市'], '基隆市': ['基隆市'], '桃園市': ['桃園市'],
-  '新竹市': ['新竹市'], '新竹縣': ['新竹縣', '新竹市'], '苗栗縣': ['苗栗縣'], '台中市': ['臺中市', '台中市'],
-  '彰化縣': ['彰化縣'], '南投縣': ['南投縣'], '雲林縣': ['雲林縣'], '嘉義市': ['嘉義市'], '嘉義縣': ['嘉義縣', '嘉義市'],
-  '台南市': ['臺南市', '台南市'], '高雄市': ['高雄市'], '屏東縣': ['屏東縣'], '宜蘭縣': ['宜蘭縣'],
-  '花蓮縣': ['花蓮縣'], '台東縣': ['臺東縣', '台東縣'], '澎湖縣': ['澎湖縣'], '金門縣': ['金門縣'], '連江縣': ['連江縣']
-};
-
-// Nominatim 常把「Light House」配到花蓮的燈塔這類完全不同的地方，
-// 所以比對回傳地址裡的縣市，對不上就視為查無，寧可留空也不要標錯位置。
-function cityMatches(bar, result) {
-  if (!result || !result.matched) return false;
-  return (CITY_ALIAS[bar.city] || [bar.city]).some(a => result.matched.includes(a));
-}
-
 
 async function query(params) {
   const url = 'https://nominatim.openstreetmap.org/search?' +
@@ -74,21 +60,21 @@ function strategies(bar) {
 }
 
 (async () => {
-  const src = fs.readFileSync(DATA_JS, 'utf8');
-  const { BARS } = new Function(src + '; return { BARS };')();
+  const { src, BARS } = loadBars();
   let cache = fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, 'utf8')) : {};
 
   let hit = 0, miss = 0, cached = 0, i = 0;
   for (const bar of BARS) {
-    const key = `${bar.name}|${bar.city}`;
+    const key = barKey(bar);
     i++;
+    if (cache[key] === undefined && bar.lat !== undefined) { cached++; hit++; continue; }
     if (cache[key] !== undefined) { cached++; if (cache[key]) hit++; else miss++; continue; }
 
     let found = null;
     for (const s of strategies(bar)) {
       try { found = await query(s); } catch (e) { console.log(`\n  ${bar.name}: ${e.message}`); }
       await sleep(1100);                      // 遵守 Nominatim 每秒 1 次的規範
-      if (found && !cityMatches(bar, found)) found = null;   // 縣市對不上就不採用
+      if (found && mismatch(bar, found.matched)) found = null;   // 對不上就不採用
       if (found) break;
     }
     cache[key] = found;
@@ -100,19 +86,9 @@ function strategies(bar) {
   console.log(`\n完成：命中 ${hit}、查無 ${miss}（其中 ${cached} 筆取自快取）`);
   if (DRY_RUN) { console.log('--dry-run：未修改 data.js'); return; }
 
-  // 寫回 data.js
-  const KEY_ORDER = ['name', 'city', 'district', 'type', 'purpose', 'style', 'price', 'budget',
-                     'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
-                     'awards', 'special', 'status', 'note'];
-  const header = src.slice(0, src.indexOf('const BARS = ['));
-  const lines = [];
-  let lastCity = '';
-  for (const bar of BARS) {
-    const g = cache[`${bar.name}|${bar.city}`];
-    const b = g ? { ...bar, lat: Math.round(g.lat * 1e6) / 1e6, lng: Math.round(g.lng * 1e6) / 1e6 } : bar;
-    if (b.city !== lastCity) { lines.push('', `  // ───── ${b.city} ─────`); lastCity = b.city; }
-    lines.push('  {' + KEY_ORDER.filter(k => b[k] !== undefined).map(k => `${k}: ${JSON.stringify(b[k])}`).join(', ') + '},');
-  }
-  fs.writeFileSync(DATA_JS, header + 'const BARS = [\n' + lines.join('\n') + '\n];\n');
+  writeBars(src, BARS.map(bar => {
+    const g = cache[barKey(bar)];
+    return g ? { ...bar, lat: round6(g.lat), lng: round6(g.lng) } : bar;
+  }));
   console.log(`data.js 已更新，${hit} 間有座標`);
 })();

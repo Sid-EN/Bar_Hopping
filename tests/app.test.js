@@ -138,7 +138,8 @@ function boot(url = 'https://example.com/index.html', seed = null) {
         + ' timeToDate, nearestStation, stationText, STATION_NEAR_KM, STATION_MAX_KM,'
         + ' applySharedRoute, STATIONS,' +
         ' PAGE_SIZES, pageButtons, getPageSize: () => pageSize, getPage: () => currentPage,' +
-        ' pageCount };');
+        ' pageCount, categoryOf, CATEGORY_TAGS, getCategories: () => [...selectedCategories],' +
+        ' loadStore, today, importBackup, searchText };');
 
     const api = window.__t;
     return {
@@ -297,6 +298,16 @@ await step(async () => {
         ['16:00–24:00（不定休）', '日一二三四五六'],
         ['營業至02:00', null]
     ];
+    // 一天分兩段的店（中午、晚上各開一次），後面那段不能把前面的蓋掉
+    const sess = (str, d) => ((P(str).schedule[d] || {}).sessions || []).map(x => x.open / 60 + '-' + x.close / 60).join(' ');
+    t('沒寫星期的第二段屬於同一批日子', sess('週三四 11:30–14:00、17:30–24:00', 3) === '11.5-14 17.5-24',
+        sess('週三四 11:30–14:00、17:30–24:00', 3));
+    t('第二段不會跑到沒營業的日子', days('週三四 11:30–14:00、17:30–24:00') === '三四');
+    t('換了星期就是另一組時間', sess('週一至週日 18:00–24:00、週五六 20:00–02:00', 5) === '20-26',
+        sess('週一至週日 18:00–24:00、週五六 20:00–02:00', 5));
+    t('延長時間只延長當天最後一段', sess('11:30–14:00、18:00–24:00（週五六至02:00）', 6) === '11.5-14 18-26',
+        sess('11:30–14:00、18:00–24:00（週五六至02:00）', 6));
+
     for (const [str, exp] of cases) t(`解析「${str}」`, days(str) === exp, days(str) + ' 應為 ' + exp);
 
     const S = e.api.openState;
@@ -306,6 +317,12 @@ await step(async () => {
     t('公休日不因跨夜而營業', S({ hours: '20:00–02:00（週一休）' }, D(2, 1, 0)).state === 'closed');
     t('公休當晚為休息', S({ hours: '20:00–02:00（週一休）' }, D(1, 21, 0)).state === 'closed');
     t('白天店晚上已關', S({ hours: '11:00–18:00（週四休）' }, D(0, 19, 0)).state === 'closed');
+    const two = { hours: '11:30–14:00、18:00–24:00' };
+    t('兩段時間：中午有開', S(two, D(0, 12, 0)).state === 'open');
+    t('兩段時間：午休是關的', S(two, D(0, 15, 0)).state === 'closed');
+    t('兩段時間：午休時會說晚上幾點開', S(two, D(0, 15, 0)).opensIn === 180, S(two, D(0, 15, 0)).opensIn);
+    t('兩段時間：晚上有開', S(two, D(0, 20, 0)).state === 'open');
+    t('已歇業的店不算營業中', S({ hours: '00:00–24:00', status: 'CLOSED_PERMANENTLY' }, D(0, 20, 0)).state === 'closed');
     t('無法解析回報 unknown', S({ hours: '營業至02:00' }, D(0, 21, 0)).state === 'unknown');
 });
 
@@ -1355,6 +1372,121 @@ await step(async () => {
         opts.filter(o => o.textContent.includes('（0）')).every(o => o.disabled));
     t('有酒吧的區可以選', opts.some(o => o.value === '羅東鎮' && !o.disabled));
     e.api.selectCity('all');
+});
+
+// ---------------------------------------------------------------- 店家類型（酒吧／餐酒館／居酒屋）
+await step(async () => {
+    const e = boot();
+    await section('店家類型');
+    const T = e.api, total = T.BARS.length;
+    const chip = txt => e.qsa('#categoryChips .chip').find(c => c.textContent.includes(txt));
+    const count = id => T.BARS.filter(b => T.categoryOf(b) === id).length;
+
+    t('類型標籤 3 個', e.qsa('#categoryChips .chip').length === 3);
+    t('每間店都屬於三類之一', T.BARS.every(b => T.CATEGORY_TAGS.some(c => c.id === T.categoryOf(b))));
+    t('三類都有店', ['酒吧', '餐酒館', '居酒屋'].every(c => count(c) > 0));
+
+    t('data.js 寫的類型優先', T.categoryOf({ name: '某某串燒', category: '酒吧' }) === '酒吧');
+    t('店名判斷居酒屋', T.categoryOf({ name: '巷口居酒屋' }) === '居酒屋');
+    t('混合店以居酒屋優先', T.categoryOf({ name: '炭火串燒餐酒館' }) === '居酒屋');
+    t('店名判斷餐酒館', T.categoryOf({ name: 'Some Bistro' }) === '餐酒館');
+    t('都不像就是酒吧', T.categoryOf({ name: 'Bar Home', style: '客製調酒' }) === '酒吧');
+
+    e.click(chip('居酒屋'));
+    t('只選居酒屋', e.matched() === count('居酒屋'), e.matched() + ' vs ' + count('居酒屋'));
+    t('分享網址記住類型', decodeURIComponent(T.stateToUrl()).includes('cat=居酒屋'), T.stateToUrl());
+    e.click(chip('餐酒館'));
+    t('複選為任一類符合', e.matched() === count('居酒屋') + count('餐酒館'), e.matched());
+    const beer = T.BARS.filter(b => T.categoryOf(b) !== '酒吧' && (b.type || '').includes('啤酒')).length;
+    e.click(e.qsa('#typeChips .chip').find(c => c.textContent.includes('啤酒')));
+    t('可以再跟酒類組合', e.matched() === beer, e.matched() + ' vs ' + beer);
+    e.click(e.qsa('#typeChips .chip').find(c => c.textContent.includes('啤酒')));
+    e.click(chip('居酒屋')); e.click(chip('餐酒館'));
+    t('全部取消後回到全部', e.matched() === total && T.getCategories().length === 0);
+    t('卡片上看得到類型', /酒吧|餐酒館|居酒屋/.test(e.qsa('.bar-card')[0].textContent));
+
+    const e2 = boot('https://example.com/index.html?cat=' + encodeURIComponent('酒吧,居酒屋,亂寫'));
+    t('從網址還原類型，不認得的忽略', e2.api.getCategories().join() === '酒吧,居酒屋', e2.api.getCategories().join());
+});
+
+// ---------------------------------------------------------------- 搜尋與行政區
+await step(async () => {
+    const e = boot();
+    await section('搜尋與行政區');
+    const T = e.api;
+    const names = () => T.getFiltered().map(b => b.name);
+    const pick = T.BARS.find(b => b.city === '台北市' && b.district === '大安區' && (b.address || '').includes('段'));
+
+    await e.search('台北 大安');
+    const both = e.matched();
+    t('多個關鍵字要同時符合', both > 0 && T.getFiltered().every(b =>
+        T.searchText(b).includes('台北') && T.searchText(b).includes('大安')), both);
+    await e.search('臺北　大安');
+    t('臺／台、全形空白視為相同', e.matched() === both, e.matched() + ' vs ' + both);
+    await e.search(pick.address.replace(/^.*?區/, ''));
+    t('可以用地址搜尋', names().includes(pick.name));
+    await e.search('');
+
+    // 台北市和嘉義市、新竹市…都有同名的「東區」「中山區」，全台檢視時要分得開
+    const sel = e.$('districtFilter');
+    t('全台檢視依縣市分組', sel.querySelectorAll('optgroup').length > 1);
+    sel.value = '嘉義市|東區'; e.input(sel);
+    t('只列出那個縣市的區', e.matched() > 0 && T.getFiltered().every(b => b.city === '嘉義市' && b.district === '東區'));
+
+    const e2 = boot('https://example.com/index.html?dist=' + encodeURIComponent('信義區'));
+    t('舊的分享連結（只有區名）仍可用', e2.matched() > 0 && e2.api.getFiltered().every(b => b.district === '信義區'),
+        e2.matched());
+
+    e2.api.selectCity('嘉義市');
+    t('換縣市時行政區回到全部', e2.$('districtFilter').value === 'all');
+});
+
+// ---------------------------------------------------------------- 存檔不掉資料
+await step(async () => {
+    const e = boot();
+    await section('存檔不掉資料');
+    const T = e.api;
+
+    // 重新整理後路線要還在（曾經因為讀檔漏了建立時間，一重整就被當成過期清掉）
+    const keys = T.BARS.slice(0, 2).map(T.barKey);
+    keys.forEach(k => T.handleAction('route', k));
+    const saved = JSON.parse(e.window.localStorage.getItem('barbible.v1'));
+    const e2 = boot(undefined, saved);
+    e2.api.update();
+    t('重新整理後今晚路線還在', e2.api.store.route.join() === keys.join(), e2.api.store.route.join());
+
+    // 匯入備份也一樣
+    const e3 = boot();
+    const blob = new e3.window.Blob([JSON.stringify({ ...saved, _exportedAt: new Date().toISOString() })]);
+    e3.api.importBackup(blob);
+    await new Promise(r => setTimeout(r, 100));
+    t('匯入備份後路線還在', e3.api.store.route.join() === keys.join(), e3.api.store.route.join());
+
+    // 編輯時，表單上沒有的欄位不能不見
+    const b0 = { ...T.BARS[0], status: 'CLOSED_TEMPORARILY', category: '餐酒館', friend: true };
+    T.applyLocalChange(b0, T.barKey(T.BARS[0]));
+    T.openForm(T.BARS.find(b => T.barKey(b) === T.barKey(b0)));
+    const out = T.readForm();
+    t('編輯時營業狀態不變', out.status === 'CLOSED_TEMPORARILY', out.status);
+    t('編輯時類型不變', out.category === '餐酒館', out.category);
+    t('表單沒有的欄位也保留', out.friend === true && /friend: true/.test(T.toDataJsLine(out)));
+    T.closeForm(true);
+
+    // 日期用當地時間：台灣早上八點前，用 UTC 會記成前一天
+    const n = new Date(), pad = x => String(x).padStart(2, '0');
+    t('今天是當地日期', T.today() === `${n.getFullYear()}-${pad(n.getMonth() + 1)}-${pad(n.getDate())}`, T.today());
+});
+
+// ---------------------------------------------------------------- 座標比對
+await step(async () => {
+    await section('座標比對');
+    const { mismatch } = require('../tools/geo_match.js');
+    const bar = { name: 'Kitty Taipei', city: '台北市', district: '大安區', address: '台北市大安區忠孝東路四段223巷10弄5號1樓' };
+    t('路名對得上就採用', mismatch(bar, '忠孝東路四段223巷, 車層里, 大安區, 臺北市, 10690, 臺灣') === null);
+    t('隔壁區的同名路不採用', mismatch(bar, '忠孝東路四段, 信義區, 臺北市, 臺灣') === '行政區不符');
+    t('店名只是剛好有相同的字不採用', mismatch(bar, 'Hello Kitty Sweets Restaurant, 大安路一段, 大安區, 臺北市, 臺灣') === '路名不符');
+    t('別的縣市不採用', mismatch(bar, 'Kitty Taipei, 花蓮市, 花蓮縣, 臺灣') === '縣市不符');
+    t('沒有地址但店名吻合可採用', mismatch({ name: 'BAR 小谷', city: '台北市' }, '小谷, 中山區, 臺北市, 臺灣') === null);
 });
 
 // ------------------------------------------------------------------ 記憶體守門

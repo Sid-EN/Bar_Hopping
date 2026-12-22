@@ -23,7 +23,9 @@ t('CORE 檔案都存在', core.every(u => fs.existsSync(path.join(ROOT, u.replac
 t('有 install 事件', sw.includes("addEventListener('install'"));
 t('有 activate 清舊快取', sw.includes("addEventListener('activate'") && sw.includes('caches.delete'));
 t('有 fetch 攔截', sw.includes("addEventListener('fetch'"));
-t('地圖圖磚不快取', sw.includes('basemaps.cartocdn.com') && sw.includes('return;'));
+// app.js 換底圖時 sw.js 也要跟著換，不然圖磚會把快取塞爆
+const tileHost = (fs.readFileSync(ROOT + '/app.js', 'utf8').match(/TILE_URL = 'https:\/\/([^/]+)/) || [])[1];
+t('地圖圖磚不快取', !!tileHost && sw.includes(`url.hostname === '${tileHost}') return;`), tileHost);
 t('本站資源走 network-first', sw.indexOf('fetch(req)') < sw.indexOf('caches.match(req)'));
 
 console.log('=== index.html PWA 標頭 ===');

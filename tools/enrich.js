@@ -5,21 +5,24 @@
  * 用法：
  *   GOOGLE_MAPS_API_KEY=你的key node tools/enrich.js --dry-run   # 只抓取並產生報告，不改 data.js
  *   GOOGLE_MAPS_API_KEY=你的key node tools/enrich.js             # 抓取並寫回 data.js
+ *   （加 --limit=200 可指定這次最多查幾間，預設 500；查過的會存快取，下次接著查）
  *   node tools/enrich.js --from-cache                            # 用既有快取重新產生 data.js（不呼叫 API）
  *
  * 說明：
  *   - 抓回來的原始結果會存在 tools/places_cache.json，重跑預設會沿用快取（省 API 費用）；
- *     要強制重抓某些店，刪掉快取中對應的項目，或加 --refresh 全部重抓。
+ *     要強制重抓某些店，刪掉快取中對應的項目，或加 --refresh 重抓超過 30 天的。
  *   - Google 資料視為權威來源，會覆蓋 address / phone / hours / rating / ratingCount / price / location。
- *   - 你自己整理的欄位（note、awards、special、style、type、purpose、budget）一律保留不動。
+ *   - 你自己整理的欄位（note、awards、special、style、category、type、purpose、budget）一律保留不動。
  *   - 查無結果或已歇業的店家不會被自動刪除，只會列在報告裡讓你人工判斷。
  */
 
 const fs = require('fs');
 const path = require('path');
 
+const { isSamePlace, norm: normAddr } = require('./geo_match.js');
+const { barKey, round6, loadBars, writeBars } = require('./data_io.js');
+
 const ROOT = path.join(__dirname, '..');
-const DATA_JS = path.join(ROOT, 'data.js');
 const CACHE = path.join(__dirname, 'places_cache.json');
 const REPORT = path.join(__dirname, 'enrich_report.md');
 
@@ -32,9 +35,13 @@ const KEY_FILE = path.join(__dirname, '.api_key');
 const API_KEY = process.env.GOOGLE_MAPS_API_KEY ||
   (fs.existsSync(KEY_FILE) ? fs.readFileSync(KEY_FILE, 'utf8').trim() : '');
 
-// 硬性上限：這個專案只有 222 間店，正常情況一間最多查一次。
-// 設定上限後，就算程式哪裡寫錯進了迴圈，也不可能把免費額度打爆。
-const MAX_REQUESTS = 260;
+// 每次執行最多送出幾次查詢。店家已經超過 2,000 間，一次全查可能超過 Google 的
+// 每月免費額度，所以分批跑：到上限就停，剩下的下次接著查（查過的都在快取裡）。
+const LIMIT_ARG = args.find(a => a.startsWith('--limit='));
+const MAX_REQUESTS = LIMIT_ARG ? Number(LIMIT_ARG.split('=')[1]) : 500;
+// --refresh 只重抓 30 天內沒抓過的，這樣分批執行時才會往下輪，不會每次都重抓前 500 間
+const FRESH_MS = 30 * 24 * 3600 * 1000;
+const isCached = p => p !== undefined && !(REFRESH && !(p && Date.now() - Date.parse(p._at) < FRESH_MS));
 let requestCount = 0;
 
 const ENDPOINT = 'https://places.googleapis.com/v1/places:searchText';
@@ -50,18 +57,9 @@ const PRICE_MAP = {
   PRICE_LEVEL_EXPENSIVE: 3, PRICE_LEVEL_VERY_EXPENSIVE: 3
 };
 
-// ---------- 讀取現有資料 ----------
-function loadData() {
-  const src = fs.readFileSync(DATA_JS, 'utf8');
-  const { BARS } = new Function(src + '; return { BARS };')();
-  return { src, BARS };
-}
-
 // ---------- 呼叫 Places API ----------
 async function searchPlace(bar) {
-  if (++requestCount > MAX_REQUESTS) {
-    throw new Error(`已達安全上限 ${MAX_REQUESTS} 次查詢，主動中止以免超出免費額度`);
-  }
+  requestCount++;
   const textQuery = `${bar.name} ${bar.city}${bar.district || ''} 酒吧`;
   const res = await fetch(ENDPOINT, {
     method: 'POST',
@@ -94,8 +92,6 @@ function mergePlace(bar, place) {
   return out;
 }
 
-const round6 = n => Math.round(n * 1e6) / 1e6;
-
 // 「星期一: 20:00 – 02:00」×7 → 壓成精簡字串，連續同時段的日子會合併
 function compactHours(days) {
   const parsed = days.map(d => {
@@ -114,25 +110,10 @@ function compactHours(days) {
   }).join('；').replace(/\s+/g, ' ');
 }
 
-// ---------- 產生 data.js ----------
-function writeDataJs(src, bars) {
-  const KEY_ORDER = ['name', 'city', 'district', 'type', 'purpose', 'style', 'price', 'budget',
-                     'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
-                     'awards', 'special', 'status', 'note'];
-  const header = src.slice(0, src.indexOf('const BARS = ['));
-  const fmt = b => '  {' + KEY_ORDER.filter(k => b[k] !== undefined).map(k => `${k}: ${JSON.stringify(b[k])}`).join(', ') + '},';
-  const lines = [];
-  let lastCity = '';
-  for (const b of bars) {
-    if (b.city !== lastCity) { lines.push('', `  // ───── ${b.city} ─────`); lastCity = b.city; }
-    lines.push(fmt(b));
-  }
-  fs.writeFileSync(DATA_JS, header + 'const BARS = [\n' + lines.join('\n') + '\n];\n');
-}
-
 // ---------- 主流程 ----------
 (async () => {
-  const { src, BARS } = loadData();
+  if (!(MAX_REQUESTS > 0)) { console.error('--limit 須為正整數'); process.exit(1); }
+  const { src, BARS } = loadBars();
   let cache = fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, 'utf8')) : {};
 
   if (!FROM_CACHE) {
@@ -143,23 +124,29 @@ function writeDataJs(src, bars) {
       console.error('或用 node tools/enrich.js --from-cache 以既有快取重建 data.js（不需金鑰）');
       process.exit(1);
     }
-    const todo = BARS.filter(b => cache[`${b.name}|${b.city}`] === undefined || REFRESH).length;
-    console.log(`本次預計查詢 ${todo} 間（其餘取自快取），安全上限 ${MAX_REQUESTS} 次。`);
-    if (todo > MAX_REQUESTS) { console.error('超過安全上限，已中止。'); process.exit(1); }
-    let done = 0, hit = 0, miss = 0;
+    const todo = BARS.filter(b => !isCached(cache[barKey(b)])).length;
+    console.log(`還有 ${todo} 間待查（其餘取自快取），這次最多查 ${MAX_REQUESTS} 間。`);
+    let done = 0, hit = 0, miss = 0, failed = 0;
     for (const bar of BARS) {
-      const key = `${bar.name}|${bar.city}`;
+      const key = barKey(bar);
       done++;
-      if (cache[key] !== undefined && !REFRESH) { process.stdout.write(`\r[${done}/${BARS.length}] 快取 ${bar.name}`.padEnd(70)); continue; }
+      if (isCached(cache[key])) { process.stdout.write(`\r[${done}/${BARS.length}] 快取 ${bar.name}`.padEnd(70)); continue; }
+      if (requestCount >= MAX_REQUESTS) {
+        console.log(`\n已達這次的上限 ${MAX_REQUESTS} 次，其餘下次再查（或用 --limit=N 調整）。`);
+        break;
+      }
       try {
         const place = await searchPlace(bar);
-        cache[key] = place;
+        cache[key] = place && { ...place, _at: new Date().toISOString() };
         place ? hit++ : miss++;
         process.stdout.write(`\r[${done}/${BARS.length}] ${place ? '✓' : '✗'} ${bar.name}`.padEnd(70));
       } catch (e) {
+        // 網路或金鑰出錯不等於「查無此店」，不寫進快取，下次才會再查
         console.error(`\n  ${bar.name} 查詢失敗：${e.message}`);
-        cache[key] = null; miss++;
+        if (++failed >= 5) { console.error('連續失敗太多次，先停下來。'); break; }
+        continue;
       }
+      failed = 0;
       fs.writeFileSync(CACHE, JSON.stringify(cache, null, 2));   // 邊抓邊存，中斷也不會白跑
       await new Promise(r => setTimeout(r, 120));                 // 放慢一點，避免觸發速率限制
     }
@@ -169,13 +156,15 @@ function writeDataJs(src, bars) {
   // 合併 + 產生報告
   const merged = [], notFound = [], closed = [], nameMismatch = [], stillMissing = [];
   for (const bar of BARS) {
-    const place = cache[`${bar.name}|${bar.city}`];
+    const place = cache[barKey(bar)];
     if (place === undefined) { merged.push(bar); continue; }
     if (place === null) { notFound.push(bar); merged.push(bar); continue; }
     const gName = (place.displayName && place.displayName.text) || '';
-    const norm = s => s.toLowerCase().replace(/[\s'’．.·、｜|-]/g, '');
-    if (gName && !norm(gName).includes(norm(bar.name).slice(0, 4)) && !norm(bar.name).includes(norm(gName).slice(0, 4))) {
+    // 店名或縣市對不起來就只列進報告，不併入，免得把別家店的地址蓋過來
+    if (!isSamePlace(bar.name, gName) || !normAddr(place.formattedAddress).includes(bar.city)) {
       nameMismatch.push({ bar, gName, addr: place.formattedAddress, url: place.googleMapsUri });
+      merged.push(bar);
+      continue;
     }
     const m = mergePlace(bar, place);
     if (m.status) closed.push({ bar, status: m.status });
@@ -205,7 +194,7 @@ ${notFound.length ? notFound.map(b => `- ${b.name}（${b.city}${b.district || ''
 ### 已歇業或暫停營業（${closed.length} 間）
 ${closed.length ? closed.map(c => `- ${c.bar.name}（${c.bar.city}）→ ${c.status}`).join('\n') : '（無）'}
 
-### 店名對不太起來，可能配錯店（${nameMismatch.length} 間）
+### 店名或縣市對不起來，未併入（${nameMismatch.length} 間）
 ${nameMismatch.length ? nameMismatch.map(x => `- 清單「${x.bar.name}」 → Google「${x.gName}」\n  ${x.addr || ''} ${x.url || ''}`).join('\n') : '（無）'}
 
 ### 補完後仍有欄位缺漏（${stillMissing.length} 間）
@@ -216,6 +205,6 @@ ${stillMissing.length ? stillMissing.map(b => `- ${b.name}：缺 ${['address', '
   console.log(`  查無商家 ${notFound.length}｜已歇業 ${closed.length}｜疑似配錯 ${nameMismatch.length}｜仍有缺漏 ${stillMissing.length}`);
 
   if (DRY_RUN) { console.log('\n--dry-run：未修改 data.js'); return; }
-  writeDataJs(src, merged);
+  writeBars(src, merged);
   console.log(`data.js 已更新（${n} 間）`);
 })();

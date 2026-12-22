@@ -19,10 +19,11 @@ const parseHours = new Function(
 const CITIES = ['台北市', '新北市', '基隆市', '桃園市', '新竹市', '新竹縣', '苗栗縣', '台中市',
                 '彰化縣', '南投縣', '雲林縣', '嘉義市', '嘉義縣', '台南市', '高雄市', '屏東縣',
                 '宜蘭縣', '花蓮縣', '台東縣', '澎湖縣', '金門縣', '連江縣'];
+const CATEGORIES = ['酒吧', '餐酒館', '居酒屋'];
 const TYPES = ['經典', '特調', '經典特調', '啤酒'];
 const PURPOSES = ['一個人', '聚會', '聚會或一個人'];
 const STATUSES = ['CLOSED_PERMANENTLY', 'CLOSED_TEMPORARILY'];
-const KNOWN_KEYS = new Set(['name', 'city', 'district', 'type', 'purpose', 'style', 'price', 'budget',
+const KNOWN_KEYS = new Set(['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'price', 'budget',
                             'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
                             'awards', 'special', 'status', 'note', 'friend', '_id']);
 
@@ -49,6 +50,7 @@ BARS.forEach((b, i) => {
         errors.push(`${at}：與第 ${seenNorm.get(nkey) + 1} 筆「${BARS[seenNorm.get(nkey)].name}」看起來是同一間`);
     } else if (!seenNorm.has(nkey)) seenNorm.set(nkey, i);
 
+    if (b.category !== undefined && !CATEGORIES.includes(b.category)) errors.push(`${at}：category「${b.category}」不合法，須為 ${CATEGORIES.join('/')}`);
     if (b.type !== undefined && !TYPES.includes(b.type)) errors.push(`${at}：type「${b.type}」不合法，須為 ${TYPES.join('/')}`);
     if (b.purpose !== undefined && !PURPOSES.includes(b.purpose)) errors.push(`${at}：purpose「${b.purpose}」不合法`);
     if (b.price !== undefined && ![1, 2, 3].includes(b.price)) errors.push(`${at}：price 須為 1、2 或 3`);
@@ -103,12 +105,22 @@ BARS.forEach((b, i) => {
     }
 });
 
+// 座標若是從 Nominatim 抓來的，回傳地點要跟這間店對得上（人工填的座標沒有快取紀錄，不檢查）
+const { mismatch } = require('../tools/geo_match.js');
+const geoCache = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', 'geocode_cache.json'), 'utf8'));
+BARS.forEach((b, i) => {
+    const g = geoCache[`${b.name}|${b.city}`];
+    if (!g || b.lat === undefined || Math.abs(g.lat - b.lat) > 1e-5 || Math.abs(g.lng - b.lng) > 1e-5) return;
+    const reason = mismatch(b, g.matched);
+    if (reason) warnings.push(`第 ${i + 1} 筆「${b.name}」的座標可能配錯（${reason}），可執行 node tools/geocode_verify.js 清掉`);
+});
+
 // PRICE_TIERS 檢查
 for (const t of [1, 2, 3]) {
     if (!PRICE_TIERS[t] || !PRICE_TIERS[t].range) errors.push(`PRICE_TIERS 缺少第 ${t} 級的 range`);
 }
 
-console.log(`檢查 ${BARS.length} 間酒吧、${new Set(BARS.map(b => b.city)).size} 個縣市`);
+console.log(`檢查 ${BARS.length} 間店、${new Set(BARS.map(b => b.city)).size} 個縣市`);
 if (warnings.length) {
     console.log(`\n⚠️  ${warnings.length} 個提醒：`);
     warnings.forEach(w => console.log('   ' + w));
