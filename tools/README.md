@@ -41,7 +41,7 @@ Nominatim 查店名常會配到別的地方（Kitty Taipei → Hello Kitty 餐�
 [定價表](https://developers.google.com/maps/billing-and-pricing/pricing)屬於 Text Search Enterprise 以上的等級，
 每月免費 1,000 次，超過後每 1,000 次 35 美元起（2026-12 查詢，以官方頁面為準）。
 
-店家已經超過 2,400 間，**一次全查會超過免費額度**，所以工具會分批：
+店家已經超過 4,400 間，**一次全查會超過免費額度**，所以工具會分批：
 每次最多查 500 間，查過的存在快取，下次接著查。每月跑兩次以內就不會超過免費額度。
 
 ### 使用
