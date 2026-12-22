@@ -1,6 +1,6 @@
 # 待補欄位檢查表
 
-產生時間：2026/9/1 下午5:23:45
+產生時間：2026/12/22 下午4:52:04
 
 補資料的方式：點店名開 Google 地圖 → 抄下需要的欄位 → 回 `data.js` 找到該行加上去。
 格式範例（欄位順序不拘，沒查到的就不要加）：
@@ -22,29 +22,29 @@
 
 | 縣市 | 總數 | 缺評分 | 缺價位 | 缺地址 | 缺時間 | 缺電話 |
 |---|---|---|---|---|---|---|
-| 台北市 | 124 | 123 | 116 | 118 | 118 | 120 |
-| 新北市 | 18 | 18 | 6 | 6 | 16 | 7 |
-| 基隆市 | 9 | 9 | 2 | 0 | 0 | 5 |
-| 桃園市 | 15 | 14 | 1 | 0 | 0 | 7 |
-| 新竹市 | 6 | 5 | 0 | 0 | 0 | 0 |
-| 新竹縣 | 3 | 3 | 0 | 0 | 0 | 0 |
-| 苗栗縣 | 4 | 4 | 0 | 1 | 0 | 1 |
-| 台中市 | 19 | 19 | 0 | 1 | 1 | 15 |
-| 彰化縣 | 4 | 4 | 0 | 1 | 1 | 1 |
-| 南投縣 | 3 | 3 | 0 | 0 | 1 | 1 |
-| 雲林縣 | 2 | 2 | 0 | 0 | 0 | 0 |
-| 嘉義市 | 13 | 13 | 0 | 7 | 7 | 11 |
-| 嘉義縣 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 台南市 | 18 | 17 | 0 | 2 | 5 | 5 |
-| 高雄市 | 19 | 12 | 0 | 1 | 1 | 2 |
-| 屏東縣 | 5 | 5 | 0 | 0 | 0 | 1 |
-| 宜蘭縣 | 6 | 5 | 0 | 0 | 1 | 1 |
-| 花蓮縣 | 10 | 9 | 5 | 0 | 0 | 3 |
-| 台東縣 | 15 | 14 | 5 | 0 | 0 | 13 |
-| 澎湖縣 | 7 | 7 | 1 | 0 | 0 | 4 |
-| 金門縣 | 5 | 5 | 4 | 0 | 0 | 1 |
-| 連江縣 | 2 | 2 | 0 | 0 | 1 | 1 |
-| **全台** | **308** | **294** | **140** | **137** | **152** | **199** |
+| 台北市 | 703 | 700 | 691 | 86 | 161 | 641 |
+| 新北市 | 258 | 258 | 246 | 4 | 52 | 245 |
+| 基隆市 | 39 | 39 | 32 | 0 | 18 | 35 |
+| 桃園市 | 125 | 124 | 111 | 1 | 60 | 115 |
+| 新竹市 | 63 | 62 | 57 | 0 | 27 | 55 |
+| 新竹縣 | 33 | 33 | 30 | 0 | 14 | 27 |
+| 苗栗縣 | 27 | 27 | 23 | 0 | 13 | 24 |
+| 台中市 | 275 | 275 | 254 | 1 | 45 | 243 |
+| 彰化縣 | 51 | 51 | 47 | 1 | 36 | 48 |
+| 南投縣 | 26 | 26 | 24 | 1 | 14 | 22 |
+| 雲林縣 | 34 | 34 | 32 | 0 | 5 | 15 |
+| 嘉義市 | 63 | 63 | 51 | 4 | 36 | 60 |
+| 嘉義縣 | 8 | 8 | 6 | 1 | 7 | 7 |
+| 台南市 | 203 | 202 | 184 | 1 | 43 | 185 |
+| 高雄市 | 295 | 288 | 275 | 0 | 48 | 274 |
+| 屏東縣 | 95 | 95 | 88 | 0 | 58 | 86 |
+| 宜蘭縣 | 57 | 56 | 51 | 1 | 34 | 51 |
+| 花蓮縣 | 57 | 56 | 52 | 1 | 38 | 50 |
+| 台東縣 | 47 | 46 | 37 | 1 | 25 | 45 |
+| 澎湖縣 | 23 | 23 | 17 | 2 | 13 | 17 |
+| 金門縣 | 8 | 8 | 7 | 0 | 3 | 4 |
+| 連江縣 | 5 | 5 | 3 | 0 | 3 | 3 |
+| **全台** | **2495** | **2479** | **2318** | **105** | **753** | **2252** |
 
 ---
 
@@ -52,61 +52,57 @@
 
 只列出有缺欄位的店家。已經齊全的不會出現在這裡。
 
-### 台北市（123 間待補）
+### 台北市（702 間待補）
 
 - [ ] [隧道](https://www.google.com/maps/search/?api=1&query=%E9%9A%A7%E9%81%93%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80) · 內湖區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [小後苑 大直](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%BE%8C%E8%8B%91%20%E5%A4%A7%E7%9B%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [如詩](https://www.google.com/maps/search/?api=1&query=%E5%A6%82%E8%A9%A9%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [BAR DI](https://www.google.com/maps/search/?api=1&query=BAR%20DI%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [INGE'S Bar & Grill](https://www.google.com/maps/search/?api=1&query=INGE'S%20Bar%20%26%20Grill%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [the Weekend Nights](https://www.google.com/maps/search/?api=1&query=the%20Weekend%20Nights%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80) · 內湖區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Art bar 藝術家的酒吧](https://www.google.com/maps/search/?api=1&query=Art%20bar%20%E8%97%9D%E8%A1%93%E5%AE%B6%E7%9A%84%E9%85%92%E5%90%A7%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80) · 北投區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [酉茶提案](https://www.google.com/maps/search/?api=1&query=%E9%85%89%E8%8C%B6%E6%8F%90%E6%A1%88%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80) · 士林區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Bar DAD](https://www.google.com/maps/search/?api=1&query=Bar%20DAD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80) · 士林區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [wake up bar](https://www.google.com/maps/search/?api=1&query=wake%20up%20bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80) · 士林區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Dobar](https://www.google.com/maps/search/?api=1&query=Dobar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80) · 士林區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [酉茶提案](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E5%85%AD%E6%AE%B511%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Bar DAD](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%94%E6%AE%B5505%E5%B7%B724%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [wake up bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%AE%89%E5%B9%B3%E8%A1%975%E5%B7%B711%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Dobar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B21%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
 - [ ] [Ole Rum Bar 2F](https://www.google.com/maps/search/?api=1&query=Ole%20Rum%20Bar%202F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80) · 士林區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [覓到by bar mood](https://www.google.com/maps/search/?api=1&query=%E8%A6%93%E5%88%B0by%20bar%20mood%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [綠門老酒吧](https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E9%96%80%E8%80%81%E9%85%92%E5%90%A7%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Outlander](https://www.google.com/maps/search/?api=1&query=Bar%20Outlander%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar ansleep Taipei](https://www.google.com/maps/search/?api=1&query=Bar%20ansleep%20Taipei%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [BAR 忠](https://www.google.com/maps/search/?api=1&query=BAR%20%E5%BF%A0%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [BAR 忠](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF%E4%B8%89%E6%AE%B518%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
 - [ ] [心白](https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E7%99%BD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Light House](https://www.google.com/maps/search/?api=1&query=Light%20House%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [奏 ZOU Listening Bar](https://www.google.com/maps/search/?api=1&query=%E5%A5%8F%20ZOU%20Listening%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [小小間酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B0%8F%E9%96%93%E9%85%92%E5%90%A7%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [小小間酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5278%E8%99%9F2%E6%A8%93) · 大同區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [Como Tú](https://www.google.com/maps/search/?api=1&query=Como%20T%C3%BA%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [ASABAN](https://www.google.com/maps/search/?api=1&query=ASABAN%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [小城外](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%9F%8E%E5%A4%96%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [蟬 Bar](https://www.google.com/maps/search/?api=1&query=%E8%9F%AC%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [玉露](https://www.google.com/maps/search/?api=1&query=%E7%8E%89%E9%9C%B2%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [BarWay](https://www.google.com/maps/search/?api=1&query=BarWay%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Wang Tea Taipei 有記名茶](https://www.google.com/maps/search/?api=1&query=Wang%20Tea%20Taipei%20%E6%9C%89%E8%A8%98%E5%90%8D%E8%8C%B6%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [同位素](https://www.google.com/maps/search/?api=1&query=%E5%90%8C%E4%BD%8D%E7%B4%A0%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bitter Burro Cocktail Bar](https://www.google.com/maps/search/?api=1&query=Bitter%20Burro%20Cocktail%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Tik & Sip Wine Bar](https://www.google.com/maps/search/?api=1&query=Tik%20%26%20Sip%20Wine%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80) · 萬華區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [桃花源](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E8%8A%B1%E6%BA%90%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80) · 中正區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [萬華世界下午酒場](https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E8%8F%AF%E4%B8%96%E7%95%8C%E4%B8%8B%E5%8D%88%E9%85%92%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80) · 萬華區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [DUO Taipei](https://www.google.com/maps/search/?api=1&query=DUO%20Taipei%20%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80) · 萬華區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [老吧 Bar](https://www.google.com/maps/search/?api=1&query=%E8%80%81%E5%90%A7%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Book ing](https://www.google.com/maps/search/?api=1&query=Book%20ing%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80) · 大同區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Book ing](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF78%E8%99%9F2%E6%A8%93%E4%B9%8B4) · 大同區 — 缺 **評分、價位**
 - [ ] [Bar Soft Cure](https://www.google.com/maps/search/?api=1&query=Bar%20Soft%20Cure%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Turning Point](https://www.google.com/maps/search/?api=1&query=Bar%20Turning%20Point%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Mini Base 小喬室](https://www.google.com/maps/search/?api=1&query=Mini%20Base%20%E5%B0%8F%E5%96%AC%E5%AE%A4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [澤山](https://www.google.com/maps/search/?api=1&query=%E6%BE%A4%E5%B1%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [MUD Bar](https://www.google.com/maps/search/?api=1&query=MUD%20Bar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [MUD Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B557%E4%B9%8B1%E8%99%9FB1) · 中山區 — 缺 **評分、價位、電話**
 - [ ] [Bar Impromptu](https://www.google.com/maps/search/?api=1&query=Bar%20Impromptu%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [銀座酒向](https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7%E9%85%92%E5%90%91%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Gravit.on 烏寂重子](https://www.google.com/maps/search/?api=1&query=Bar%20Gravit.on%20%E7%83%8F%E5%AF%82%E9%87%8D%E5%AD%90%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [小谷](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%B0%B7%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [小谷](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B583%E5%B7%B75-1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
 - [ ] [Bar 千華](https://www.google.com/maps/search/?api=1&query=Bar%20%E5%8D%83%E8%8F%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [ETNA](https://www.google.com/maps/search/?api=1&query=ETNA%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Kawa 川](https://www.google.com/maps/search/?api=1&query=Bar%20Kawa%20%E5%B7%9D%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [試營運](https://www.google.com/maps/search/?api=1&query=%E8%A9%A6%E7%87%9F%E9%81%8B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Bar Yoshi 梄時](https://www.google.com/maps/search/?api=1&query=Bar%20Yoshi%20%E6%A2%84%E6%99%82%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Bar Yoshi 梄時](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B53%E5%B7%B72%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [Lounge Vino](https://www.google.com/maps/search/?api=1&query=Lounge%20Vino%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [HiBoRu](https://www.google.com/maps/search/?api=1&query=HiBoRu%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Bar春花](https://www.google.com/maps/search/?api=1&query=Bar%E6%98%A5%E8%8A%B1%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80) · 中正區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [HiBoRu](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B520%E5%B7%B72%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
 - [ ] [Vent](https://www.google.com/maps/search/?api=1&query=Vent%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [故地](https://www.google.com/maps/search/?api=1&query=%E6%95%85%E5%9C%B0%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80) · 中山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [洞香春](https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E9%A6%99%E6%98%A5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
@@ -118,7 +114,6 @@
 - [ ] [異塵](https://www.google.com/maps/search/?api=1&query=%E7%95%B0%E5%A1%B5%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Histoire 隅意](https://www.google.com/maps/search/?api=1&query=Histoire%20%E9%9A%85%E6%84%8F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [OriginBAR 源](https://www.google.com/maps/search/?api=1&query=OriginBAR%20%E6%BA%90%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [台北酒驛](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E9%85%92%E9%A9%9B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [HI NE NI](https://www.google.com/maps/search/?api=1&query=HI%20NE%20NI%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80) · 中正區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar M](https://www.google.com/maps/search/?api=1&query=Bar%20M%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80) · 中正區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Arman](https://www.google.com/maps/search/?api=1&query=Arman%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80) · 中正區 — 缺 **評分、價位、地址、營業時間、電話**
@@ -128,22 +123,18 @@
 - [ ] [Bar Pulse](https://www.google.com/maps/search/?api=1&query=Bar%20Pulse%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [寓曰](https://www.google.com/maps/search/?api=1&query=%E5%AF%93%E6%9B%B0%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [傷心酒店](https://www.google.com/maps/search/?api=1&query=%E5%82%B7%E5%BF%83%E9%85%92%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80) · 松山區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [三藩市](https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E8%97%A9%E5%B8%82%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [BAR MOOD](https://www.google.com/maps/search/?api=1&query=BAR%20MOOD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [OAK](https://www.google.com/maps/search/?api=1&query=OAK%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Cozy](https://www.google.com/maps/search/?api=1&query=Cozy%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [崎白湯屋](https://www.google.com/maps/search/?api=1&query=%E5%B4%8E%E7%99%BD%E6%B9%AF%E5%B1%8B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [To Infinity & Beyond](https://www.google.com/maps/search/?api=1&query=To%20Infinity%20%26%20Beyond%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Kitty Taipei](https://www.google.com/maps/search/?api=1&query=Kitty%20Taipei%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [To Infinity & Beyond](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B713%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [Kitty Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B710%E5%BC%845%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位**
 - [ ] [羊吧](https://www.google.com/maps/search/?api=1&query=%E7%BE%8A%E5%90%A7%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80) · 信義區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Weekend](https://www.google.com/maps/search/?api=1&query=Bar%20Weekend%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [INDULGE](https://www.google.com/maps/search/?api=1&query=INDULGE%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [深杯子](https://www.google.com/maps/search/?api=1&query=%E6%B7%B1%E6%9D%AF%E5%AD%90%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [INDULGE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5219%E5%B7%B711%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
 - [ ] [Drizzle by Fourplay](https://www.google.com/maps/search/?api=1&query=Drizzle%20by%20Fourplay%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Monkie](https://www.google.com/maps/search/?api=1&query=Monkie%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Testing Room](https://www.google.com/maps/search/?api=1&query=Testing%20Room%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Testing Room](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5248%E5%B7%B72%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
 - [ ] [Cog & J](https://www.google.com/maps/search/?api=1&query=Cog%20%26%20J%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [unDer lab](https://www.google.com/maps/search/?api=1&query=unDer%20lab%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [unDer lab](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B751%E8%99%9FB1) · 大安區 — 缺 **評分、價位、營業時間**
 - [ ] [Lab](https://www.google.com/maps/search/?api=1&query=Lab%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [MONO MONO](https://www.google.com/maps/search/?api=1&query=MONO%20MONO%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Mizu Bistro](https://www.google.com/maps/search/?api=1&query=Mizu%20Bistro%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
@@ -154,18 +145,17 @@
 - [ ] [Bar Three Piece](https://www.google.com/maps/search/?api=1&query=Bar%20Three%20Piece%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80) · 信義區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Liowl](https://www.google.com/maps/search/?api=1&query=Liowl%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [ACDC Taipei](https://www.google.com/maps/search/?api=1&query=ACDC%20Taipei%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80) · 信義區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Knock Knock](https://www.google.com/maps/search/?api=1&query=Knock%20Knock%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [The Public House](https://www.google.com/maps/search/?api=1&query=The%20Public%20House%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [半路餐酒](https://www.google.com/maps/search/?api=1&query=%E5%8D%8A%E8%B7%AF%E9%A4%90%E9%85%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Bar Pine](https://www.google.com/maps/search/?api=1&query=Bar%20Pine%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [PUN](https://www.google.com/maps/search/?api=1&query=PUN%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Bar Pine](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%97138%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [PUN](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5378%E5%B7%B75%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間**
 - [ ] [晃](https://www.google.com/maps/search/?api=1&query=%E6%99%83%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Sidebar](https://www.google.com/maps/search/?api=1&query=Sidebar%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [芏](https://www.google.com/maps/search/?api=1&query=%E8%8A%8F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [SOIL](https://www.google.com/maps/search/?api=1&query=SOIL%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Suki Salon](https://www.google.com/maps/search/?api=1&query=Suki%20Salon%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Suki Salon](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B568%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [Futura by TPH](https://www.google.com/maps/search/?api=1&query=Futura%20by%20TPH%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Zoo KeepeR](https://www.google.com/maps/search/?api=1&query=Zoo%20KeepeR%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Zoo KeepeR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF64%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間**
 - [ ] [Kashoku](https://www.google.com/maps/search/?api=1&query=Kashoku%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Bar Way Home](https://www.google.com/maps/search/?api=1&query=Bar%20Way%20Home%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [BBAR HINOKI](https://www.google.com/maps/search/?api=1&query=BBAR%20HINOKI%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80) · 信義區 — 缺 **評分、價位、地址、營業時間、電話**
@@ -175,16 +165,605 @@
 - [ ] [MAD:MEN 面麵酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B568%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、電話**
 - [ ] [FUGU Japanese Gastropub](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%98%89%E8%88%88%E8%A1%9730%E8%99%9F) · 信義區 — 缺 **評分**
 - [ ] [Digout](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5307%E8%99%9F) · 大安區 — 缺 **評分**
-- [ ] [Commons](https://www.google.com/maps/search/?api=1&query=Commons%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80) · 信義區 — 缺 **評分、地址、營業時間、電話**
-- [ ] [Night 'n Day Bar & Bistro](https://www.google.com/maps/search/?api=1&query=Night%20'n%20Day%20Bar%20%26%20Bistro%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80) · 大安區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [Commons](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF447%E4%B9%8B48%E8%99%9F) · 信義區 — 缺 **評分、電話**
+- [ ] [茱莉金牛排餐酒館 Le Sage](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%B5%A6%E5%9F%8E%E8%A1%9726%E5%B7%B72%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [Hoda Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B561%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間**
+- [ ] [花酒蔵餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5105%E5%B7%B73%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [緩緩 FABULA](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B571%E5%B7%B78%E8%99%9F) · 大安區 — 缺 **評分、價位**
+- [ ] [Chance Bar 勸世吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF27%E5%B7%B710%E8%99%9F) · 萬華區 — 缺 **評分、價位、營業時間**
+- [ ] [無心戒酒互助會 武昌分會](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B5100%E8%99%9F2%E6%A8%93) · 萬華區 — 缺 **評分、價位**
+- [ ] [無心戒酒互助會 同溫層俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF27%E5%B7%B74%E8%99%9F) · 萬華區 — 缺 **評分、價位**
+- [ ] [ONCE Cafe & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%A5%BF%E5%AF%A7%E5%8D%97%E8%B7%AF82%E5%B7%B72%E8%99%9F) · 萬華區 — 缺 **評分、價位**
+- [ ] [冰茶專賣店 拉莫分部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9796%E5%B7%B76-1%E8%99%9F) · 萬華區 — 缺 **評分、價位、營業時間**
+- [ ] [冰茶專賣店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B55%E8%99%9F3%E6%A8%93) · 萬華區 — 缺 **評分、價位、營業時間**
+- [ ] [ABV 日式居酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B539%E5%B7%B716%E4%B9%8B2%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間**
+- [ ] [路易奇洗衣公司 Luigi](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5112%E5%B7%B71%E8%99%9F1F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [來吧台北](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF415%E5%B7%B74%E8%99%9F) · 信義區 — 缺 **評分、營業時間**
+- [ ] [醉好 Another Round](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B519%E5%B7%B713%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [ABV 美式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5236%E5%B7%B716%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [Twilight](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B719%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [ABV 加勒比海餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5233%E5%B7%B761%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [半杯 HALF CUP](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5250%E5%B7%B718%E5%BC%8410%E8%99%9F) · 松山區 — 缺 **評分、價位、營業時間**
+- [ ] [C Park by A Train](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9D%BE%E6%B1%9F%E8%B7%AF23-5%E8%99%9F2%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Bar MOSAIC](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF487%E8%99%9F1%E6%A8%93218%E5%AE%A4) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Unknown Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5177%E5%B7%B710%E8%99%9FB1) · 大安區 — 缺 **評分、價位**
+- [ ] [Drift Lounge & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B56%E8%99%9F14%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Learn Bar 學吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5253%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位**
+- [ ] [Driftwood 漂流木](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9746%E8%99%9F) · 萬華區 — 缺 **評分、價位**
+- [ ] [MMO Beer](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF330%E8%99%9F) · 大安區 — 缺 **評分、價位**
+- [ ] [Last Order 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%A1%97%E4%BA%8C%E6%AE%B575-1%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [榕 RON Xinyi](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B512%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間**
+- [ ] [Babylon Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF12%E8%99%9F11%E6%A8%93) · 信義區 — 缺 **評分、價位、營業時間**
+- [ ] [Flare Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF101%E8%99%9FB2) · 信義區 — 缺 **評分、價位、營業時間**
+- [ ] [Mingle Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF138%E5%B7%B726%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間**
+- [ ] [桂公子酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B537%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間**
+- [ ] [Punch Out 打卡下班](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%8C%96%E8%A1%9738%E5%B7%B711%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位**
+- [ ] [佇這](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B51%E5%B7%B710%E5%BC%843%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [海灘叢林 A Beach](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%94%E6%AE%B518%E8%99%9FB1) · 信義區 — 缺 **評分、價位**
+- [ ] [Yen Bar 紫豔酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B510%E8%99%9F) · 信義區 — 缺 **評分**
+- [ ] [Drunk Play 爛醉不累](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF12%E8%99%9F11%E6%A8%93) · 信義區 — 缺 **評分、價位**
+- [ ] [宜窩 EQUAL by TKLAB](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%98%89%E8%88%88%E8%A1%978%E8%99%9F) · 信義區 — 缺 **評分、價位**
+- [ ] [當吧 PAWN BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B545-2%E8%99%9F) · 中山區 — 缺 **評分、價位**
+- [ ] [From A 紅酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B716%E8%99%9F) · 中山區 — 缺 **評分、價位**
+- [ ] [碧耳貓 BeerCat](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF8%E8%99%9F) · 中山區 — 缺 **評分、價位**
+- [ ] [Le Kief 菱玖洋服](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B736%E8%99%9F) · 大安區 — 缺 **評分、價位**
+- [ ] [昨天 Bistro & Flavor](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B519%E5%B7%B728%E8%99%9F) · 大安區 — 缺 **評分、價位**
+- [ ] [Renga47 靈魂收容所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%9747%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位**
+- [ ] [童裏心柑仔店 ÖMAR 放感情](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B720%E5%BC%843%E8%99%9F) · 大安區 — 缺 **評分、價位**
+- [ ] [Geography Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9792-2%E8%99%9F4%E6%A8%93) · 萬華區 — 缺 **評分、價位**
+- [ ] [HANKO 60 如醉如夢](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%A1%97%E4%BA%8C%E6%AE%B560%E8%99%9F) · 萬華區 — 缺 **評分、價位**
+- [ ] [解鎖 J@YSOUL](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B5122-3%E8%99%9F) · 萬華區 — 缺 **評分、價位**
+- [ ] [酘里居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%94%E6%AE%B5505%E5%B7%B746%E5%BC%842%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [唯山 Coffee & Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%83%E6%AE%B514%E5%B7%B76%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [榕 RON Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%94%E6%AE%B5461%E5%B7%B721%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [覓到酒吧 圓山大飯店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B51%E8%99%9F%20%E5%9C%93%E5%B1%B1%E5%A4%A7%E9%A3%AF%E5%BA%97BF) · 中山區 — 缺 **評分、電話**
+- [ ] [R bar 逸庭](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%94%E6%AE%B5470%E5%B7%B78%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [醺Two British Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A9%E6%AF%8D%E6%9D%B1%E8%B7%AF50%E5%B7%B720%E4%B9%8B8%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [ALcademy 酒學堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A9%E7%8E%89%E8%A1%971%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Gumgum Beer & Wings 雞翅啤酒吧 內科店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%9F%BA%E6%B9%96%E8%B7%AF3%E5%B7%B768%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [串鼓 串燒酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E9%87%91%E6%B9%96%E8%B7%AF175%E8%99%9F) · 內湖區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [隱侍餐酒館 The Samurai Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A8%82%E7%BE%A4%E4%BA%8C%E8%B7%AF279%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [謝謝 台味炭烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E5%9B%9B%E6%AE%B561%E5%B7%B725%E5%BC%847%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [Green Door](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BE%B7%E6%83%A0%E8%A1%976%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Chill嗨嗨酒場 Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5135%E5%B7%B733%E4%B9%8B2%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SoShow Bar & Restaurant](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B547%E8%99%9F2F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [噶瑪蘭威士忌酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51%E8%99%9F2%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [獨角落 Do Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF162%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [新串 New Trend 中山店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF18%E5%B7%B76%E5%BC%8410%E8%99%9F1%E6%A8%93) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Intention](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5219%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [D Town by A Train](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B549%E5%B7%B72%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [啜飲室 大安](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B527%E5%B7%B734%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Zoom Inn](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B568%E4%B9%8B6%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Yoh 曜日義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5345%E5%B7%B715%E5%BC%8410%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Ounce](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5190%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [後院](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B523%E5%B7%B74%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [無向 Bar Without](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B527%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [啜飲室 Landmark](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B568%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [WHEE! 下來玩](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF89%E8%99%9FB2) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Halfway There 半路酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%9724%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小後苑 Backyard Jr.](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF9%E8%99%9F3%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [HALEAKALA 夏威夷酒吧餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF28%E8%99%9F4%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [GUMGUM Beer & Wings 雞翅啤酒吧 信義店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF473%E5%B7%B711%E5%BC%8438%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Sleep No More](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF26%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Range 鐵板精肉餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B531%E5%B7%B718%E5%BC%8415%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Hooters 信義A13](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF58%E8%99%9F14%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [HP-Herbal Prescription 花草處方籤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E4%BA%94%E6%AE%B5155%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [SMEXY音樂餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5131%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Aloft 雅樂軒酒店 WXYZ Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%971%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [JS Cafe & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF420%E5%B7%B727%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Beehive by Origin](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5137%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Healer治癒酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5250%E5%B7%B718%E5%BC%8410%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Gato Bonheur Bar & Jazz Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B547%E5%B7%B77%E8%99%9F) · 松山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [ComingBistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF55%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [LOADING TAIPEI 黑膠酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5250%E5%B7%B72%E5%BC%8413%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Ray Darts 飛鏢酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9792%E4%B9%8B2%E8%99%9F5%E6%A8%93) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Bear Junkies 熊飲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%97192%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [獅鬥 cdou bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF25%E5%B7%B719%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Fancy Bar Ximen 西門餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%A5%BF%E5%AF%A7%E5%8D%97%E8%B7%AF72%E4%B9%8B1%E8%99%9F6%E6%A8%93) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [W.odyssey 西遊餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B5116%E4%B9%8B2%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [89 LOOP Sports Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E5%9B%9B%E6%AE%B5134%E8%99%9F2%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [Bar THY](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E8%A1%A1%E9%99%BD%E8%B7%AF114%E8%99%9F2%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [大廳酒吧 台北喜來登大飯店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B512%E8%99%9F) · 中正區 — 缺 **評分、電話**
+- [ ] [Jup Jup Craft Beer Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%A5%BF%E8%B7%AF%E4%B8%80%E6%AE%B572%E4%B9%8B26%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Barber's Select 紳室商號](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%B1%80%E5%B7%9E%E8%B7%AF%E4%B8%89%E6%AE%B5203%E8%99%9F2%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [聚聚樂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E5%A4%A7%E6%A5%AD%E8%B7%AF300%E5%B7%B71%E8%99%9F) · 北投區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Antique Bar 1900](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B534%E8%99%9F3%E6%A8%93) · 大同區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [同位素酒吧 Isotope Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF101%E8%99%9F) · 大同區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小城外 Bar CityNorth](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E6%A8%82%E8%A1%9734%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [星夜 Starry Night Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF89%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [SU SU Veg＋Bar 素素的吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF362%E5%B7%B723%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [蘭引堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%87%8D%E6%85%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F1%E6%A8%93) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [魯蛋茶酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5333%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Mikkeller Taipei 米凱樂啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF241%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Moonwell Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF79%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Nowhere Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B516%E8%99%9F) · 大同區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [自由·之丘](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%9C%A8%E6%96%B0%E8%B7%AF%E4%BA%8C%E6%AE%B569%E5%B7%B71%E8%99%9F1%E6%A8%93) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [許願池 Wishing Well](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%97191%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Needle Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%97125%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [丘香 Sake Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5132%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [URBAN331](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5331%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [The Oasis Tavern 綠洲酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5279%E5%B7%B726%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [SELF Oasis 綠洲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E7%91%9E%E5%AE%89%E8%A1%97135%E5%B7%B74%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [墨子 I MOZI](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B732%E5%BC%8410%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [ROOM by Le Kief](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B568%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [負壹 -1](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B565%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [MOD 摩得餐坊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5345%E5%B7%B74%E5%BC%8440%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [C PARK Re:Creation by A Train](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B513%E5%B7%B77%E5%BC%8411%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Mirufi Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B737%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Ginza Sakoh 銀座酒向](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B539%E5%B7%B710%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [CÉ LA VI Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E6%99%BA%E8%B7%AF17%E8%99%9F48%E6%A8%93) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Knock Knock Who's There? Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5107%E4%B9%8B1%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [PICO PICO](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5102%E5%B7%B728%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [肴合清酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%B8%AD%E5%9D%A1%E5%8D%97%E8%B7%AF22%E5%B7%B77%E8%99%9F1F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Musée Kitchen & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%8E%8A%E6%95%AC%E8%B7%AF178%E5%B7%B715%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [My Other Place 我的家餐廳酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8C%97%E8%B7%AF303%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [角落酒吧 The Corner One](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%81%A5%E5%BA%B7%E8%B7%AF442%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [ABV Bar & Kitchen 酒精濃度](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF260%E5%B7%B739%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [異塵 CELLAR LOUNGE BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B519%E8%99%9FB1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Fuzzy April Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5213%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [JUJU Spanish Gastrobar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%89%E6%AE%B58%E5%B7%B731%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [時光小酒館 Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF120%E5%B7%B716%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [酌九居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5185%E4%B9%8B1%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [台北酒驛 Turnout Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B583%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Music Corner 角落音樂餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%89%E6%AE%B534%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [激安の吉烹酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B747%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [45 Old BAR Coffee 公館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E5%9B%9B%E6%AE%B5110%E8%99%9F2F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [ON TAP](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B711%E5%BC%8421%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Shaka Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B523%E5%B7%B72%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [OriginBAR 序](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B551%E5%B7%B745%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [EAST END](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B556%E8%99%9F3F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Bar Mood Taipei 吧沐](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B753%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [先酒肴 清酒吧 Senn Sake Dining Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5163%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [WA-SHU 和酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5101%E5%B7%B739%E8%99%9FA2) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Liquid Art 飲識液術](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5212%E5%B7%B761%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [再聚 Reunion Place 港式餐酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B5140%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [紙醉金迷 RELAX TAIPEI](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9762%E5%B7%B712%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [大村武 大安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B531%E5%B7%B744%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [THE Lounge 大廳酒吧 台北國泰萬怡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B56%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [小酒 sake bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B511%E5%B7%B77%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [NOMOU SAKEBAR 飲もう日本酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E8%BE%B2%E5%AE%89%E8%A1%97125%E5%B7%B72%E4%B9%8B2%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [渣男 Taiwan Bistro 中山店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B514%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Bibber Dessert Bar 酒徒的點心店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5397%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [隱城 小城外](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%B8%89%E6%AE%B5160%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [UNO Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%B8%80%E6%AE%B5430%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [VG The Seafood Bar Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B511%E5%B7%B76%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [The Corner Pit 角窩](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B510%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [ZIGA ZAGA](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF2%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [無目的餐酒館 Destinesia Wine Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%8D%97%E6%98%8C%E8%B7%AF%E4%B8%80%E6%AE%B514%E8%99%9F%E4%BA%8C%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [Sea Cup Island 美式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF389%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [R8 Metro Bar 捷運輕食吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E9%87%91%E8%8F%AF%E8%A1%9712%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [DOT](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%B8%89%E6%AE%B516%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [canteenM Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B53%E8%99%9F2F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [竹Ta.ke kowloonbay Shisha 九龍灣會館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF27%E5%B7%B78%E4%B9%8B1%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Locker Room](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%85%A7%E6%B1%9F%E8%A1%9734%E8%99%9F) · 萬華區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [HELP Bar & Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%A5%BF%E5%AF%A7%E5%8D%97%E8%B7%AF50%E5%B7%B73%E8%99%9F3%E6%A8%93) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [沫調啤 More Beer](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%BC%A2%E4%B8%AD%E8%A1%97121%E4%B9%8B1%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [The 58 Bar 台灣自釀啤酒專賣](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E9%96%8B%E5%B0%81%E8%A1%97%E4%BA%8C%E6%AE%B558%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [牡丹 Mudan](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF10%E5%B7%B745%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Night Tour 夜巡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B55%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [光隱 INROOM](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%96%87%E6%9E%97%E8%B7%AF110%E5%B7%B715%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Irene's Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A9%E6%AF%8D%E6%9D%B1%E8%B7%AF78%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Miliano TEA BAR 米蓮娜茶餐酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B566%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [James Joyce Irish Bar 安和酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B570%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [深杯子 大安店 La Copa Oscura](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%9D%B1%E8%B1%90%E8%A1%9711%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Cozy Taipei 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B719%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [夜色 Talking Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B749%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [TankQ cafe & Bar 忠孝敦化店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5181%E5%B7%B740%E5%BC%847%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [The Other Eatery 中山小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF38%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [大倉久和飯店珍珠酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B59%E8%99%9F1F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [LOkey Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B534%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Night 'n Day Bar + Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5343%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、電話**
+- [ ] [麗芳老樓](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9718%E5%B7%B715%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [皇城司 The SPY Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B575%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Mellow Bar & Restaurant](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B732%E5%BC%8412%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Potions Magic Bar 魔藥學餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B555%E8%99%9F1%E6%A8%93%E5%BE%8C%E5%B7%B7) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [OriginBAR 初](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B711%E5%BC%8420%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [LeBeer 精釀啤酒餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B750%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Jizzer 汲舍](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97110%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Space Time Bistro 東區貓咪餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97160%E5%B7%B79%E8%99%9F1%E6%A8%93%E5%8F%B3) · 大安區 — 缺 **評分、價位**
+- [ ] [Fairy Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B549%E5%B7%B72%E8%99%9F3%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Slap & Pop](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5177%E5%B7%B710%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [鈞太酒藏 DOMAINE WINE CELLARS](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5383%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [餓侍餾Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B541%E8%99%9F) · 中山區 — 缺 **評分、價位**
+- [ ] [烤串兒 Barbecue & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E9%AB%98%E6%9E%B6%E9%81%93%E8%B7%AF133%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [貓下去敦北俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF218%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [午后，日光 Afternoon Delight](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%B0%B8%E5%90%89%E8%B7%AF120%E5%B7%B745%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [玖杯 Κρασί 京華店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%9D%B1%E5%AF%A7%E8%B7%AF11%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Sofa sofar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5179%E8%99%9F2%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [kaï bistro à vin](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5130%E5%B7%B720%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [飲酒廊 Drink Corridor](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%89%E6%AE%B5106%E5%B7%B762%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [You & Me 牛肉麵Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BB%B6%E5%A3%BD%E8%A1%97145%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [TRIO Wine 三重奏](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E7%8E%89%E9%96%80%E8%A1%971%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [PATINA Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9725%E5%B7%B72%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Two Three Comedy Club 23喜劇俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF286%E8%99%9FB1) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [布娜飛紅酒餐酒館 Bravo Wine](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF477%E8%99%9FB1) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Bar Page](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B577%E5%B7%B720%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [7th Japanese Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B747%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [NIHONSHU Sake Space 台北清酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B5131%E4%B9%8B12%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [The Terrace 大廳酒吧 寒舍艾麗](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E9%AB%98%E8%B7%AF18%E8%99%9F6%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [101 柏克金啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B8%82%E5%BA%9C%E8%B7%AF45%E8%99%9FB1) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [輪輪1976 和食茶酒駅](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF11%E8%99%9F3%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [有間客棧 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B573%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [CieCie Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5390%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [花酒藏](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B533%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [NEKKO BAR 貓吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%B7%AF14%E5%B7%B73%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Sake Bar Jr. 清酒小吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B535%E5%B7%B76%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [壹府 Yifu Bar Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%9D%AD%E5%B7%9E%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B513%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [臥虎藏龍 Izakaya & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF452%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [三藩市 Some Fun.](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B549%E5%B7%B74%E5%BC%842%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Bodega](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B527%E5%B7%B734%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Der Löwe 巴獅子德國餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B563%E5%B7%B719%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [PS Sake Bar 日本酒食処](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B549%E5%B7%B723%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [馬可波羅酒廊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5201%E8%99%9F38F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [去斯萬家](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%87%91%E8%8F%AF%E8%A1%97223%E4%B9%8B2%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Bar Bridge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B536%E4%B9%8B8%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Bar 澤山](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B565%E5%B7%B719%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Bar Genao](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B771%E8%99%9FB1) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [藤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF85%E5%B7%B767%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Razzle Dazzle 文明放縱鹽酥雞小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B551%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Self 私室](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF39%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [晚酌屋 Oretachi](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%8C%96%E8%A1%97257%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Melt Coffee Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5159%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [pm wine to chill](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%B7%AF14%E5%B7%B77%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Greedy Bistronomy Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B742%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [MADE Paris](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5250%E8%99%9F1F%E4%B9%8B3) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [醒而眠咖啡酒館 Awake til Sleep](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E4%B8%89%E6%AE%B5143%E5%B7%B738%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [暮所 Musuo](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF456%E5%B7%B726%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [E Village by A Train 東村友情聚會所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B557%E4%B9%8B2%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Bar ansleep](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9713%E5%B7%B718%E8%99%9F%E4%BA%8C%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [三隻獅子英國餐廳 The Three Lions Inn](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E7%8E%89%E9%96%80%E8%A1%971%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Draft Land Zhongshan](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B516%E5%B7%B714%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [bochibochi bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B583%E5%B7%B75%E4%B9%8B2%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [FLOW Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E7%8E%89%E9%96%80%E8%A1%971%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [R77 餐酒館 Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B777%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Saffron 46](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E6%99%BA%E8%B7%AF17%E8%99%9F46F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Learn Bar 學吧精釀](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5253%E8%99%9F1%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [Alchemy Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%94%E6%AE%B516%E4%B9%8B1%E8%99%9F2%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Tavern D the RUM BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%8E%8A%E6%95%AC%E8%B7%AF178%E5%B7%B76%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [羊吧 Sheep Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B571%E5%B7%B76%E8%99%9FB1) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Draft Land XinYi](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E9%AB%98%E8%B7%AF19%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Jumi Tavern Champagne & Gyoza Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5345%E5%B7%B74%E5%BC%8439%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [ParkSide](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97131%E5%B7%B726%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Wine Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E7%91%9E%E5%AE%89%E8%A1%971%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [小酩 Sake Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF420%E5%B7%B71%E5%BC%8410%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Muzeo Gastronomy & Draft](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5170%E5%B7%B76%E5%BC%8414%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [DUO Taipei Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B519%E5%B7%B733%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [板石 Lounge & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF200%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [BAR Argo Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B5213%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [掌門精釀啤酒 永康店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%B0%B8%E5%BA%B7%E8%A1%974%E5%B7%B710%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [凨餐酒 Fong Bar & Kitchen](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5345%E5%B7%B74%E5%BC%8412%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [The Speakeasy Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF554%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Mod SEQUEL](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF11%E5%B7%B77%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Unwined Bar & Vintner](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5148%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Ossu Handroll & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5233%E5%B7%B758%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [BANKER Martini Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B583%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Gotjiou](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5417%E4%B9%8B1%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [The Han-Jia TPE 酣呷台北](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF280%E5%B7%B743%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Luigi 路易奇洗衣公司](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5112%E5%B7%B71%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [PPM](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9797%E5%B7%B710%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Musee Shisha Bar by Onns](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B5141%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Tickle my fantasy](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%BA%8C%E6%AE%B58%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Placebo 安慰劑小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B583%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [心潮仙宮 Taiwanese Cuisine & Wine Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E6%99%BA%E8%B7%AF17%E8%99%9F4%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Woolloomooloo](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5379%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [研二拉麵屋 Ramen Kenji & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5524%E5%B7%B720%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [QAFE Room](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF90%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Sandalwood Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B5113%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Wineswee 威士威酒食超市 永春店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5532%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [酒樂CAFE'](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF18%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [打貓酒廠 Hit Cat Brewing](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B539%E8%99%9F%E5%BE%AE%E9%A2%A8%E5%BB%A3%E5%A0%B4GF) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [華國私廚廖家宴 & The Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B569%E5%B7%B72%E4%B9%8B3%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Club One Talking Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8C%97%E8%B7%AF15%E8%99%9F%E4%B9%8B%E4%BA%8C) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [INGE'S Bar & Grill 台北萬豪](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A8%82%E7%BE%A4%E4%BA%8C%E8%B7%AF199%E8%99%9F20%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [老城西 酒食製作所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF18%E4%B9%8B2%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Merry Dessert](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9770%E5%B7%B75%E5%BC%841%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Zentopia Taipei 禪托邦](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5289%E8%99%9F5%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Bar 春花 The Primrose](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B556%E5%B7%B78%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [一時無酉 abvless](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B594%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [悄悄杯居酒屋 The Cup](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5225%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [離騷 Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B552%E4%B9%8B3%E8%99%9F2%E6%A8%93) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [looproom](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%B7%AF14%E5%B7%B711%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Coftail Taipei 酒咖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%89%E6%AE%B555%E5%B7%B712%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [防空洞 庇護所 Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97137%E5%B7%B726%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Odin 士林放感情](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF152%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [Bitter Burro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B524%E5%B7%B72%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [Westland Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%A1%97%E4%BA%8C%E6%AE%B5117%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [Draft Land](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5248%E5%B7%B72%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [BAR 小谷](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B583%E5%B7%B75%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [LIFT FOOD & DRINKS](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B730%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [東京串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF18%E4%B9%8B3%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [杯盃 PuiBui Cafe & Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B530%E5%B7%B748%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [Modism Café 摩德年代 士林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF235%E5%B7%B729%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [銀波 Silver Lining](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%BA%8C%E6%AE%B5134%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [F Gallery by A Train](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5276%E8%99%9F2%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [SEA TO SKY Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B568%E8%99%9F47%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [WOOBAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B510%E8%99%9F10F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [Joiny Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B573%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位**
+- [ ] [逐愛轉運站 放感情](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B539%E5%B7%B720%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [草山夜未眠](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF25%E5%B7%B781%E5%BC%8499%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [一屋 x COUPLE²](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B583%E5%B7%B718%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [說故事咖啡餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B574%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [渣男 Taiwan Bistro 文山店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E8%90%AC%E8%8A%B3%E8%B7%AF9%E4%B9%8B1%E8%99%9F) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [金色三麥 南港店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%B8%83%E6%AE%B5299%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [Nearby Cafe 附近咖啡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF78%E5%B7%B73%E5%BC%844%E4%B9%8B1%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [金色三麥 大直店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%95%AC%E6%A5%AD%E4%B8%89%E8%B7%AF22%E8%99%9F5F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Jolly 手工釀啤酒泰食餐廳 衡陽店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E8%A1%A1%E9%99%BD%E8%B7%AF60%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [喜舍居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%9D%B1%E5%9C%92%E8%A1%9768%E4%B9%8B1%E8%99%9F) · 萬華區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [英雄塚](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E9%9A%86%E8%B7%AF9%E5%B7%B732%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [彡耕居食事所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5137%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [居酒屋 幸ちゃん](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B715%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [紅蜻蜓食事處](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%B0%B8%E5%BA%B7%E8%A1%9735%E4%B9%8B1%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [狗一下居食酒屋 忠孝店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B718%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一鷺炭火燒鳥工房](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A4%8D%E7%A6%8F%E8%B7%AF286%E5%B7%B7217%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [串燒殿 中山](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B513%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [歐買尬日式海鮮串燒 市民二店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5126%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [激安の食事酒場 市府二號店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%B8%80%E6%AE%B5147%E5%B7%B75%E5%BC%841%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [MURA 邑居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B736%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [東京 酒食製作所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B586%E8%99%9F%E4%B8%80%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [大村武串燒 士林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF255%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [八百屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B527%E5%B7%B711%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [貳玖道場串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%8C%96%E8%A1%97145%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [紀どり](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF85%E5%B7%B714%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [燒鳥串道 吉林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%90%89%E6%9E%97%E8%B7%AF167%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [玖酒井食事町](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B740%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 天母店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%BE%B7%E8%A1%8C%E6%9D%B1%E8%B7%AF143%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [子曰深夜食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B559%E5%B7%B738%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [月里小酌 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E8%A5%BF%E8%B7%AF34%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [獨樂清酒食堂 Koma Sake Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%87%8D%E6%85%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F2%E6%A8%93) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [燒鳩 刺身串燒夜食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B585%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [野菜屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B774%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [串藏](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B723%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [饞食坊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B530%E5%B7%B758%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [年三十鐵板串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B730%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [High 串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%90%88%E6%B1%9F%E8%A1%9761%E5%B7%B744%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [HanaBi 日式Tapas居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B520%E5%B7%B71%E4%B9%8B3%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [雞匠 串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B552%E5%B7%B78%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [知心寮](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B717%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [しる一日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF107%E5%B7%B778%E8%99%9F1F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [你回來了 Okaeri](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B571%E5%B7%B712%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [狗一下居食酒屋 公館店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%B1%80%E5%B7%9E%E8%B7%AF%E4%B8%89%E6%AE%B5271%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [一緒串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B546%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [小小麥 台北永吉店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%B0%B8%E5%90%89%E8%B7%AF30%E5%B7%B7158%E5%BC%8416%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [大曜居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B547%E5%B7%B71%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [風林火山日式爐燒碳烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B577%E5%B7%B716%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [大村武居酒屋 西門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%A1%97%E4%BA%8C%E6%AE%B583%E5%B7%B72%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [鳥萬炭火燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF11%E5%B7%B77%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [打鐵町49番地 Party Team Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E8%B5%A4%E5%B3%B0%E8%A1%9749%E5%B7%B725%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [狗一下居食酒屋 西門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%A5%BF%E5%AF%A7%E5%8D%97%E8%B7%AF34%E8%99%9F1%E6%A8%93) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [慶祝日式串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BB%B6%E5%A3%BD%E8%A1%9716%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [小小麥 台北南西店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF338%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [合 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%96%B0%E6%9D%B1%E8%A1%976%E5%B7%B74%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [鶏の料理専門 大地](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B5132%E5%B7%B714%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鐵匠BAL](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9C%B1%E5%B4%99%E8%A1%9748%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [武侍酒 日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%8D%97%E6%B8%AF%E8%B7%AF%E4%B8%80%E6%AE%B5111%E8%99%9F) · 南港區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [吳留手 市民店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5135%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [家吶子 台式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%9D%B1%E5%9C%92%E8%A1%9768-4%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [炭炙郎 TANJIROU 串燒啜飲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%BE%8D%E6%B1%9F%E8%B7%AF350%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [一福 IPPUKU 串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%9B%9B%E5%B9%B3%E8%A1%972%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [一串 串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9762%E5%B7%B712%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [北村家小料理屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF17%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [串在一起平價串燒 士林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8C%97%E8%B7%AF11%E8%99%9F1%E6%A8%93) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [岩串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF49%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [木村屋文字燒 台北店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B727%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [一隅](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%9B%9B%E5%B9%B3%E8%A1%9720%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [狸爐端燒 日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B75%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [聚樂町日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%97%E4%BA%8C%E6%AE%B599%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [時時jiji爐端燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF107%E5%B7%B732%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [秋吉串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF502%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [古記雞 信義店 私房菜居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5236%E5%B7%B73%E5%BC%8413%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [竹崎居酒食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%84%AD%E5%B7%9E%E8%B7%AF3%E4%B9%8B2%E8%99%9F) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [赤綠 taiwanippon](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5107%E5%B7%B75%E5%BC%8415%E8%99%9FB1) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [絕好調 和食海鮮酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%90%89%E7%A5%A5%E8%B7%AF61%E8%99%9F) · 松山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [山男](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B563%E5%B7%B753%E5%BC%843%E8%99%9F%E4%B8%80%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [吳留手串燒居酒屋 麗水店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%BA%97%E6%B0%B4%E8%A1%975%E4%B9%8B9%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [野草居食屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%90%8C%E5%AE%89%E8%A1%9728%E5%B7%B71%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [憨人灶咖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%90%88%E6%B1%9F%E8%A1%97102%E5%B7%B78%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [沐丘 Moonchill 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5136%E4%B9%8B1%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [吳留手串燒居酒屋 八德本店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5312%E5%B7%B713%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [酌燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B565%E5%B7%B738%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [火燒鳥日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF107%E5%B7%B72%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鐵匠居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5265%E5%B7%B713%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [花彘醺](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5170%E5%B7%B76%E5%BC%8416%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [赤門居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E9%9A%86%E8%B7%AF8%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [鳥居町日料居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%9D%B1%E6%B9%96%E8%B7%AF113%E5%B7%B79%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [大黑居酒食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5155%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [嚐居](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E8%BE%B2%E5%AE%89%E8%A1%97166%E5%B7%B711%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [哎呦好味酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B749%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [拾玖串燒酒場居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF417%E4%B9%8B2%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [柳月居酒屋 りゅうげつ](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B718%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [醬串 日式串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B56%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [北魂焼鳥酒処](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9732%E5%B7%B72%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [有意思居酒食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B586%E5%B7%B717%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [風來坊串串](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B57%E5%B7%B718%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [大眾立吞酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B58%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [緒樂酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9762%E5%B7%B79%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 長安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B546%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [三虎居酒屋 Santora Izakaya](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97131%E5%B7%B711%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [創作串燒 野崎](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B733%E5%BC%8419%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [竹村居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF253%E5%B7%B71%E5%BC%842%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [柒息地 士林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%B0%8F%E5%8C%97%E8%A1%973%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [容燒居酒屋 松山加盟店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5366%E5%B7%B749%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [酉志](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%84%9B%E5%9C%8B%E6%9D%B1%E8%B7%AF99%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [技固帕串燒酒家 CHIKUPA Izakaya](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B566%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 北投店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E6%BA%AB%E6%B3%89%E8%B7%AF30%E5%B7%B724%E8%99%9F) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [涓邸居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E4%B8%89%E9%87%8D%E8%B7%AF32%E5%B7%B78%E8%99%9F) · 南港區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜串坊 Kushiage Yoru](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B551%E5%B7%B734%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [樂氣串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%8C%96%E8%A1%9719%E5%B7%B73%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [一起串燒 大巨蛋店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF102%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [爍場 串燒夜食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8C%97%E8%B7%AF141%E5%B7%B76%E5%BC%846%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [隆次郎燒鳥串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF25%E5%B7%B725%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [士林串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%96%87%E6%9E%97%E8%B7%AF101%E5%B7%B71%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [燒究食寓](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%89%8B%E8%88%BA%E5%A4%A7%E9%81%93204%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [inari Izakaya 現代居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF9%E8%99%9F6%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [炭吉郎居酒屋 朱崙店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9C%B1%E5%B4%99%E8%A1%9755%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鐵之腕和風鐵板料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%92%AB%E9%A0%86%E8%A1%976%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [渣男 Taiwan Bistro 南京三渣](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF120%E5%B7%B77%E5%BC%8413%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [大鶴青田 炭火居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%96%87%E6%9E%97%E8%B7%AF194%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [萬次郎](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5135%E5%B7%B734%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [夜酌居酒屋 市民店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5147%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [蕃居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B776%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [隆居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B723%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [放 Fun Dining 串燒酒肴](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%98%89%E8%88%88%E8%A1%9770%E4%B9%8B3%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [對馬關東煮串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E6%96%B0%E8%88%88%E8%B7%AF4%E8%99%9F) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [無盡藏居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%96%87%E5%BE%B7%E8%B7%AF22%E5%B7%B727%E5%BC%847%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [一町壽司居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B583%E5%B7%B718%E4%B9%8B2%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [惡犬食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5216%E5%B7%B711%E5%BC%8418%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [椿 Tsubaki](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%B0%B8%E5%BA%B7%E8%A1%9746%E4%B9%8B1%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [老司機居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%8D%97%E6%B8%AF%E8%B7%AF%E4%B8%80%E6%AE%B5257%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [風小路日式鐵板燒烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF308%E5%B7%B732%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [一氣爐端燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5101%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [樵 Kikori Yakitori Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%9D%B1%E8%B1%90%E8%A1%9738%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [璞滿滿](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%BE%90%E5%B7%9E%E8%B7%AF34%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [Ai No Yakitori 愛情串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%AE%89%E6%9D%B1%E8%A1%972%E4%B9%8B3%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鳥竹 酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BB%B6%E5%A3%BD%E8%A1%97137%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [JupJup 精釀生啤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B571%E5%B7%B718%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [無双串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B528%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [岩の食事酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B5132%E5%B7%B718%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [二郭頭串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%85%AD%E6%AE%B5482%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [下酒菜串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E9%87%91%E5%B1%B1%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B581%E4%B9%8B1%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [喨場 炭燒酒饌](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B570%E5%B7%B712%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [龍二的店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B551%E5%B7%B741%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [多桑串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E9%9B%A8%E8%81%B2%E8%A1%97185%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [TOKU 大眾酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%9F%BA%E9%9A%86%E8%B7%AF%E4%B8%80%E6%AE%B5147%E5%B7%B75%E5%BC%8411%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [味自慢 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E8%88%88%E8%B7%AF118%E8%99%9F) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [酒膳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%8C%A6%E5%B7%9E%E8%A1%97241%E5%B7%B71%E5%BC%842%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [好朋友居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B577%E5%B7%B741%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [酒肉朋友串燒Bar 忠孝店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5101%E5%B7%B739%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [山手串物專門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5248%E5%B7%B717%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [十二燒 條通店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B762%E8%99%9F%E4%B8%80%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 長春店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E6%98%A5%E8%B7%AF128%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 安和店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B549%E5%B7%B723%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [天燒 AMAYAKI 現代居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A8%82%E7%BE%A4%E4%BA%8C%E8%B7%AF265%E5%B7%B78%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [楓馥夜食日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%9B%9B%E5%B9%B3%E8%A1%9748%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 石牌店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E7%9F%B3%E7%89%8C%E8%B7%AF%E4%BA%8C%E6%AE%B568%E5%B7%B722%E8%99%9F1%E6%A8%93) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 信義店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9E%97%E5%8F%A3%E8%A1%9774%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 延吉店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%9799%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 晴光店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9710%E5%B7%B731%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鑫炭號居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF85%E5%B7%B770%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 士林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%94%E6%AE%B5505%E5%B7%B742%E5%BC%841%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [至せい shisei 至誠 Taipei 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%A4%A9%E7%A5%A5%E8%B7%AF42%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [朗 時令料理 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF85%E5%B7%B741%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 忠孝店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5208%E4%B9%8B1%E8%99%9F%E5%BE%8C%E6%A3%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [魚君 さかなくん 鮮魚專門居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF290%E5%B7%B766%E8%99%9F) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [miso izakaya 大安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5149%E4%B9%8B10%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [518醉大直](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8C%97%E5%AE%89%E8%B7%AF518%E5%B7%B76%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [有喜居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%9C%A8%E6%96%B0%E8%B7%AF%E4%BA%8C%E6%AE%B548%E8%99%9F) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [老菘田居酒屋 南京店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5282%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [酒壹居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%A5%BF%E5%AE%89%E8%A1%97%E4%B8%80%E6%AE%B5307%E8%99%9F) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [吞兵衛居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B728%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [西武居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF70%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [凌舞日式串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B781%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [荒酒處居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%87%8D%E6%85%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B51%E8%99%9F2%E6%A8%93) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [兮有烤魚 大安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%A4%A7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B551%E5%B7%B715%E4%B9%8B1%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [北漂居酒屋 ばんしゃく](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9D%BE%E6%B1%9F%E8%B7%AF235%E5%B7%B79%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [頑主坊居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E8%90%AC%E5%A4%A7%E8%B7%AF271%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [夜の酌居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B763%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [極燒 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B559%E5%B7%B75%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [捌千代居酒屋 中山北店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B555%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [爍場居酒屋 伊通店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%BC%8A%E9%80%9A%E8%A1%9750%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [金屋 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E4%B8%AD%E5%A4%AE%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B5263%E8%99%9F2%E6%A8%93) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [舞鶴村 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5212%E5%B7%B727%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [隱家居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF67%E5%B7%B7122%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [町燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%B3%A8%E7%9C%89%E8%A1%9764%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [圓酒 まるさけ居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B558%E5%B7%B732%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [十二燒 居酒屋 健康店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%81%A5%E5%BA%B7%E8%B7%AF10%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [捌千代居酒屋 市民店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5217%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [串居留居酒屋 南港店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E4%B8%AD%E5%8D%97%E8%A1%9721%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [居酒屋 文太](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5105%E5%B7%B720%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [赤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B565%E5%B7%B72%E5%BC%8415%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [激屋居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B721%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [子女居酒屋 北投店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E8%82%B2%E4%BB%81%E8%B7%AF64%E8%99%9F%E4%B8%80%E6%A8%93) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [東京時光日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E8%A5%BF%E8%B7%AF10%E5%B7%B72%E4%B9%8B1%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [居酒屋 金太](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B729%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [雷鳥居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E7%91%9E%E5%85%89%E8%B7%AF284%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [安鳥居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%BE%B7%E8%A1%8C%E8%A5%BF%E8%B7%AF103%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [三四郎串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF340%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [樂創作料理居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF107%E5%B7%B726%E8%99%9F2%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [居酒屋 最高](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF145%E5%B7%B727%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [美麗島沖繩風味居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5121%E5%B7%B78%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [遊樂嘻窟居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF133%E5%B7%B784%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [大穀居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E4%BB%81%E8%B7%AF28%E8%99%9FB2) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [三虎居酒屋 大安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B745%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [巴歌浪小聚所居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%89%E5%BE%A9%E5%8C%97%E8%B7%AF26%E5%B7%B710%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [老同安小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E5%90%8C%E5%AE%89%E8%A1%9724%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [拾米 to go](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E6%B3%89%E6%BA%90%E8%B7%AF12%E8%99%9F) · 北投區 — 缺 **評分、價位、電話**
+- [ ] [小天使精釀啤酒餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5107%E5%B7%B75%E5%BC%847%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [臺虎居餃屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%87%91%E8%8F%AF%E8%A1%97155%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [23 Public Craft Beer 精釀啤酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5332%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [掌門精釀啤酒餐廳 台北大巨蛋店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5515%E8%99%9FD%E4%B9%8B1035) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [酒桔 Sake kinkan](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B716%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [羊騷殿 台北忠孝店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B752%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [DOMO Yakitori 炭火燒鳥](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E9%80%B8%E4%BB%99%E8%B7%AF42%E5%B7%B715%E8%99%9F1%E6%A8%93) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [石原商店 中山](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5121%E5%B7%B727%E4%B9%8B1%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [大阪燒肉雙子 Futago 林森店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5132%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [醉忘川](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B516%E8%99%9F1%E6%A8%93) · 大同區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [阿薄郎台式小酒館 三郎南西店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF7%E8%99%9F2%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [雞老闆 桶仔雞 景美店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E6%96%87%E8%A1%9727%E8%99%9F) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [倆串串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%8C%A6%E5%B7%9E%E8%A1%97170%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [炭夕 炭火小料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B775%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [極品串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E7%91%9E%E5%85%89%E8%B7%AF111%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [達浪韓國串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF465%E5%B7%B716%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [火人串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%85%A7%E6%B1%9F%E8%A1%9756%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [歐買尬日式海鮮串燒 市民店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5169%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [雞老爺藥膳桶仔雞](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B540%E5%B7%B715%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [雞老闆 桶仔雞 萬隆店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%BA%94%E6%AE%B569%E8%99%9F) · 文山區 — 缺 **評分、價位、電話**
+- [ ] [元味碳烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%B1%B1%E8%B7%AF188%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [洋介 小料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E9%95%B7%E6%98%A5%E8%B7%AF498%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [Birdy Yakitori 燒鳥狂想曲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A8%82%E7%BE%A4%E4%B8%89%E8%B7%AF303%E8%99%9F2F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [夙席 深夜炭火串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B58%E5%B7%B718%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [參拾尋味](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5160%E5%B7%B719%E5%BC%843%E8%99%9F1%E6%A8%93) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [喜果屋串燒鍋物](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5107%E8%99%9F) · 內湖區 — 缺 **評分、價位、電話**
+- [ ] [川楓酒食館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%9B%99%E5%9F%8E%E8%A1%9718%E5%B7%B713%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [熊賀酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5142%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [碳一串燒 & bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%BA%B7%E5%AE%9A%E8%B7%AF287%E5%B7%B730%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [鳥心](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B531%E5%B7%B76%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [杺日式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8C%97%E8%B7%AF29%E8%99%9F) · 士林區 — 缺 **評分、價位、電話**
+- [ ] [京都八坂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF119%E5%B7%B722%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [串在一起平價串燒 中山店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF132%E8%99%9F1%E6%A8%93) · 大同區 — 缺 **評分、價位、電話**
+- [ ] [京丘 燒鳥酒処 延吉店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BB%B6%E5%90%89%E8%A1%97131%E5%B7%B73%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [微醺 民生東路](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B593%E5%B7%B72%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [十八居酒棧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5248%E5%B7%B717%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [先發炙人 串燒小酌](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%90%89%E6%9E%97%E8%B7%AF127%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [Wineswee 威士威 中信南港店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E7%B6%93%E8%B2%BF%E4%BA%8C%E8%B7%AF188%E4%B9%8B1%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [焦糖楓串燒 通化直營店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%8C%96%E8%A1%9748%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [一氣水產浜燒專門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B591%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [信宅 食堂餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%80%9A%E5%AE%89%E8%A1%9788%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [焦糖楓 西門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF46%E8%99%9F) · 萬華區 — 缺 **評分、價位、電話**
+- [ ] [酒窩 民生店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%B0%91%E7%94%9F%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B58%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [攏玥彡 Bistro 小酌夜食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%8D%97%E6%B8%AF%E8%B7%AF%E4%B8%80%E6%AE%B587%E8%99%9F) · 南港區 — 缺 **評分、價位、電話**
+- [ ] [維新酒肴](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B581%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [串燒-殿 敦南店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5160%E5%B7%B724%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [破壞者珈琲食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5366%E5%B7%B727%E8%99%9F) · 松山區 — 缺 **評分、價位、電話**
+- [ ] [八-HACHI](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF107%E5%B7%B748%E8%99%9F) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [鳥本 yakitori 炭火燒鳥](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5138%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [庸人串燒 吉林店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%90%89%E6%9E%97%E8%B7%AF240%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、電話**
+- [ ] [東京 烟火気 昭和酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%B8%82%E6%B0%91%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B574%E8%99%9F%E4%B8%80%E6%A8%93) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [酒桃 Sake momo](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF456%E5%B7%B76%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [二十番 酒食料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BE%B7%E6%83%A0%E8%A1%9720%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [舊丘串燒 大安](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%A8%82%E5%88%A9%E8%B7%AF62%E8%99%9F) · 大安區 — 缺 **評分、價位、電話**
+- [ ] [鯉魚樂樂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF23%E8%99%9F) · 松山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Tempo House Restaurant & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%8C%97%E8%B7%AF%E4%BA%8C%E6%AE%B512%E8%99%9F) · 中山區 — 缺 **價位、電話**
+- [ ] [玉露 YORU Bar&Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF243%E8%99%9F1%E6%A8%93) · 大同區 — 缺 **價位、電話**
+- [ ] [The 2 Point](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%98%89%E8%88%88%E8%A1%97216%E5%B7%B75%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [無心戒酒互助會 成都分會](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%88%90%E9%83%BD%E8%B7%AF27%E5%B7%B710%E8%99%9F) · 萬華區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Poetry 如詩](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%A0%A4%E9%A0%82%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5466%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [LE ROOM at MAD HOUSE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B568%E8%99%9F2%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間**
+- [ ] [黑松酒覓 松山三民店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B5180%E8%99%9F) · 松山區 — 缺 **評分、價位、營業時間**
+- [ ] [飲覓 The Social Sips](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%97241%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [微型精釀啤酒吧 Beer Geek](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%B0%B8%E5%90%89%E8%B7%AF8%E8%99%9F) · 信義區 — 缺 **評分、價位**
+- [ ] [GIMME 信義新光A8店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E9%AB%98%E8%B7%AF12%E8%99%9F3%E6%A8%93) · 信義區 — 缺 **評分、價位**
+- [ ] [UCHI 吾居炭火餐酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5223%E5%B7%B759%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位**
+- [ ] [Sappho Live Jazz](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF500%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間**
+- [ ] [小地方 seams](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E9%87%91%E9%96%80%E8%A1%976%E4%B9%8B7%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [老屁股](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%B8%89%E6%AE%B538%E8%99%9F2%E6%A8%93) · 中正區 — 缺 **評分、價位、營業時間、電話**
 
-### 新北市（18 間待補）
+### 新北市（258 間待補）
 
 - [ ] [多崎作 — The Ferrymen](https://www.google.com/maps/search/?api=1&query=%E5%A4%9A%E5%B4%8E%E4%BD%9C%20%E2%80%94%20The%20Ferrymen%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80) · 淡水區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [瀑布隔壁Bar](https://www.google.com/maps/search/?api=1&query=%E7%80%91%E5%B8%83%E9%9A%94%E5%A3%81Bar%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80) · 瑞芳區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [Chill Home 邱宅](https://www.google.com/maps/search/?api=1&query=Chill%20Home%20%E9%82%B1%E5%AE%85%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%A8%B9%E6%9E%97%E5%8D%80) · 樹林區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [CAJU](https://www.google.com/maps/search/?api=1&query=CAJU%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80) · 板橋區 — 缺 **評分、價位、地址、營業時間、電話**
-- [ ] [Bar Aku](https://www.google.com/maps/search/?api=1&query=Bar%20Aku%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80) · 板橋區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [CAJU](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF37-2%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [Bar Aku](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5269%E8%99%9F2%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [Bar Ripple](https://www.google.com/maps/search/?api=1&query=Bar%20Ripple%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80) · 永和區 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [暖流](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%A7%80%E5%85%89%E8%A1%9756-1%E8%99%9F) · 板橋區 — 缺 **評分**
 - [ ] [Asia 49 亞洲料理及酒廊](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%B0%E7%AB%99%E8%B7%AF16%E8%99%9F49%E6%A8%93) · 板橋區 — 缺 **評分**
@@ -198,20 +777,290 @@
 - [ ] [木餐酒館 Wood Bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5226%E5%B7%B712%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、營業時間**
 - [ ] [山雀](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF108%E5%B7%B73%E8%99%9F1%E6%A8%93) · 蘆洲區 — 缺 **評分、營業時間、電話**
 - [ ] [萬事如意](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80%E6%98%8E%E8%A3%A1%E8%B7%AF120%E8%99%9F) · 瑞芳區 — 缺 **評分、營業時間**
+- [ ] [BinB書䏱 Bar in Book](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%89%E6%AE%B5140%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [月餐酒館 Moon bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B535%E8%99%9F2F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [橙子美式炭烤餐廳](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5318%E5%B7%B726%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [Billy野豬精釀啤酒 bravo bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5128%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [瓢記 PIAO JI 板橋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%8E%92%E5%85%89%E8%B7%AF16%E5%B7%B726%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [Le Puzzle Creperie & Bar 法式薄餅小酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5285%E5%B7%B72%E5%BC%8430%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [90's Dining Bar 酒食人餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5124%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [葵餐酒館 Aoi bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B588%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [晨時 MorningTimeBar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B52%E5%B7%B745%E5%BC%843%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [語你。酒食製作](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9769%E8%99%9F) · 中和區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Catmint Cafe & Bar 貓草餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E5%AE%89%E5%B9%B3%E8%B7%AF190%E8%99%9F) · 中和區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar千手 Bar Senju](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E5%AE%89%E5%B9%B3%E8%B7%AF109%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [賈Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E5%9C%93%E9%80%9A%E8%B7%AF173%E8%99%9FA%E5%AE%A4) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [BIBO日咖夜酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E6%96%B0%E8%A1%97182%E8%99%9F1%E6%A8%93) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [微光 Moonlit](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF182%E5%B7%B721%E8%99%9FB1) · 淡水區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [微醺吉他 Live Bar 民歌音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF7%E8%99%9F2%E6%A8%93) · 淡水區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [樹下餐酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF182%E5%B7%B720%E8%99%9F) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [Test No.100](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E6%B0%B4%E6%BA%90%E8%A1%97%E4%BA%8C%E6%AE%B5100%E8%99%9F1%E6%A8%93) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [Bar Salix 煽 in RC](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF233%E4%B9%8B2%E8%99%9F3%E6%A8%93) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [Unicorn Cafe & Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%80%9D%E6%BA%90%E8%B7%AF482%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [Answer 安森](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF490%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [Sipping Bistro 啜飲餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF603%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [The I-tipsy 愛微醺餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF879%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [Night&Night Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%96%B0%E8%8E%8A%E8%B7%AF395%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [H&W Restaurant and Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF%E4%B8%89%E6%AE%B565%E5%B7%B75%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [丸盛串燒酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%89%E5%92%8C%E8%B7%AF%E4%B8%89%E6%AE%B582%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [神居居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%89%E6%B0%91%E8%A1%97146%E5%B7%B77%E8%99%9F1%E6%A8%93) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [正義冷飲部](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E6%AD%A3%E7%BE%A9%E5%8D%97%E8%B7%AF86%E5%B7%B720%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [醉焉樓 熱炒餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF%E4%B8%80%E6%AE%B5316%E8%99%9F) · 汐止區 — 缺 **評分、價位、電話**
+- [ ] [鹿 restaurant 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E8%B2%9E%E8%B7%AF71%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [Doze GI Bistro 杜菇餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF213%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [The Hammer](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF9%E5%B7%B714%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [薰花日式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF532%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [暖流 WarmFlow](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%A7%80%E5%85%89%E8%A1%9756%E4%B9%8B1%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [昔日大飯店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%A3%95%E6%B0%91%E8%A1%97133%E5%B7%B72%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [La Birreria by TurningTable 荖酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E5%AE%89%E8%A1%9711%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BRAVO Bar & Grill](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%B2%B4%E8%88%88%E8%B7%AF114%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [That's ok 괜찮아 韓式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E5%85%89%E6%A6%AE%E8%B7%AF34%E8%99%9F1%E6%A8%93) · 蘆洲區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [My Home cafe 巧森咖啡](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E9%87%91%E5%9F%8E%E8%B7%AF%E4%B8%80%E6%AE%B5112%E4%B9%8B1%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [瀧居居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF516%E4%B9%8B40%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [海神弄局餐酒bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BF%9D%E5%B9%B3%E8%B7%AF188%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [Secret 絲昆忒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%96%B0%E6%B3%B0%E8%B7%AF178%E8%99%9F2%E6%A8%93) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [三颯舞串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E6%9D%B1%E8%B7%AF47%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [The 41 Bistro 肆拾壹號英式小酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E5%BE%97%E5%92%8C%E8%B7%AF41%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [定格餐酒 Dingge Bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E5%92%8C%E8%B7%AF421%E5%B7%B74%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [李芙蓉 bistro](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%A4%A7%E8%B1%90%E8%B7%AF76%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [森 BAR MORI](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%96%87%E5%8C%96%E4%B8%89%E8%B7%AF%E4%B8%80%E6%AE%B5249%E5%B7%B740%E8%99%9F%E4%B8%80%E6%A8%93) · 林口區 — 缺 **評分、價位、電話**
+- [ ] [9% 酒趴串燒Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5357%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [阿妹茶酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80%E5%B8%82%E4%B8%8B%E5%B7%B720%E8%99%9F) · 瑞芳區 — 缺 **評分、價位、電話**
+- [ ] [ROBATA BISTRO 爐端餐酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF58%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [棲木商行 ChillMoon](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5263%E5%B7%B718%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [這兒那兒餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5249%E5%B7%B71%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [夜葉食堂 三重店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%B8%80%E6%AE%B5170%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [串岐日式居酒屋 江翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5369%E5%B7%B78%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [相伴 アルコール串燒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%BA%94%E6%AE%B571%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [紅紅木串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%B8%80%E6%AE%B5174%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 三重自強店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%B8%80%E6%AE%B5230%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 永和店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E8%B2%9E%E8%B7%AF299%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 中和環球旗艦店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%89%E6%AE%B538%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [町燒酒食](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%A4%A8%E5%89%8D%E8%A5%BF%E8%B7%AF46%E5%B7%B73%E4%B9%8B1%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [隱居 いざかや 江子翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5349%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [酒聚](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E5%AE%89%E8%B7%AF175%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [千杯不醉](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5201%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [崧匠燒鳥屋台 土城店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E7%AB%8B%E5%BE%B7%E8%B7%AF135%E5%B7%B724%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [弄爹 Nonde 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BF%9D%E5%B9%B3%E8%B7%AF180%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [壹玖玖貳 深夜食堂 永和店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BF%9D%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5162%E5%B7%B72%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [炭吉郎 板橋居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5295%E8%99%9F%E4%B8%80%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [暮樂町居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5127%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [招酒晚五 IZAKAYA](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%BB%81%E6%84%9B%E8%A1%9722%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 蘆洲集賢店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E9%9B%86%E8%B3%A2%E8%B7%AF216%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [醇串食代](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E5%B9%B3%E8%B7%AF311%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [熊賀串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF31%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [禾舍日式炭烤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF57%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [老王炸烤 新莊店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E5%B9%B8%E7%A6%8F%E8%B7%AF86%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [花之偈居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5421%E5%B7%B719%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [串燒殿 板橋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5113%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [大樂 串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9792%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [鳥藏 燒き鳥居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5197%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [日向大眾酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E9%87%91%E5%9F%8E%E8%B7%AF%E4%B8%89%E6%AE%B5116%E5%B7%B711%E5%BC%843%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [一番町日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%BB%81%E5%8C%96%E8%A1%9764%E5%B7%B73%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [鏊屋 新莊店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF881%E4%B9%8B10%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [鏊屋 三重店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%81%8E%E5%9C%B3%E8%A1%9788%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [貳丁目 酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B550%E8%99%9F1%E6%A8%93) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [杉男串 酒塲](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%BC%A2%E7%94%9F%E8%A5%BF%E8%B7%AF38%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [鏊屋 蘆洲店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF110%E5%B7%B76%E8%99%9F1%E6%A8%93) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [久天居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5300%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 竹圍店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF145%E5%B7%B73%E8%99%9F) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [壹玖玖貳 深夜食堂 板橋店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BF%E6%96%B0%E8%B7%AF119%E4%B9%8B1%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [工地饗夜堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E4%B8%AD%E5%A4%AE%E4%B8%89%E8%A1%973%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [黑三代目](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF22%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [老串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BF%E6%96%B0%E8%B7%AF200%E5%B7%B76%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [隱居風味居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%B1%E9%96%80%E8%A1%9730%E4%B9%8B1%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 土城店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF%E4%B8%80%E6%AE%B5149%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [後樂園町](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%8E%92%E5%85%89%E8%B7%AF16%E5%B7%B734%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 三重店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%87%8D%E9%99%BD%E8%B7%AF%E4%B8%89%E6%AE%B5103%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [老串角 板橋中山店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5429%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老字號居酒屋 板橋長江店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%95%B7%E6%B1%9F%E8%B7%AF%E4%B8%80%E6%AE%B5143%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老味噌居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF231%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [赫炙串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%B0%91%E6%A8%82%E8%A1%9753%E8%99%9F1%E6%A8%93) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [同樂町 炭燒酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E4%B8%89%E6%A8%B9%E8%B7%AF308%E8%99%9F) · 三峽區 — 缺 **評分、價位、電話**
+- [ ] [簏籩串場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF60%E4%B9%8B9%E8%99%9F) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [什串居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E8%B2%9E%E8%B7%AF324%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [摩多居酒屋 新莊廟街](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%96%B0%E8%8E%8A%E8%B7%AF483%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [漁網居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5234%E5%B7%B724%E5%BC%844%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [小五郎居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF%E4%BA%8C%E6%AE%B53%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [杉男串 酒塲 府中店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF48%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老字號居酒屋 縣民店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5156%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [醉衍居 居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E5%BE%97%E5%92%8C%E8%B7%AF17%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [老八風居酒屋 江翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5182%E5%B7%B77%E5%BC%843%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [築月 居酒餐屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%80%E6%AE%B531%E5%B7%B79%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老八風居酒屋 板橋店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF34%E5%B7%B78%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [鳩澤郎居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF150%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [IKKI 深夜食堂居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5135%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [Cow杯居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%B8%AF%E8%B7%AF570%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [舞鶴居酒食](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E5%92%8C%E8%B7%AF319%E8%99%9F) · 永和區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [田川町串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E6%B0%91%E7%BE%A9%E8%A1%9731%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [四貝串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E8%B2%9E%E8%B7%AF90%E8%99%9F1%E6%A8%93) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [京都清水居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF51%E8%99%9F) · 林口區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 新莊中華店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5105%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 永和店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF576%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 淡水新市店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E6%96%B0%E5%B8%82%E4%B8%80%E8%B7%AF%E4%B8%89%E6%AE%B5143%E8%99%9F%E4%B9%8B1) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [蔦燒日式居酒屋 三重店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%9B%86%E8%8B%B1%E8%B7%AF132%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [和本津居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF125%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [老味噌居酒屋 板橋新埔店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%90%AC%E6%9D%BF%E8%B7%AF11%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [炭伙 居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%87%8D%E6%96%B0%E8%B7%AF%E4%BA%8C%E6%AE%B529%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 板橋江翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5182%E5%B7%B77%E5%BC%8415%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [金久川日式居酒屋 Kin Hisakawa](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF1%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [大村武串燒居酒屋 江翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5182%E5%B7%B77%E5%BC%847%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [雷焱居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%8A%9B%E8%A1%8C%E8%B7%AF%E4%BA%8C%E6%AE%B5107%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [御村居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF368%E5%B7%B710%E5%BC%846%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [老藏野炭火居酒屋 板橋江翠店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5353%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 新莊店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF309%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [坂上源炭火酒場 永寧居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%B7%AF%E4%B8%89%E6%AE%B556%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [參堂炭火居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B542%E4%B9%8B4%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老味噌串燒居酒屋 板橋店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5255%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [鶴料居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B579%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [老串角居酒屋 蘆洲店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%AD%E5%8E%9F%E8%B7%AF26%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [老味噌居酒屋 景安店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E5%B9%B3%E8%B7%AF468%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [老王炸烤 北新店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF%E4%B8%89%E6%AE%B578%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [老味噌居酒屋 三重店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%87%8D%E6%96%B0%E8%B7%AF%E4%BA%8C%E6%AE%B546%E4%B9%8B6%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [品夜現代居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%AD%E5%8E%9F%E8%B7%AF53%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [吾吉炭火居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E4%B8%AD%E5%8E%9F%E8%B7%AF49%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [壹酒酒貳 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E7%A6%8F%E5%92%8C%E8%A1%976%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [吃得起居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80%E8%82%B2%E8%B3%A2%E8%A1%972%E8%99%9F) · 鶯歌區 — 缺 **評分、價位、電話**
+- [ ] [笑匠居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%85%AC%E5%9C%92%E8%A1%9734%E5%B7%B720%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [慢慢串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF46%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [緣酒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF%E4%B8%89%E6%AE%B515%E5%B7%B75%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [芳樂稷串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF%E4%BA%8C%E6%AE%B568%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [藏九居 居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E9%9B%99%E9%B3%B3%E8%B7%AF101%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [成 居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E5%B9%B8%E7%A6%8F%E8%B7%AF14%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [大名串燒居酒屋 だいみょう](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF171%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [六食酒串](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF%E4%B8%89%E6%AE%B5216%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [斗町313 居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E6%98%8E%E5%B3%B0%E8%A1%97313%E8%99%9F1%E6%A8%93) · 汐止區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [蔦燒日式居酒屋 蘆洲店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E9%95%B7%E6%A6%AE%E8%B7%AF207%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [友樂町居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF680%E5%B7%B73%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [串明饄日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%A4%A8%E5%89%8D%E8%A5%BF%E8%B7%AF168%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [博串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF60%E4%B9%8B7%E8%99%9F) · 淡水區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [邱比特串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%B8%80%E6%AE%B58%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [宅丁亭](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%AD%E6%AD%A3%E5%8D%97%E8%B7%AF62%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [蘆洲士林串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E5%85%89%E8%8F%AF%E8%B7%AF185%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [九一酒食](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF342%E4%B9%8B1%E8%99%9F) · 林口區 — 缺 **評分、價位、電話**
+- [ ] [暖燈 酒肴小料理](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%AE%89%E5%BA%B7%E8%B7%AF%E4%BA%8C%E6%AE%B585%E5%B7%B72%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [崧匠燒鳥屋台 三峽店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF67%E5%B7%B732%E8%99%9F) · 三峽區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [玖眾串燒食堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E4%BA%8C%E6%AE%B599%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [洪記碳烤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E9%A0%AD%E5%89%8D%E8%B7%AF27%E4%B9%8B41%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [泰夯串燒2號店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%8B%B1%E5%A3%AB%E8%B7%AF14%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [向日軒 Himawariken 三重日式串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E6%8D%B7%E9%81%8B%E8%B7%AF37%E5%B7%B71%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [豪鳥串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E6%AD%A3%E7%BE%A9%E5%8C%97%E8%B7%AF33%E5%B7%B755%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [搏一杯串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%B8%AF%E4%B8%80%E8%A1%979%E8%99%9F%E4%B8%80%E6%A8%93) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [隱居 いざかや 永貞店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E8%B2%9E%E8%B7%AF289%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [米炭火燒肉小酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E5%AE%89%E8%B7%AF38%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [大關 Oden](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%B8%AD%E5%92%8C%E8%B7%AF501%E5%B7%B72%E4%B9%8B3%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [壹烤天下](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%87%91%E9%96%80%E8%A1%97248%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [邱比特串燒 新店店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%85%89%E6%98%8E%E8%A1%97183%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [過三關](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5130%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [捌千代酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5114%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [正宗湘味 炸烤串串](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E9%BE%8D%E9%96%80%E8%B7%AF68%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [夜葉食堂 新店店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF110%E8%99%9F1%E6%A8%93) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [串門 汐止](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF211%E5%B7%B728%E8%99%9F) · 汐止區 — 缺 **評分、價位、電話**
+- [ ] [IKKI 深夜食堂 板橋店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5439%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [後樂町日式大眾居食屋 大坪林店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E5%8C%97%E6%96%B0%E8%B7%AF%E4%B8%89%E6%AE%B5151%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [尚紅串燒酒場鹽酥雞](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%BB%81%E6%84%9B%E8%A1%97640%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [愛好人串燒酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80%E4%B8%AD%E6%AD%A3%E4%B8%80%E8%B7%AF62%E5%B7%B740%E8%99%9F%E4%B9%8B7) · 鶯歌區 — 缺 **評分、價位、電話**
+- [ ] [邊境串燒 wildbbq 新莊](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF147%E4%B9%8B5%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [品都串燒 永和](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF5%E5%B7%B74%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [貳五八串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%87%B7%E4%BB%81%E8%A1%9759%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [純韵日式燒烤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E8%A3%95%E6%B0%91%E8%B7%AF92%E5%B7%B726%E5%BC%846%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [旭飛酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E5%AD%B8%E6%88%90%E8%B7%AF287%E8%99%9F) · 三峽區 — 缺 **評分、價位、電話**
+- [ ] [路邊烤肉 wildbbq 淡水滬尾](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5188%E8%99%9F) · 淡水區 — 缺 **評分、價位、電話**
+- [ ] [食柒串烤店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF111%E8%99%9F) · 新店區 — 缺 **評分、價位、電話**
+- [ ] [鳥籠炭火燒鳥](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%96%87%E5%8C%96%E4%B8%80%E8%B7%AF%E4%B8%80%E6%AE%B5188%E4%B9%8B1%E8%99%9F) · 林口區 — 缺 **評分、價位、電話**
+- [ ] [熊酌 日式餐酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E6%99%AF%E5%B9%B3%E8%B7%AF545%E5%B7%B71%E5%BC%841%E8%99%9F1%E6%A8%93) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [酉時串燒酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%85%AC%E5%9C%92%E8%A1%9734%E5%B7%B710%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [大掌櫃 酒食場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%B7%AF%E4%B8%80%E6%AE%B577%E4%B9%8B1%E8%99%9F) · 土城區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [隱板串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF379%E5%B7%B71%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [漁道酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%80%9D%E6%BA%90%E8%B7%AF445%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [軟爛囝仔 Lan Nua Yin A](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%91%9E%E5%AE%89%E8%A1%9767%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [伊豆讚串烤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%87%8D%E6%85%B6%E8%B7%AF221%E4%B9%8B6%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [酒客串燒 GOOD TASTE](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%B0%91%E6%9C%89%E8%A1%9760%E8%99%9F) · 林口區 — 缺 **評分、價位、電話**
+- [ ] [無名いざかや no-name Izakaya](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BF%9D%E5%B9%B3%E8%B7%AF50%E5%B7%B72%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [二哥串烤 新莊分店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E7%A6%8F%E5%A3%BD%E8%A1%97108%E8%99%9F) · 新莊區 — 缺 **評分、價位、電話**
+- [ ] [呷霸串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF168%E8%99%9F) · 汐止區 — 缺 **評分、價位、電話**
+- [ ] [石炭火考](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%AD%E6%AD%A3%E5%8C%97%E8%B7%AF23%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [春吉串燒烤肉](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E5%A4%A7%E6%99%BA%E8%A1%9755%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [來漁客夜の食堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%AF%A4%E8%A1%8C%E8%B7%AF%E4%BA%8C%E6%AE%B596%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [日樂酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%8D%80%E9%81%8B%E8%B7%AF31%E8%99%9F) · 板橋區 — 缺 **評分、價位、電話**
+- [ ] [暄 Hsuan 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E9%95%B7%E6%A6%AE%E8%B7%AF470%E8%99%9F) · 蘆洲區 — 缺 **評分、價位、電話**
+- [ ] [串燒吧!火鳥](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80%E7%B2%97%E5%9D%91%E5%8F%A3%E8%B7%AF21%E4%B9%8B1%E8%99%9F) · 瑞芳區 — 缺 **評分、價位、電話**
+- [ ] [濠野 海鮮烤物](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E8%87%AA%E5%BC%B7%E8%B7%AF%E4%B8%80%E6%AE%B52-1%E8%99%9F) · 三重區 — 缺 **評分、價位、電話**
+- [ ] [新の店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E6%B0%B8%E5%85%83%E8%B7%AF130%E8%99%9F) · 永和區 — 缺 **評分、價位、電話**
+- [ ] [漁火酒居](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%BA%8C%E6%AE%B5182%E5%B7%B75%E5%BC%842%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [大春串燒夯豆腐](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%B1%E5%9D%91%E5%8D%80%E6%B7%B1%E5%9D%91%E8%A1%97162%E4%B9%8B1%E8%99%9F) · 深坑區 — 缺 **評分、價位、電話**
+- [ ] [烤站串燒居酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E5%AE%9C%E5%AE%89%E8%B7%AF71%E8%99%9F1%E6%A8%93) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [隨意燒烤堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E8%A3%95%E6%B0%91%E8%B7%AF137%E8%99%9F) · 土城區 — 缺 **評分、價位、電話**
+- [ ] [雞酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%A8%B9%E6%9E%97%E5%8D%80%E6%9D%B1%E6%A6%AE%E8%A1%971%E8%99%9F) · 樹林區 — 缺 **評分、價位、電話**
+- [ ] [夯軌串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5113%E8%99%9F) · 中和區 — 缺 **評分、價位、電話**
+- [ ] [黑小黑串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E6%96%B0%E5%8C%97%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5376%E8%99%9F) · 新莊區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [LUMI Bar 星空酒吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5220%E8%99%9F18%E6%A8%93) · 板橋區 — 缺 **評分、價位**
+- [ ] [霧語 Whisper](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%96%87%E5%8C%96%E4%B8%89%E8%B7%AF%E4%B8%80%E6%AE%B5225%E5%B7%B78%E8%99%9F) · 林口區 — 缺 **評分、價位、營業時間**
+- [ ] [小滿 土城深夜食堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E5%93%A1%E6%9E%97%E8%A1%9710%E8%99%9F) · 土城區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Aviation 放空吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%87%8D%E6%85%B6%E8%B7%AF13%E5%B7%B71%E8%99%9F2%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [KI KI CO CO](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%85%AC%E5%9C%92%E8%A1%9734%E5%B7%B76%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Muse 板橋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%95%B7%E6%B1%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5126%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [安靜小酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF202%E5%B7%B77%E5%BC%842-3%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Drunken Moon](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E8%A5%BF%E9%96%80%E8%A1%9734%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [海神弄局餐酒吧 板橋旗艦店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%87%8D%E6%85%B6%E8%B7%AF26%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [人文工坊](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%85%AC%E5%9C%92%E8%A1%9734%E5%B7%B726%E8%99%9FB1) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Chennel 1 bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BF%E6%96%B0%E8%B7%AF119%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [我們不要傷心了](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF%E4%B8%80%E6%AE%B5219-5%E8%99%9F2%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [營酌 Tavo Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B550%E5%B7%B728%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [印相餐酒 Tales in Focus Bistro Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BF%E6%96%B0%E8%B7%AF127%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar 98](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B58%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [ArkaWynn Bar 阿卡偉恩酒吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B592-1%E8%99%9F1%E6%A8%93) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [1988餐館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B529%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [認真餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%B8%A3%E6%B0%91%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B596-1%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [好窩 OK bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%8D%97%E9%9B%85%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B599%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [雋所](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BE%E6%B1%9F%E8%A1%9717%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Area 61](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%87%E8%81%96%E8%A1%9761%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [26餐酒 Mystery](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%A4%A8%E5%89%8D%E6%9D%B1%E8%B7%AF26%E8%99%9F3%E6%A8%93%E4%B9%8B5) · 板橋區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Lane 72 Bistro 板橋店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9D%BE%E6%B1%9F%E8%A1%9774%E8%99%9F) · 板橋區 — 缺 **評分、價位、營業時間、電話**
 
-### 基隆市（9 間待補）
+### 基隆市（39 間待補）
 
 - [ ] [Bad Mama 黑媽](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%80%E8%B7%AF34%E5%B7%B75%E8%99%9F) · 仁愛區 — 缺 **評分**
-- [ ] [艾克猴 The Alcohol Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%BF%A0%E4%B8%80%E8%B7%AF3%E5%B7%B723%E8%99%9F) · 仁愛區 — 缺 **評分**
+- [ ] [艾克猴 The Alcohol Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%BA%8C%E8%B7%AF93%E5%B7%B71%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分**
 - [ ] [EAT WIN 食運糖水鋪](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E4%BB%81%E5%9B%9B%E8%B7%AF13%E4%B9%8B1%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分**
 - [ ] [Squid Bar 魷魚啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF98%E5%B7%B718%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分、價位、電話**
 - [ ] [避風港精釀 Haven Taproom & Bottle Shop](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF98%E5%B7%B75%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分、價位**
 - [ ] [BZ corner 私房音樂餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF106%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、電話**
 - [ ] [人參民謠小屋 Ginsengcafe Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%80%E8%B7%AF34%E5%B7%B72%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、電話**
-- [ ] [Dope Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E7%BE%A9%E4%B8%80%E8%B7%AF20%E5%B7%B71%E8%99%9F) · 仁愛區 — 缺 **評分、電話**
+- [ ] [Dope Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%A9%E4%B8%80%E8%B7%AF20%E5%B7%B71%E8%99%9F) · 中正區 — 缺 **評分、電話**
 - [ ] [啤咖酒](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E5%AD%9D%E4%B8%80%E8%B7%AF23%E5%B7%B73%E5%BC%845%E8%99%9F) · 仁愛區 — 缺 **評分、電話**
+- [ ] [樂海海鮮碳烤Club](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E5%AE%89%E6%A8%82%E5%8D%80%E6%B9%96%E6%B5%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5166%E8%99%9F) · 安樂區 — 缺 **評分、價位、電話**
+- [ ] [夏隆咖啡 Shalom Cafe](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E7%BE%A9%E5%85%AD%E8%B7%AF38%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [媽媽樂酒吧 Motherfunk Studio](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%8A%89%E9%8A%98%E5%82%B3%E8%B7%AF6%E5%B7%B725%E4%B9%8B25%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [享喝吧](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%BF%A1%E4%B8%80%E8%B7%AF156%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [螢火 Hotarubi](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%A9%E4%BA%8C%E8%B7%AF2%E5%B7%B71%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [良作居食屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%A9%E4%BA%8C%E8%B7%AF190%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [擇食居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%80%E8%B7%AF23%E5%B7%B71%E5%BC%842%E8%99%9F) · 仁愛區 — 缺 **評分、價位、電話**
+- [ ] [富哥 燒烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E4%B8%80%E8%B7%AF102%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [饗㵑居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E7%BE%A9%E5%85%AD%E8%B7%AF21%E8%99%9F) · 信義區 — 缺 **評分、價位、電話**
+- [ ] [在水](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%B8%AF%E8%A5%BF%E8%A1%9721%E8%99%9F) · 仁愛區 — 缺 **評分、價位、電話**
+- [ ] [小樽食堂 基隆](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E7%BE%A9%E4%B8%89%E8%B7%AF5%E8%99%9F) · 中正區 — 缺 **評分、價位、電話**
+- [ ] [微醺串燒站 Wei-Xun Skewers](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF98%E5%B7%B714%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分、價位、電話**
+- [ ] [暖暮甜廚 Warm Light Dining](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%B8%AF%E8%A5%BF%E8%A1%9717%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、價位、電話**
+- [ ] [啾啾咖啡](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E5%AE%89%E6%A8%82%E5%8D%80%E6%B9%96%E6%B5%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5101%E8%99%9F) · 安樂區 — 缺 **評分、價位、電話**
+- [ ] [天聖 525 酒食館](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF525%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Casa Picasso 畢加索餐廳](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF527%E8%99%9F) · 中正區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [橙 lounge Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E4%BF%A1%E4%B8%80%E8%B7%AF96%E5%B7%B71%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SICILIA 西西里酒吧](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E4%BB%81%E4%BA%8C%E8%B7%AF233%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜漫 Slow Night](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF73%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [派對不倒翁 RolyPoly Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF83%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [貳樓 Second floor Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%84%9B%E4%B8%89%E8%B7%AF33%E8%99%9F2%E6%A8%93) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Q BAR](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E4%BB%81%E4%B8%80%E8%B7%AF293%E5%B7%B71%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [橘子酒吧Orange](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E4%BB%81%E4%B8%89%E8%B7%AF11-2%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [PAY ME 酒吧](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%89%E8%B7%AF30%E5%B7%B729%E8%99%9F1%E6%A8%93) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [哥倫布 Columbus Bar](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%89%E8%B7%AF30%E5%B7%B723%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [那間居酒屋 Najian Izakaya](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E7%B2%BE%E4%B8%80%E8%B7%AF9-5%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒食伍夯](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%B1%E4%BF%A1%E8%B7%AF312%E8%99%9F) · 信義區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SHITO SHITO 現代居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E5%AD%9D%E4%B8%80%E8%B7%AF111%E8%99%9F) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Tori Kun 鳥勛](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E4%BB%81%E6%84%9B%E5%8D%80%E6%88%90%E5%8A%9F%E4%B8%80%E8%B7%AF88%E8%99%9F%EF%BC%88%E6%88%90%E5%8A%9F%E5%B8%82%E5%A0%B4B40%E6%94%A4%E4%BD%8D%EF%BC%89) · 仁愛區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夯酒霸熱炒串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B8%82%E6%9A%96%E6%9A%96%E5%8D%80%E6%BA%90%E9%81%A0%E8%B7%AF133%E8%99%9F) · 暖暖區 — 缺 **評分、價位、營業時間、電話**
 
-### 桃園市（14 間待補）
+### 桃園市（124 間待補）
 
 - [ ] [陸小曼 Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%A5%BF%E8%B7%AF%E4%B8%80%E6%AE%B576%E5%B7%B733%E8%99%9F) · 中壢區 — 缺 **評分**
 - [ ] [NOT Bar & bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF28%E8%99%9F) · 中壢區 — 缺 **評分**
@@ -220,96 +1069,731 @@
 - [ ] [藏匿 Hide out Lounge Bar & Bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%B7%AF76-10%E8%99%9F) · 中壢區 — 缺 **評分**
 - [ ] [醉生夢室](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5859%E8%99%9F) · 中壢區 — 缺 **評分**
 - [ ] [Jellyfish Bistro & Bar 水母餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF262%E8%99%9F) · 桃園區 — 缺 **評分**
-- [ ] [BAR SPEAKEASY II](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%85%AC%E5%85%AD%E8%A1%9721%E8%99%9F) · 桃園區 — 缺 **評分**
+- [ ] [BAR SPEAKEASY II](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E9%8E%AE%E4%B8%89%E8%A1%9783%E8%99%9F) · 桃園區 — 缺 **評分**
 - [ ] [Discharge 初](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E6%96%87%E5%8C%96%E4%BA%8C%E8%B7%AF34%E5%B7%B714%E5%BC%846-5%E8%99%9F) · 龜山區 — 缺 **評分、電話**
 - [ ] [那夜餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF1188%E8%99%9F1F-C%E5%81%B4) · 桃園區 — 缺 **評分、電話**
 - [ ] [小舊閣樓 Glow](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF109%E8%99%9F) · 中壢區 — 缺 **評分、電話**
 - [ ] [囍翻台式小酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%AF%A7%E8%A1%9721%E8%99%9F) · 桃園區 — 缺 **評分、電話**
 - [ ] [Bistro 121](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E5%85%89%E8%B7%AF121%E8%99%9F) · 桃園區 — 缺 **評分、電話**
 - [ ] [玖迴餐酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%85%88%E6%96%87%E8%B7%AF338%E8%99%9F) · 桃園區 — 缺 **評分、電話**
+- [ ] [Revel 陶醉](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF27%E8%99%9FB1) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [柚子庵 Yuzuan](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF388%E5%B7%B767%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [T2 Kitchen & Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E8%8E%8A%E4%B8%80%E8%A1%9776%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [Adam Quy](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%BB%B6%E5%B9%B3%E8%B7%AF16%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [TOBU 飛ぶ](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E9%9D%92%E6%BA%AA%E8%B7%AF%E4%B8%80%E6%AE%B5381%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [Hop In Taproom](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%96%B0%E5%9F%94%E4%B8%83%E8%A1%978%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [Hop In 精釀啤酒小舖](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%BB%A3%E5%AE%89%E8%A1%9711%E8%99%9F2%E6%A8%93) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [291手作咖哩 & 酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF291%E8%99%9F) · 龜山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Punjabi Bistro & bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF302%E5%B7%B710%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [ABV Bar & Kitchen 桃園](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%80%E8%B7%AF130%E4%B9%8B1%E8%99%9F) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [Gyrsalon 迴客室 Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%B7%AF%E4%BA%8C%E6%AE%B595%E8%99%9F1%E6%A8%93) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [SLAP!](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF111%E8%99%9F2%E6%A8%93) · 中壢區 — 缺 **評分、價位**
+- [ ] [Bar 藏 Bar Hide](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%B8%89%E5%85%89%E8%B7%AF) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [Parkject](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E9%AB%98%E9%90%B5%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B566%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [M3 Bistro 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E9%9D%92%E5%B3%B0%E8%B7%AF%E4%B8%80%E6%AE%B555%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [躲迷藏主題廚房](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF320%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [ABar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%80%E8%B7%AF2%E8%99%9F5%E6%A8%93) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [龜啤王 x 后街土狗 熱狗堡精釀吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E6%98%8E%E5%BE%B7%E8%B7%AF58%E8%99%9F) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [小料理食事處](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%BB%BA%E5%9C%8B%E8%B7%AF131%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [Mr.Q 炭火小酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%9F%94%E4%B8%80%E8%A1%9715%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [長居亭創作酒処](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%83%E5%92%8C%E4%B8%80%E8%A1%97103%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [船饕大漁居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%85%AB%E5%BE%B7%E5%8D%80%E9%95%B7%E8%88%88%E4%BA%8C%E8%B7%AF61%E8%99%9F) · 八德區 — 缺 **評分、價位、電話**
+- [ ] [熾焰手串](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%B9%B8%E7%A6%8F%E8%A1%975%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [海人直達 居酒料理](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E6%96%87%E5%8C%96%E4%B8%89%E8%B7%AF412%E8%99%9F) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [叁匠居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B5120%E4%B9%8B5%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [丸居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8D%97%E5%B9%B3%E8%B7%AF101%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [打茶串燒](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF138%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [鏊屋 林口長庚店](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%80%E8%B7%AF212%E5%B7%B713%E8%99%9F) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [八番居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF102%E5%B7%B75%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [串燒小棧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E7%A6%8F%E5%B7%9E%E4%BA%8C%E8%A1%97386%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [TORI KYU 鳥久居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%A1%83%E4%B8%80%E8%A1%9763%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [品炭焼き](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%AD%A3%E5%85%89%E4%B8%80%E8%A1%9756%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [和也 串燒專門 藝文店](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%A4%A7%E8%88%88%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B567%E4%B9%8B2%E8%99%9F1%E6%A8%93) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [今朝酒居](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%96%87%E6%99%BA%E8%B7%AF185%E8%99%9F%E4%B9%8B%E4%B8%80) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [昭和五七大衆酒場](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80%E6%96%87%E5%8C%96%E4%BA%8C%E8%B7%AF39%E8%99%9F) · 龜山區 — 缺 **評分、價位、電話**
+- [ ] [穩居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8A%9B%E8%A1%8C%E8%B7%AF162%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 桃園國豐店](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%9C%8B%E8%B1%90%E4%B8%89%E8%A1%9773%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [隼居酒屋 Hayabusa Izakaya](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%96%B0%E5%9F%94%E5%85%AB%E8%A1%9732%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [流氣串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E7%A6%8F%E5%B7%9E%E4%B8%80%E8%A1%9738%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [旭苑居酒屋 大眾酒場](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%85%88%E6%96%87%E8%B7%AF401%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [三石居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF86%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [伙串滿酒場 中壢火車站店](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%92%8C%E5%B9%B3%E8%A1%9750%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [騷居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF248%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [一麒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%9D%A4%E6%88%90%E8%A1%9792%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [阿剎利居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E4%BA%94%E8%A1%97153%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [貳拾酒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%B7%AF%E4%BA%8C%E6%AE%B5144%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [裊裊間串燒酒場](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%9F%94%E4%B8%80%E8%A1%975%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [睦月 むつき 食事町日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%9F%94%E4%BA%8C%E8%A1%97190%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [櫻木町和風小館 大眾居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%85%AB%E5%BE%B7%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%A5%BF%E8%A1%97103%E8%99%9F) · 八德區 — 缺 **評分、價位、電話**
+- [ ] [十代目 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF1405%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [十八兆居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF138%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [土佐燒炭火居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%96%B0%E5%9F%94%E5%85%AD%E8%A1%97208%E8%99%9F) · 桃園區 — 缺 **評分、價位、電話**
+- [ ] [鳥一番居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF28%E8%99%9F) · 中壢區 — 缺 **評分、價位、電話**
+- [ ] [飲居 Behide](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E5%9C%92%E5%8D%80%E9%9D%92%E6%98%87%E8%B7%AF%E4%B8%80%E6%AE%B591%E5%B7%B7121%E8%99%9F) · 大園區 — 缺 **評分、價位、電話**
+- [ ] [軟木塞義法小館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E4%B8%AD%E8%B1%90%E8%B7%AF%E4%B8%8A%E6%9E%97%E6%AE%B5295%E8%99%9F) · 龍潭區 — 缺 **評分、價位**
+- [ ] [雲頂 Cloud Night](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF28%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Backstage](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%AD%A6%E6%98%8C%E8%A1%9721%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [獨藥咖啡餐酒館 Poison Coffee Bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8A%9B%E8%A1%8C%E8%B7%AF702%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Mimi house](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E6%9C%89%E4%B8%89%E8%A1%97616%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BAR SPEAKEASY 季](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%A1%9730%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [King Bistro Bar 國王酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF306%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Chill Bar Taoyuan](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B586%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Exit/Nice Dog](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%90%8C%E5%BE%B7%E5%8D%81%E8%A1%972%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Think of Bar 太空酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF707%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [寶樂咖啡餐酒館 Polar Coffee Bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%AF%A7%E8%A1%9726%E8%99%9F1%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Monster Music Pub](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF26%E8%99%9FB1) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Shot一站音樂餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E7%B6%93%E5%9C%8B%E4%BA%8C%E8%B7%AF87%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [擺渡人酒吧 Ferryman Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF70%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [之間 Bar among](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8D%9A%E6%84%9B%E8%B7%AF73%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [惡狼傳說酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8D%97%E8%8F%AF%E8%A1%97140%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒氧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E5%85%89%E8%B7%AF121%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [紐約時代美式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5217%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [捌貳PUB](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%AF%8C%E5%9C%8B%E8%B7%AF82%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [淺草六區 ASAKUSA_ROKKU](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%85%88%E5%85%89%E8%A1%9772%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [糜鹿餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF1373%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [樹 The Tree](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF185%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [皇后區音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF278%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [JOJO啾久餐酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%85%88%E6%96%87%E8%B7%AF338%E8%99%9F1%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [玩壞 bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E7%A6%8F%E6%98%8C%E8%A1%9726%E8%99%9F4%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Sway 9 Bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%96%87%E4%B8%AD%E6%9D%B1%E8%B7%AF99%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酩酊酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF358%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Solera咖啡餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%8A%9B%E8%A1%8C%E8%B7%AF662%E5%B7%B716%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Old Vibe bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF2-2%E8%99%9F1%E6%A8%93) · 蘆竹區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Mix Bistro美式餐廳調酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E4%B8%80%E6%AE%B55%E8%99%9F2%E6%A8%93) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [法愛 Live Band 音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF72%E8%99%9FB1) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒窩BAR](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%B0%91%E5%AE%89%E8%B7%AF21%E8%99%9F) · 桃園區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [中原貳貳壹 bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%A4%A7%E4%BB%81%E4%BA%8C%E8%A1%9731%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [V bar 酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E8%88%88%E5%9C%8B%E8%B7%AF45%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一點酒意·桃花源 1.91 BISTRO](https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E9%BB%9E%E9%85%92%E6%84%8F%C2%B7%E6%A1%83%E8%8A%B1%E6%BA%90%201.91%20BISTRO%20%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80) · 中壢區 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [Barchill](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E8%88%88%E5%9C%8B%E8%B7%AF36%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [3oz 三安士](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B9%9D%E5%92%8C%E4%B8%80%E8%A1%9755%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Traveler 酒杯旅人 中原](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF708%E5%B7%B746%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [雲 Cloud](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%BB%A3%E5%B7%9E%E8%B7%AF186%E8%99%9F5%E6%A8%93) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Side By Side Coffee & Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%BB%BA%E5%9C%8B%E8%B7%AF35%E4%B9%8B2%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Small.Kitto 去哪酒吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%BB%B6%E5%B9%B3%E8%B7%AF552%E8%99%9FB1) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [烤酒Bar複合式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E7%92%B0%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B5300%E5%B7%B732%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [旦暮](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF213%E8%99%9F2%E6%A8%93) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Blu Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%98%A5%E5%BE%B7%E8%B7%AF101%E8%99%9F3%E6%A8%93) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [ONE BAR](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%89%E5%92%8C%E4%B8%89%E8%A1%9713%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [EMO勒戒所](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%97%A5%E6%96%B0%E8%B7%AF94-1%E8%99%9FB1) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [不醒人室 AKA 脆功房](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF111%E8%99%9F1%E6%A8%93) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [PIN Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF210%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [浪 Focus Music Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%96%B0%E7%94%9F%E8%B7%AF562%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [醉人餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%AF%A6%E8%B8%90%E8%B7%AF225-15%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜更かしBar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E9%9D%92%E5%B3%B0%E8%B7%AF%E4%B8%80%E6%AE%B559%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [The Oshare Club 洒落俱樂部](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF103%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [R8 Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B9%9D%E5%92%8C%E4%B8%80%E8%A1%9748%E8%99%9F2%E6%A8%93%E4%B9%8B27) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Sabar](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E7%92%B0%E5%8C%97%E8%B7%AF32%E8%99%9F) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [DROP PUB 抓吧](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E4%B8%AD%E5%A4%AE%E8%A5%BF%E8%B7%AF%E4%B8%80%E6%AE%B576%E5%B7%B75%E8%99%9F2%E6%A8%93) · 中壢區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [躲迷藏餐酒館 Hide-N-Seek Bistro](https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E4%B8%AD%E5%A3%A2%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF364%E8%99%9F%E5%B0%8D%E9%9D%A2%EF%BC%88%E5%85%89%E6%98%8E%E5%85%AC%E5%9C%92%E5%85%A7%EF%BC%89) · 中壢區 — 缺 **評分、價位、營業時間、電話**
 
-### 新竹市（5 間待補）
+### 新竹市（62 間待補）
 
 - [ ] [Bar Back Cafe](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF111%E5%B7%B71%E8%99%9F) · 東區 — 缺 **評分**
 - [ ] [Tender Cocktail Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF%E4%B8%80%E6%AE%B5542%E8%99%9F2%E6%A8%93) · 北區 — 缺 **評分**
 - [ ] [BAR SPEAKEASY](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF%E4%BA%8C%E6%AE%B5587%E8%99%9F) · 北區 — 缺 **評分**
 - [ ] [Bar Approx. 將進酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%B1%B1%E8%A1%9719%E8%99%9F2%E6%A8%93) · 東區 — 缺 **評分**
 - [ ] [inBush – bar, café, flower](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%95%B7%E6%98%A5%E8%A1%9760%E8%99%9F) · 東區 — 缺 **評分**
+- [ ] [The Choice 酌肆](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E8%B7%AF216%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [霸道啤酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%AC%E9%81%93%E4%BA%94%E8%B7%AF%E4%BA%8C%E6%AE%B5332%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [東市1001](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF84%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [ABV Bar & Kitchen 新竹關新店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E8%B7%AF173%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [Log 野筏](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%AC%E9%81%93%E4%BA%94%E8%B7%AF%E4%BA%8C%E6%AE%B5372%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [極賀燒肉專賣bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%BF%A0%E5%AD%9D%E8%B7%AF279-6%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [Jess 161 beer bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E8%A5%BF%E8%A1%97180%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [O.ops Café](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9776%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [BAR SPEAKEASY 竹](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E4%BB%81%E5%BE%B7%E8%A1%9722%E8%99%9F1%E6%A8%93) · 北區 — 缺 **評分、價位、電話**
+- [ ] [廢材串燒酒場 Skewers & Beer 關新店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E8%A5%BF%E8%A1%97159%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [炊煙裊裊炭火串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E9%96%80%E8%A1%97122%E4%B9%8B1%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [名古屋料亭 經國店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF%E4%B8%80%E6%AE%B5642%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [京町家日式串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%BA%9C%E5%BE%8C%E8%A1%9719%E5%B7%B76%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [石坊小井](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E7%9F%B3%E5%9D%8A%E8%A1%9717%E4%B9%8B4%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [隱川居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF86%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [YOUKO 串燒き](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%9F%94%E9%A0%82%E8%B7%AF147%E8%99%9F1%E6%A8%93) · 東區 — 缺 **評分、價位、電話**
+- [ ] [醺築居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A7%91%E5%AD%B8%E5%9C%92%E8%B7%AF20%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [六八鑫村 串燒炸物居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%9F%8E%E4%B8%80%E8%B7%AF68%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [武士山居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%B8%96%E5%82%91%E8%B7%AF98%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [大丈夫燒肉居酒屋 Daijoubu](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF41%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [肆食居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E4%BA%8C%E8%A1%97135%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [三緣舍居酒屋 炭火串燒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%89%E8%8F%AF%E8%A1%9718%E5%B7%B73%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [煑伕 yakitori 旨火串烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%9F%94%E9%A0%82%E8%B7%AF30%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [角都酒場 Highball 專門店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%89%E8%8F%AF%E6%9D%B1%E8%A1%9749%E4%B9%8B3%E8%99%9F1%E6%A8%93) · 北區 — 缺 **評分、價位、電話**
+- [ ] [街頭串烤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%9787%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [小小麥 新竹關新店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%85%88%E9%9B%B2%E8%B7%AF22%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [酒筒居酒串](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF%E4%BA%8C%E6%AE%B5414%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [丰丰燒 ふふ焼き](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%97%9C%E6%96%B0%E8%A5%BF%E8%A1%97155%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [萬里小料理](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%96%B0%E8%8E%8A%E8%A1%97179%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [馬の深夜食堂](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF255%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [Bar Reviver](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%8B%9D%E5%88%A9%E8%B7%AF102%E8%99%9F2%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間**
+- [ ] [私嚐串燒居酒屋 中正店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF96%E5%B7%B78%E8%99%9F) · 東區 — 缺 **評分、價位**
+- [ ] [醺冊 Tipsy Tales](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF86%E8%99%9F2%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [ROOM8](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%89%E8%8F%AF%E8%A1%9718%E5%B7%B78%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Tree Hollow 樹洞](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9772%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Eternal Area 光之迴廊](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%8B%9D%E5%88%A9%E8%B7%AF40%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [光年 Light year Lounge bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%8B%9D%E5%88%A9%E8%B7%AF334%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [JJ Cheers Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BB%BA%E6%96%B0%E8%B7%AF2%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar RoutinE 例行公事](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E9%96%80%E8%A1%97112%E5%B7%B78%E8%99%9F1%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Eden Hall 酒托邦](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%B1%B1%E4%BA%8C%E5%8D%81%E4%B8%89%E8%A1%9777%E8%99%9F1%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Traveler 酒杯旅人](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF277%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [東前.隱](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E5%89%8D%E8%A1%9715%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [72Queen](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF12%E8%99%9F2%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar ArtRoom14 藝室](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%8B%9D%E5%88%A9%E8%B7%AF300%E8%99%9F1%E6%A8%93) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [LAST CALL](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E8%88%88%E5%8D%97%E8%A1%9763%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [D2餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%93%E5%9C%8B%E8%B7%AF%E4%B8%80%E6%AE%B5479%E5%B7%B72%E5%BC%8423%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Nomou-Bar Hsinchu](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E4%BB%8B%E5%A3%BD%E8%B7%AF9%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Baby18 Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF192%E8%99%9F2%E6%A8%93) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [可人珠寶行 COREN JEWELRY](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF36%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [B.O.Bar 波吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%B1%B1%E5%8C%97%E4%B8%80%E8%A1%9783%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [1/3 Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%8B%9D%E5%88%A9%E8%B7%AF225%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [KT餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF69%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [October Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%89%E8%8F%AF%E8%A1%9718%E5%B7%B77%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [已叔福餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%9F%8E%E4%BA%8C%E8%B7%AF10%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [FuFu](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF%E4%B8%80%E6%AE%B567%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Red Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF33%E5%B7%B750%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar 蛤](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%87%91%E5%B1%B1%E5%BB%BF%E4%B8%89%E8%A1%9713%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
 
-### 新竹縣（3 間待補）
+### 新竹縣（33 間待補）
 
 - [ ] [Bar Balcony 陽台酒吧](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8B%9D%E5%88%A9%E4%B8%83%E8%A1%97%E4%B8%80%E6%AE%B5248%E8%99%9F) · 竹北市 — 缺 **評分**
 - [ ] [Bar Neat](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E8%8E%8A%E6%95%AC%E4%B8%83%E8%A1%9743%E8%99%9F) · 竹北市 — 缺 **評分**
 - [ ] [橋下2.0 Restaurant & Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%98%89%E8%B1%90%E5%8C%97%E8%B7%AF62%E8%99%9F) · 竹北市 — 缺 **評分**
+- [ ] [Appare 串酒場](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E5%85%AB%E8%B7%AF376%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [82年餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E9%9A%98%E5%8F%A3%E4%BA%8C%E8%B7%AF145%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [8號複合式Beer](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%92%B0%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B58%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [薀室酒吧 YunShi](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%98%89%E8%B1%90%E5%8C%97%E8%B7%AF62%E8%99%9F%20%E6%A9%8B%E4%B8%8B2.0%E5%85%A7%E9%9A%B1%E8%97%8F%E5%85%A5%E5%8F%A3B1) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [ABV Bar & Kitchen 竹北光六旗艦店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%85%89%E6%98%8E%E5%85%AD%E8%B7%AF%E6%9D%B1%E4%B8%80%E6%AE%B5243%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [AK168 Whisky Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%BE%A9%E8%88%88%E4%B8%89%E8%B7%AF%E4%BA%8C%E6%AE%B5168%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [舒適圈 Comfort Zone 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%96%87%E5%A3%BD%E8%A1%9716%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [眾議漢堡 The Commons Burger Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E4%BA%8C%E8%A1%9737%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [橫丁六八屋](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8B%9D%E5%88%A9%E5%8D%81%E4%B8%80%E8%B7%AF103%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [烤第一 竹北河岸店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%B9%9D%E8%B7%AF%E5%8D%97%E6%AE%B579%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [私嚐居酒屋 竹北光明店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%85%89%E6%98%8E%E4%B8%80%E8%B7%AF70%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [廢材串燒酒場 竹北遠百店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E8%8E%8A%E6%95%AC%E4%B8%89%E8%B7%AF120%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [邊境串燒 SideBBQ 湖口](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%B9%96%E5%8F%A3%E9%84%89%E4%B8%89%E6%B0%91%E5%8D%97%E8%B7%AF98%E8%99%9F%E4%B8%80%E6%A8%93) · 湖口鄉 — 缺 **評分、價位、電話**
+- [ ] [歡聚堂串燒 精釀啤酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8D%81%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5211%E8%99%9F1%E6%A8%93) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [花路小町 日式炭火串焼き](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E4%B8%80%E8%A1%9740%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [馬の生食丼](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%BA%8C%E8%B7%AF460%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [台灣壹碳烤 竹北高鐵店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E9%AB%98%E9%90%B5%E4%BA%94%E8%B7%AF6%E8%99%9F) · 竹北市 — 缺 **評分、價位、電話**
+- [ ] [Bamboo Bar 竹子](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8B%9D%E5%88%A9%E5%85%AB%E8%A1%97%E4%B8%80%E6%AE%B5379%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間**
+- [ ] [彼刻義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E4%BA%8C%E8%A1%97102%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間**
+- [ ] [今鶴義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%98%89%E8%B1%90%E4%BA%94%E8%B7%AF%E4%BA%8C%E6%AE%B568%E8%99%9F) · 竹北市 — 缺 **評分、價位**
+- [ ] [Bar Recode](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8B%9D%E5%88%A9%E4%B8%80%E8%B7%AF152%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [失物招領所](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E7%B8%A3%E6%94%BF%E4%BA%8C%E8%B7%AF239%E8%99%9F1%E6%A8%93) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [WIDE AWAKE 竹北店](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E5%8D%81%E4%BA%8C%E8%A1%9728%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Echo 161](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E4%B8%80%E8%A1%9736%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小角色餐酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E5%8D%81%E4%BA%8C%E8%A1%9738%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Le Wine Bar Zhubei](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8D%81%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5291%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Mingle 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E6%88%90%E5%8A%9F%E4%BA%8C%E8%A1%97158%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Black7 Sake Bar](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%8B%9D%E5%88%A9%E4%B9%9D%E8%A1%9768%E8%99%9F1%E6%A8%93) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [波粼 Polybox](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E8%A1%9776%E8%99%9F1%E6%A8%93) · 竹北市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Oh La La Wines & Coffee 歐啦啦葡萄酒](https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E8%87%AA%E5%BC%B7%E4%BA%94%E8%B7%AF95%E8%99%9F) · 竹北市 — 缺 **評分、價位、營業時間、電話**
 
-### 苗栗縣（4 間待補）
+### 苗栗縣（27 間待補）
 
 - [ ] [上癮餐酒館 Obsession Bar](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E5%85%AC%E5%8C%97%E4%B8%80%E8%B7%AF151%E8%99%9F) · 竹南鎮 — 缺 **評分**
-- [ ] [紳OWL餐酒館](https://www.google.com/maps/search/?api=1&query=%E7%B4%B3OWL%E9%A4%90%E9%85%92%E9%A4%A8%20%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82) · 頭份市 — 缺 **評分、地址、電話**
+- [ ] [紳OWL餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E5%85%AC%E5%9C%92%E4%BA%8C%E8%A1%97175%E8%99%9F) · 頭份市 — 缺 **評分、電話**
 - [ ] [入森餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E8%8B%B1%E6%89%8D%E8%B7%AF215%E8%99%9F) · 苗栗市 — 缺 **評分**
 - [ ] [D&F 音樂餐廳](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E8%87%AA%E6%B2%BB%E8%B7%AF453%E8%99%9F) · 苗栗市 — 缺 **評分**
+- [ ] [酒酷Jo Ku餐廳](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E9%96%8B%E5%85%83%E8%B7%AF559%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、電話**
+- [ ] [擺渡人bar Ferry Man Bar](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E5%92%8C%E5%B9%B3%E8%A1%9776%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、電話**
+- [ ] [好食好時台式居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF673%E8%99%9F) · 苗栗市 — 缺 **評分、價位、電話**
+- [ ] [浦江亭居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%BF%A1%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5120%E8%99%9F) · 頭份市 — 缺 **評分、價位、電話**
+- [ ] [橋亭串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%B8%AD%E5%A4%AE%E8%B7%AF23%E8%99%9F) · 頭份市 — 缺 **評分、價位、電話**
+- [ ] [烤滿氛](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E5%8D%9A%E6%84%9B%E8%A1%97322%E4%B9%8B1%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、電話**
+- [ ] [六六串炸酒場](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E5%85%AC%E5%9C%92%E5%85%AD%E8%A1%976%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、電話**
+- [ ] [趴趴走串燒](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E7%92%B0%E5%B8%82%E8%B7%AF%E4%B8%80%E6%AE%B520%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、電話**
+- [ ] [醉一醉啤酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E6%A9%8B%E9%A0%AD%E5%8D%971%E8%99%9F2%E6%A8%93) · 苗栗市 — 缺 **評分、價位、電話**
+- [ ] [燒夜串燒炭烤](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E5%85%89%E5%BE%A9%E8%B7%AF196%E8%99%9F) · 苗栗市 — 缺 **評分、價位、電話**
+- [ ] [酌日 Last Night Bar](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E5%85%AC%E5%9C%92%E8%B7%AF106%E8%99%9F1%E6%A8%93) · 竹南鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [星空音樂餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%B8%AD%E5%A4%AE%E8%B7%AF365%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [醉初餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E5%8C%97%E5%AE%89%E8%A1%9751%E8%99%9F) · 苗栗市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [69bar 陸酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E6%9D%B1%E6%B5%B7%E8%A1%9716%E8%99%9F) · 苗栗市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [聖地牙哥Pub](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E7%82%BA%E5%85%AC%E8%B7%AF37%E8%99%9F) · 苗栗市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [9 bar](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E8%87%AA%E6%B2%BB%E8%B7%AF169%E8%99%9F) · 苗栗市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [紫藤花與貓薄荷 Wisteria & Catnip Bar](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E8%8B%97%E6%A0%97%E5%B8%82%E5%A4%A9%E7%A5%A5118%E8%99%9F) · 苗栗市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [原。Bar Yen](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E6%9D%B1%E6%B0%91%E4%BA%94%E8%A1%9713%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [暮 酒吧 Moon Bistro 竹南店](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E7%92%B0%E5%B8%82%E8%B7%AF%E4%BA%8C%E6%AE%B5201%E8%99%9F2%E6%A8%93) · 竹南鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Uncle Mc 麥大叔美式餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%BF%A1%E6%9D%B1%E8%B7%AF59%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒客 餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF1093%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [二哥三弟餐館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E6%96%87%E5%8C%96%E8%A1%9772%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [慕久餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E4%BF%A1%E7%BE%A9%E8%B7%AF660%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
 
-### 台中市（19 間待補）
+### 台中市（275 間待補）
 
 - [ ] [Vender 販](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BA%94%E6%AC%8A%E8%A5%BF%E5%9B%9B%E8%A1%97118%E8%99%9F) · 西區 — 缺 **評分**
 - [ ] [栖 Habitatto](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF217%E5%B7%B722%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [Bar Saito 齋藤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97412-1%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [安慰劑臺中店 Placebo Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B591-9%E8%99%9F) · 西屯區 — 缺 **評分**
-- [ ] [Svart Hull 黑洞](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E4%BD%95%E5%8E%9D%E8%A1%9786%E8%99%9F) · 西屯區 — 缺 **評分、電話**
-- [ ] [好吧 Goût Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%AD%98%E4%B8%AD%E8%A1%9746%E8%99%9F) · 西區 — 缺 **評分、電話**
-- [ ] [SOAK Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B2%B3%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B5120%E8%99%9F7%E6%A8%93) · 西屯區 — 缺 **評分、電話**
+- [ ] [Svart Hull 黑洞](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%AF%B6%E6%85%B6%E8%A1%9750%E5%B7%B759%E8%99%9F) · 西屯區 — 缺 **評分**
+- [ ] [好吧 Goût Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%AD%98%E4%B8%AD%E8%A1%9746%E8%99%9F) · 西區 — 缺 **評分**
+- [ ] [SOAK Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B2%B3%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B5120%E8%99%9F7%E6%A8%93) · 西屯區 — 缺 **評分**
+- [ ] [FRANK Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B2%B3%E5%8D%97%E8%B7%AF%E4%B8%89%E6%AE%B5120%E8%99%9F7%E6%A8%93) · 西屯區 — 缺 **評分、價位**
 - [ ] [Draft Land Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8B%B1%E6%89%8D%E8%B7%AF534%E8%99%9F%20PARK2%E8%8D%89%E6%82%9F%E5%BB%A3%E5%A0%B4%20B1) · 西區 — 缺 **評分、電話**
 - [ ] [Bar 明治](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97399%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [KOLEN Cuisine & Drink](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%BF%A0%E5%A4%AA%E6%9D%B1%E8%B7%AF113%E8%99%9F) · 北區 — 缺 **評分、電話**
-- [ ] [舟舟 Bar Boat](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%80%E8%A1%974%E8%99%9F) · 西區 — 缺 **評分、電話**
+- [ ] [舟舟 Bar Boat](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%80%E8%A1%974%E8%99%9F) · 西區 — 缺 **評分**
 - [ ] [青AO](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5335%E8%99%9F) · 西區 — 缺 **評分、電話**
-- [ ] [Matches](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%B8%89%E6%AE%B5238%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分、電話**
+- [ ] [Matches](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%B8%89%E6%AE%B5238%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分**
 - [ ] [Tor Dāy 土地](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%85%AC%E6%AD%A3%E8%B7%AF210%E5%B7%B740%E8%99%9F) · 西區 — 缺 **評分**
 - [ ] [神不在場冒險者酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%B9%B3%E7%AD%89%E8%A1%9732%E8%99%9F) · 中區 — 缺 **評分**
-- [ ] [ISMAN 男士情報局](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5731%E8%99%9F) · 西屯區 — 缺 **評分、電話**
+- [ ] [ISMAN 男士情報局](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5731%E8%99%9F) · 西屯區 — 缺 **評分**
 - [ ] [老裁縫 O'Tailor Coffee & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5333%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [Ruler Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%AF%B6%E6%85%B6%E8%A1%9730%E5%B7%B713%E8%99%9F) · 西屯區 — 缺 **評分、電話**
 - [ ] [LACUNA](https://www.google.com/maps/search/?api=1&query=LACUNA%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80) · 西區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [Somm Juice 索瑪莉亞](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5149%E5%B7%B719%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [AM/PM Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B554%E8%99%9F) · 西屯區 — 缺 **評分、價位**
+- [ ] [Chill Play 去憂不累](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E5%8C%97%E4%BA%8C%E8%B7%AF18-1%E8%99%9F4%E6%A8%93) · 西屯區 — 缺 **評分、價位**
+- [ ] [Puzzle-Cuisine](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5818%E8%99%9F) · 西屯區 — 缺 **評分、價位**
+- [ ] [Tipsy room 酉浥室](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E8%B7%AF%E4%B8%80%E6%AE%B5260%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [DRINKTOPIA](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%BA%8C%E8%A1%97262%E8%99%9F) · 南屯區 — 缺 **評分、價位**
+- [ ] [NCS不熟人Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF161%E4%B9%8B1%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [Rolling Bar 滾BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E9%A4%A8%E5%89%8D%E8%B7%AF77%E8%99%9F5%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [NK.restaurant](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%AE%B9%E6%9D%B1%E8%A1%9766%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [六月螢火 Yakitori & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF1015%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [CRU酒窖 CRU cave a vin](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%83%A0%E4%BE%86%E8%B7%AF%E4%B8%80%E6%AE%B5171%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [ECT bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%95%A6%E5%AF%8C%E4%BA%94%E8%A1%9777%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [Beta brunch & bistro 貝塔](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E5%8C%97%E4%BA%8C%E8%B7%AF282%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Hidden Eight 映景觀餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E5%9B%9B%E6%AE%B5610%E8%99%9F8F) · 西屯區 — 缺 **評分、電話**
+- [ ] [張燈結廬主題串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%A7%E5%BE%B7%E8%A1%9793%E8%99%9F2%E6%A8%93) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [木夏實驗所 Cafe & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%A2%85%E4%BA%AD%E8%A1%97283%E8%99%9F1%E6%A8%93) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜廚 平價海鮮燒烤啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%B8%80%E6%AE%B5287%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [希爾水煙酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%B7%AF%E4%B8%89%E6%AE%B5112%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Krox Coffee Bar HQ](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF656%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [酒肆酉居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5641%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [ORA Studio](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%8D%9A%E9%A4%A8%E4%B8%80%E8%A1%973%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [頑板Bar 串燒町](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%BA%8C%E6%AE%B51111%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [39號碼頭](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E6%B0%B8%E6%9D%B1%E8%A1%9748%E8%99%9F) · 南區 — 缺 **評分、價位、電話**
+- [ ] [MORR BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5660%E8%99%9FB1) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [饗夢居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5273%E4%B9%8B2%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Pompette Salon 微薰·沙龍](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E5%8C%97%E4%BA%8C%E8%B7%AF236%E8%99%9F27%E8%99%9F%E6%A8%93%E4%B9%8B3) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Low Tide Café & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%B8%80%E6%AE%B5173%E4%B9%8B10%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [GB 鮮釀餐廳 台中新光店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5301%E8%99%9F%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E4%B8%AD%E6%B8%AF%E5%BA%9713F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [布娜飛比利時啤酒餐廳 台中店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E4%B8%AD%E6%B8%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5105%E8%99%9F12F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [掌門精釀啤酒 台中勤美店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5498%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [臺虎精釀啜飲室 台中](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E4%B8%80%E5%B7%B722%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [咋樣 Wassup](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E7%BE%8E%E8%A1%9752%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [Tao Natural Wine 自然派葡萄酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E8%A1%97275%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [阿姆斯壯餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%89%E8%A1%972%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [魚火巷紙包魚精釀餐酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%87%AA%E6%B2%BB%E8%A1%97234%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [壺途 Stupid](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%85%AC%E6%AD%A3%E8%B7%AF196%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [AZU Restaurant & Bar 酒精治療所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF50%E5%B7%B71%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [灣茶 Tea House & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A5%BF%E8%A1%97%E4%B8%80%E6%AE%B5195%E5%B7%B71%E5%BC%847%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [攪勤 Stirred](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E5%8D%81%E4%BA%8C%E8%A1%9716%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [那晚 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BA%94%E6%AC%8A%E8%B7%AF%E4%BA%94%E5%BB%8A%E8%A1%97120%E4%B9%8B2%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [屋梅 UME](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%A8%A1%E7%AF%84%E8%A1%9740%E5%B7%B712%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [Sigma 西閣 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%BA%94%E8%A1%9711%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [Bar Celona 吧塞隆納](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E5%9B%9B%E8%A1%97151%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [№ Future](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E6%98%8C%E8%A1%97443%E8%99%9F) · 南屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SHU Club](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF202%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [春光閣 Springlightbar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%BB%BA%E5%9C%8B%E8%B7%AF103%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [ChangeX Beer 南園酒家](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF34%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [Lazy Bar 累了吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF%E5%9B%9B%E6%AE%B5212%E8%99%9F1%E6%A8%93) · 東區 — 缺 **評分、價位、電話**
+- [ ] [青蛙墨西哥餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E5%BE%B7%E8%B7%AF30%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [Blue fox](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E4%B8%8A%E7%9F%B3%E8%B7%AF160%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Now.鬧 逢甲餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E4%B8%8A%E5%B7%B7321%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [準備中 x Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%B8%83%E8%A1%97116%E8%99%9F1%E6%A8%93) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Rico Noche cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%BE%8D%E4%BA%95%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF10%E8%99%9F) · 龍井區 — 缺 **評分、價位、電話**
+- [ ] [DIMENSION.BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%89%E8%A1%9728%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [微醺光廊 WS](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%BA%8C%E6%AE%B5558%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Luxy Vivid Bistro 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%85%AC%E7%9B%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5699%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [Bar Sloth 樹懶](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF999%E8%99%9F2%E6%A8%93) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Techno W Bistro 鐵克諾餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF329%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [Petit Petit](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8B%B1%E6%89%8D%E8%B7%AF534%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [GetCha Hostel & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%80%E4%B8%AD%E8%A1%97166%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [MITAKA 3e CAFE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E6%9D%B1%E6%99%89%E6%9D%B1%E8%B7%AF731%E8%99%9F) · 沙鹿區 — 缺 **評分、價位、電話**
+- [ ] [Quizas Bistrot](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%94%98%E8%82%85%E8%B7%AF%E4%B8%80%E6%AE%B589%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Linger 流連忘返 Bar x Gallery](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E8%AA%A0%E8%A1%9757%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [Whatever Homestyle Cuisine & Bar 隨意創意料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B5122%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [禾憶餐酒館 Hoi Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%A2%A7%E6%A3%B2%E5%8D%80%E7%AF%89%E6%B8%AF%E8%B7%AF%E7%AF%89%E6%B8%AF%E5%B7%B766%E8%99%9F1%E6%A8%93) · 梧棲區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [PARALLEL](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%AF%A7%E5%A4%8F%E6%9D%B1%E4%BA%8C%E8%A1%9736%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [打鼓的舌 炭火酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF106%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [90後餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%96%87%E5%8C%96%E8%A1%9710%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [LEFT 左派](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97480%E5%B7%B76%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [ABV Bar & Kitchen 地中海餐酒館 台中概念店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B5320%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [掌門精釀 台中文心店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5627%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [薩克森比利時餐酒館旗艦店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B543%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [禾樂精釀 新光遠百門市](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5226%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [小倫家精釀啤酒餐酒館 the Rollin Beer](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5576%E5%B7%B72%E8%99%9F%E4%B8%80%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [金色三麥 台中市政店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E8%B7%AF20%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [織田信長串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%B8%80%E6%AE%B5498%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [隱居いざかや 台中店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97464%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [三条河原町](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%A0%86%E5%B9%B3%E4%BA%8C%E8%A1%972%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [那一間串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E7%B6%8F%E9%81%A0%E8%B7%AF%E4%BA%8C%E6%AE%B552%E4%B9%8B1%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [吉酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%97%B1%E6%BA%AA%E8%A5%BF%E8%B7%AF%E4%B8%89%E6%AE%B5258%E5%B7%B769%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [火奴魯魯 總店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B1%B1%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B5211%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [鸗和洋串物](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%B8%80%E8%A1%97167%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [噪咖 餐酒製造所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5575%E8%99%9F) · 太平區 — 缺 **評分、價位、電話**
+- [ ] [夜燒炭烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF183%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [小麥所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%8D%9A%E9%A4%A8%E6%9D%B1%E8%A1%9731%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [吳留手串燒居酒屋 崇德店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%B4%87%E5%BE%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5226%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [將軍府日式居酒屋 勤美店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E5%8C%97%E8%B7%AF159%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [酉喜炭火燒鳥研製所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF327%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [虎川千代居酒屋 健行學士店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B0%9A%E5%BE%B7%E8%A1%972%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [魚煙居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E8%8F%AF%E8%B7%AF139%E5%B7%B719%E5%BC%8414%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [喬町ジョー](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%B8%80%E6%AE%B5541%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [知戶酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E8%8F%AF%E8%B7%AF%E6%B0%B8%E6%96%B0%E5%B7%B739%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [万作 酒樂食彩](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%B8%80%E8%A1%97380%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [美滿小料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%9D%8F%E6%9E%97%E8%B7%AF78%E8%99%9F2%E6%A8%93) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [一鷺串燒居酒屋 台中中興店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E8%A1%97120%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [プロ燒鳥專門店 Puro 2.0](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8D%9A%E9%A4%A8%E4%BA%8C%E8%A1%97117%E5%B7%B72%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [港町十三番地 中正店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5405%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [日月水台](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97399%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [酒餚旨味](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5282%E4%B9%8B9%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [木庵食事處 日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E5%9B%9B%E8%A1%97360%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [港町十三番地 雙十店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%BA%8C%E6%AE%B538%E5%B7%B7) · 北區 — 缺 **評分、價位、電話**
+- [ ] [月見藏 和食割烹](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A5%BF%E8%A1%97%E4%B8%80%E6%AE%B533%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [熟熹居酒屋 Izakaya Sosi](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E4%B8%89%E8%B1%90%E8%B7%AF%E4%BA%8C%E6%AE%B5455%E4%B9%8B2%E8%99%9F) · 豐原區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [武將日式食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF142%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [串串 串燒食事居酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%BA%90%E8%B1%90%E8%B7%AF67%E8%99%9F) · 豐原區 — 缺 **評分、價位、電話**
+- [ ] [養瀧酒藏居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%96%87%E6%98%8C%E8%A1%97355%E8%99%9F) · 南屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [金町 深夜酒食居](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%80%E6%AE%B5376%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [miso izakaya 美村店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B537%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [川丰 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E5%8C%97%E8%B7%AF138%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [二爺四虎食屋 izakaya](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%B8%80%E8%A1%97838%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [御三家 備長炭串料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E5%85%AD%E8%A1%9725%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [虎川千代居酒屋 向上店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E5%8C%97%E8%B7%AF156%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [ととや和道屋 炉端酒時 北屯旗艦店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%95%A6%E4%BB%81%E8%A1%97123%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [客燒 IZAKAYA](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%B2%BE%E6%98%8E%E8%B7%AF11%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [秋田笠 Izakaya](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E5%8C%97%E8%B7%AF141%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [將軍府日式居酒屋 黎明店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%85%AC%E7%9B%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5526%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [月酉 炭火串燒割烹](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%B8%89%E6%AE%B5372%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [禾倉酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E6%9D%B1%E6%A6%AE%E8%B7%AF%E4%B8%80%E6%AE%B569%E8%99%9F) · 大里區 — 缺 **評分、價位、電話**
+- [ ] [Kohakushin 琥珀心](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5243%E5%B7%B72%E4%B9%8B12%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [久酌居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5121%E4%B9%8B1%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [久酌居酒屋 向上店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E8%B7%AF%E4%B8%80%E6%AE%B5260%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [勝吉の宵町 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF693%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [年過三食 宵夜居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%9D%92%E6%B5%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5128%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [夜燒碳烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5369%E4%B9%8B31%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [宇貳居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E9%95%B7%E6%98%A5%E8%A1%9710%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 逢甲店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF365%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Kimama 気まま居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97384%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [幕川蔬食壽司串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF596%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [百饕居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%9E%97%E8%B7%AF471%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [一鷺串燒居酒屋 台中南屯店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%8D%97%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5458%E4%B9%8B1%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [酒食棲居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%A4%A7%E5%90%8C%E8%A1%97291%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [澤田日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%9D%92%E6%B5%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5211%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [夜燒燒烤居酒屋 健行店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF606%E4%B9%8B1%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [容燒居酒屋 南屯文心一店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%80%E6%AE%B5530%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [容燒居酒屋 北屯文心二店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5504%E4%B9%8B1%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [亦品居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E5%8C%97%E8%B7%AF20%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [夜燒炭烤居酒屋 瀋陽店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E7%80%8B%E9%99%BD%E8%B7%AF%E4%B8%89%E6%AE%B5315%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [酒吞日式串烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%98%8E%E7%BE%A9%E8%A1%9762%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [令和燒鳥串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E6%A8%B9%E5%BE%B7%E8%B7%AF218%E8%99%9F) · 太平區 — 缺 **評分、價位、電話**
+- [ ] [夜燒炭烤居酒屋 潭子店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B513%E8%99%9F) · 潭子區 — 缺 **評分、價位、電話**
+- [ ] [老大哥居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E4%B8%AD%E5%B7%A5%E4%B8%89%E8%B7%AF96%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [自立商店 燒烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97426%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [芮神串燒 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B4%87%E5%BE%B7%E8%B7%AF%E4%B8%80%E6%AE%B5539%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [焦糖楓串燒 逢甲直營店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF609%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [路邊烤肉 wildbbq 台中](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%A4%A7%E9%9A%86%E8%B7%AF16%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [小小麥 台中旅順店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%97%85%E9%A0%86%E8%B7%AF%E4%BA%8C%E6%AE%B5106%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [吾曹 炭燒專門 崇德北興概念店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%8C%97%E8%88%88%E8%A1%97207%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [TheMeTime Bistro 悠時候](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E8%B7%AF%E4%B8%80%E6%AE%B5101%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [チルサカバ 落日小酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97445%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [謙旬 燒鳥 Yakitori](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%9B%9B%E8%A1%97166%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [炭燒烤 逢甲店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5272%E4%B9%8B8%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [海酒食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E4%B8%AD%E5%B9%B3%E8%B7%AF248%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [聖水洞水芹燒酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF11%E4%B9%8B4%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [今夜有局](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%8D%97%E8%88%88%E8%B7%AF679%E4%B9%8B3%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [炭吉庵 いざかや](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5130%E8%99%9F) · 南區 — 缺 **評分、價位、電話**
+- [ ] [DOKI TOKI 心動時光屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF233%E5%B7%B711%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [宜妹碳烤 漢口店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%B7%AF%E5%9B%9B%E6%AE%B5246%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [KURO 屋台日式炸物](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%AA%E5%B9%B3%E8%B7%AF31%E5%B7%B72%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [織田信長串燒酒場 榮華分鋪](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%A6%AE%E8%8F%AF%E8%A1%97210%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [蜜醬燒烤 精誠店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF11%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [灸居 串燒生啤夜宵](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5717%E8%99%9F1%E6%A8%93) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [肉料理·福](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E5%8C%97%E8%B7%AF145%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [凝 Koru 串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5448%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [九串燒烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF195%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [酌月炭火燒鳥](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B597%E4%B9%8B28%E8%99%9F1%E6%A8%93) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [魚小二 台中昌平旗艦店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E6%AE%B5105%E4%B9%8B12%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [熊賀麻辣燙串燒烤魚](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF43%E4%B9%8B6%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [捌零捌國際洋行の居酒居](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E9%9D%92%E5%B3%B6%E8%B7%AF%E5%9B%9B%E6%AE%B554%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [森川丼丼 梅亭橫町](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%A2%85%E4%BA%AD%E8%A1%97214%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [燃手串 台中](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E6%89%8D%E5%8C%97%E8%B7%AF52%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [TOTOYA 和道屋日式串燒專門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF766%E5%B7%B72%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [夕嶼小料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E7%AB%8B%E5%BE%B7%E8%A1%9767%E5%B7%B73%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [夜葉食堂 文心店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B562%E8%99%9F1%E6%A8%93) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [鳥苑地雞燒 Yakitori & Wine](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF48%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [激旨燒き鳥](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E8%8F%AF%E8%B7%AF150%E5%B7%B718%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [玉置大有 sake bistro 清酒餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%9B%9B%E8%A1%97260%E8%99%9F) · 南屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [漁町食事丼飯串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5146%E4%B9%8B21%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [太鼓 TAIKO](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E5%85%89%E8%8F%AF%E8%B7%AF316%E8%99%9F) · 沙鹿區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [億杯酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E4%B8%80%E8%A1%97289%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [昃串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%89%E6%B0%91%E8%B7%AF%E4%B8%89%E6%AE%B5201%E5%B7%B714%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [裕手串 拉麵](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E7%BE%8E%E8%A1%97382%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [猛 海鮮燒烤番屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E5%8D%81%E5%9B%9B%E8%A1%97360%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [囍焰炭火串焼き](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%90%91%E5%BF%83%E8%B7%AF48%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [神串串燒 黎明店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E9%BB%8E%E6%98%8E%E8%B7%AF%E4%B8%80%E6%AE%B51047%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [酒庫串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF206%E8%99%9F1%E6%A8%93) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [兴焰串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%B7%AF%E4%B8%80%E6%AE%B512%E4%B9%8B1%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [新橋五町目](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%B1%90%E5%8E%9F%E5%8D%80%E6%96%B0%E7%94%9F%E5%8C%97%E8%B7%AF198%E8%99%9F) · 豐原區 — 缺 **評分、價位、電話**
+- [ ] [醉燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%9D%BE%E7%AB%B9%E8%B7%AF%E4%B8%80%E6%AE%B5968%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [紀小三台式串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%8B%B1%E6%89%8D%E8%B7%AF359%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [樂藏日式串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B0%9A%E6%AD%A6%E8%B7%AF17%E5%B7%B78%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [幸 深夜食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF38%E8%99%9F) · 中區 — 缺 **評分、價位、電話**
+- [ ] [激旨燒鳥 東海加盟店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%BE%8D%E4%BA%95%E5%8D%80%E6%96%B0%E8%88%88%E8%B7%AF1%E5%B7%B715%E8%99%9F) · 龍井區 — 缺 **評分、價位、電話**
+- [ ] [福軒串道](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%99%AF%E8%B3%A2%E8%B7%AF116%E8%99%9F) · 北屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [李林烤肉之家 青海店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%9D%92%E6%B5%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5209%E4%B9%8B17%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [品都串燒 大里店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%A4%A7%E6%98%8E%E8%B7%AF191%E8%99%9F) · 大里區 — 缺 **評分、價位、電話**
+- [ ] [ㄚ成烤肉之家](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%B8%89%E6%AE%B580%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [日魂手作料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E6%9D%B1%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5299%E8%99%9F) · 南屯區 — 缺 **評分、價位、電話**
+- [ ] [孃家串燒店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%BE%B7%E5%8C%96%E8%A1%9727%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [魚先生和風美食餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E8%A1%9759%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [築也日本料理店 文心店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E5%9B%9B%E6%AE%B5828%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [神串串燒 精誠店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF380%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [醴云 SAKE LA VIE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E5%8C%97%E4%B8%89%E8%B7%AF107%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [焣喰](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E5%BE%B7%E8%B7%AF203%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [庫克燒烤BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%BC%A2%E5%8F%A3%E8%B7%AF%E4%B8%89%E6%AE%B546%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [烤肉之家 永興店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E6%B0%B8%E8%88%88%E8%A1%97180%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [激旨燒鳥 美村店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B586%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [光食料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B2%B3%E5%8D%97%E8%B7%AF%E5%9B%9B%E6%AE%B5111%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [酌鳥串串](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E5%8C%97%E5%8B%A2%E6%9D%B1%E8%B7%AF472%E8%99%9F) · 沙鹿區 — 缺 **評分、價位、電話**
+- [ ] [品燒碳烤 北屯店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E9%99%B3%E5%B9%B3%E8%B7%AF30%E8%99%9F) · 北屯區 — 缺 **評分、價位、電話**
+- [ ] [酒戰場大阪燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF5%E4%B9%8B3%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [仁串屋日式炸串專門店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A021%E8%A1%9748%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [鳥樂 Toriraku](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E8%B7%AF265%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [大口咬串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF813%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [馬酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF511%E5%B7%B75%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [珍麗廚房](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%BF%A0%E5%A4%AA%E8%A5%BF%E8%B7%AF81%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [敏郎 燒鳥屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E4%BA%8C%E5%8D%81%E8%A1%97162%E8%99%9F) · 西屯區 — 缺 **評分、價位、電話**
+- [ ] [Imbibe Taichung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BA%94%E6%AC%8A%E8%B7%AF2-21%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [瑞登飲室 Random Drink House](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%98%87%E5%B9%B3%E8%A1%97100%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [薩克森餐酒館 Sachsen Beer Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%BA%8C%E6%AE%B543-1%E8%99%9F) · 西屯區 — 缺 **評分、價位**
+- [ ] [RISO RISO 里頌地中海餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E8%B7%AF%E4%B8%80%E6%AE%B579%E5%B7%B756%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [喬克船長 Captain Joker](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97498%E5%B7%B79%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [舟舟酒館 Bar Boat](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%80%E8%A1%974%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位**
+- [ ] [77's Bistro&bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5726%E8%99%9F) · 西屯區 — 缺 **評分、價位**
+- [ ] [Bar Dān](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E5%85%AB%E8%A1%971%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [家竹 Homebamboo](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%AE%89%E8%A1%97209%E8%99%9F) · 西屯區 — 缺 **評分、營業時間、電話**
+- [ ] [PANO 24 高空酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%BB%BA%E5%9C%8B%E8%B7%AF111%E8%99%9F24%E6%A8%93) · 中區 — 缺 **評分、價位、營業時間**
+- [ ] [ANTI](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E8%B7%AF654%E5%B7%B72%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間**
+- [ ] [Voyage Bar & Bistro 酒途](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E6%98%8E%E4%B8%80%E8%A1%9764%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間**
+- [ ] [AN Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%B2%99%E9%B9%BF%E5%8D%80%E5%8C%97%E5%8B%A2%E6%9D%B1%E8%B7%AF562%E8%99%9F) · 沙鹿區 — 缺 **評分、價位、營業時間**
+- [ ] [月聲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5674%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位**
+- [ ] [HECHO : Bar & Kitchen](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5149%E5%B7%B710%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [sōzai by LayLow](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%BE%8E%E6%9D%91%E8%B7%AF%E4%B8%80%E6%AE%B5133%E5%B7%B722%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分、價位**
+- [ ] [Chan Chan 嬋潹](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97494%E8%99%9F) · 西區 — 缺 **評分、價位**
+- [ ] [Bar easy](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF118%E5%B7%B73%E8%99%9F) · 西屯區 — 缺 **評分、價位**
+- [ ] [11F Talking Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E8%A5%BF%E8%B7%AF%E4%B8%89%E6%AE%B516%E8%99%9F11%E6%A8%93) · 中區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [籤卦 Drawlots bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF203%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar MED](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E4%B8%80%E5%B7%B726%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Vox bar 莫思](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF161-1%E8%99%9F) · 中區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Motley](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B599%E5%B7%B73%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Satan bar 小惡魔餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%B8%80%E6%AE%B526%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hope Music Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5185%E8%99%9F) · 中區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hugh's Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E8%A5%BF%E5%B1%AF%E8%B7%AF%E4%B8%89%E6%AE%B557-8%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [凅鄉 Lounge bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E8%87%AA%E7%94%B1%E8%B7%AF%E4%BA%8C%E6%AE%B575%E8%99%9F) · 中區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Muse Music Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%AF%A7%E5%A4%8F%E8%B7%AF81%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Real&Chill The Tasting Lounge](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%9C%9D%E5%AF%8C%E8%B7%AF170%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [大廳酒吧 LOBBY LOUNGE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%81%A5%E8%A1%8C%E8%B7%AF1049%E8%99%9F12%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Nobody Knows Bar 無人知曉](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%96%87%E5%BF%83%E8%B7%AF%E4%B8%89%E6%AE%B5117%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Dream Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%B2%B3%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5301%E5%B7%B712%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Don't Drink 飛鏢餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%98%9F%E5%8C%97%E4%B8%89%E8%A1%9733%E5%B7%B773%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [MUSOU 吾雙](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%BA%94%E8%A1%9725%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Euphemia Bar 由扉酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E6%BC%A2%E7%BF%94%E8%B7%AF111%E8%99%9F1%E6%A8%93) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [OutCha bistrobar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%9D%92%E6%B5%B7%E5%8D%97%E8%A1%9737%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [銀河音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%AE%89%E5%92%8C%E4%BA%8C%E8%A1%97168%E8%99%9F) · 西屯區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [rizy](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%90%91%E4%B8%8A%E8%B7%AF%E4%B8%80%E6%AE%B579%E5%B7%B756%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [FORMA by Dimension](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E7%B2%BE%E8%AA%A0%E4%B8%89%E8%A1%9728%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
 
-### 彰化縣（4 間待補）
+### 彰化縣（51 間待補）
 
 - [ ] [GUTS Cocktail Bar 蓋茲](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%90%89%E7%A5%A5%E8%A1%973%E8%99%9F) · 彰化市 — 缺 **評分**
 - [ ] [勝豐吧 Home Bar Lukang](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E6%B0%91%E6%97%8F%E8%B7%AF131%E8%99%9F) · 鹿港鎮 — 缺 **評分**
 - [ ] [老屋舊時光茶酒所](https://www.google.com/maps/search/?api=1&query=%E8%80%81%E5%B1%8B%E8%88%8A%E6%99%82%E5%85%89%E8%8C%B6%E9%85%92%E6%89%80%20%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82) · 彰化市 — 缺 **評分、地址、營業時間、電話**
 - [ ] [羅得利餐酒館 Ro-Tary Music Bistro](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%87%91%E9%A6%AC%E8%B7%AF%E4%B8%89%E6%AE%B5386%E8%99%9F) · 彰化市 — 缺 **評分**
+- [ ] [町參酒食](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%90%89%E7%A5%A5%E8%A1%978%E5%B7%B711%E8%99%9F) · 彰化市 — 缺 **評分、價位、電話**
+- [ ] [Paul Bar 保羅餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%A4%A7%E5%9F%94%E8%B7%AF148%E8%99%9F) · 彰化市 — 缺 **評分、價位、電話**
+- [ ] [Apple Hank](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E5%8D%97%E6%98%8C%E8%B7%AF23%E8%99%9F) · 員林市 — 缺 **評分、價位、電話**
+- [ ] [Light up cafe & bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%99%B3%E7%A8%9C%E8%B7%AF228%E8%99%9F) · 彰化市 — 缺 **評分、價位、電話**
+- [ ] [Cyber Pub](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%85%AC%E5%9C%92%E8%B7%AF%E4%B8%80%E6%AE%B558%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [鏡居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%8C%97%E6%96%97%E9%8E%AE%E6%96%97%E8%8B%91%E8%B7%AF%E4%B8%80%E6%AE%B532%E8%99%9F) · 北斗鎮 — 缺 **評分、價位、電話**
+- [ ] [碳炙焼き鳥](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E9%B9%BF%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5394%E8%99%9F) · 鹿港鎮 — 缺 **評分、價位、電話**
+- [ ] [橙月串燒トウゲツ 員林店](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B576%E8%99%9F) · 員林市 — 缺 **評分、價位、電話**
+- [ ] [職人燒烤](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E8%BE%AD%E4%BF%AE%E8%B7%AF106%E8%99%9F) · 彰化市 — 缺 **評分、價位、電話**
+- [ ] [姸·烤物](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%8D%97%E7%91%A4%E8%B7%AF61%E5%B7%B71%E8%99%9F) · 彰化市 — 缺 **評分、價位、電話**
+- [ ] [熊賀家燒烤](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E4%B8%AD%E6%AD%A3%E8%B7%AF377%E8%99%9F) · 鹿港鎮 — 缺 **評分、價位、電話**
+- [ ] [拾羽串燒專門店](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF541%E8%99%9F) · 員林市 — 缺 **評分、價位、電話**
+- [ ] [林記燒烤](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E5%BE%A9%E8%88%88%E8%B7%AF176%E5%B7%B78%E8%99%9F) · 鹿港鎮 — 缺 **評分、價位、電話**
+- [ ] [二男居酒食事所](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E6%A8%82%E8%A1%97181%E8%99%9F1%E6%A8%93) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [幽石 The Grotto](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E6%A8%82%E8%A1%97229%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒號工作室 NO.9 WorkShop](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%88%90%E5%8A%9F%E8%B7%AF55%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [半葉酒吧 midnight bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E8%81%96%E5%AE%89%E8%B7%AF11%E5%B7%B71%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [聚 Together Pub](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%91%E7%94%9F%E8%B7%AF108%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Timios Cafe & Bar 提米好吧](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%88%90%E5%8A%9F%E8%B7%AF277%E8%99%9F1%E6%A8%93) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [壞計畫·半線所 Bad Plan](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E8%88%88%E8%A1%9743-1%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [城中後院 Backyard Bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E8%88%88%E8%A1%9776-1%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Free Will 啡嚐自由](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%9B%B2%E9%95%B7%E8%B7%AF95%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [昕 Music PUB](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%99%B3%E7%A8%9C%E8%B7%AF26%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一緒哥巴哈 Uisge Beatha](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF239%E5%B7%B721%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [queen pub 皇后酒吧](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%99%B3%E7%A8%9C%E8%B7%AF33%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Nider Bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B3%B0%E5%92%8C%E8%B7%AF%E4%B8%89%E6%AE%B526%E5%B7%B78%E5%BC%844%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒霸140](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%99%B3%E7%A8%9C%E8%B7%AF140%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [紅番美式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF206%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一日一生](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%B8%E6%A8%82%E8%A1%97213%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [阿三哥生啤酒](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E8%87%AA%E5%BC%B7%E5%8D%97%E8%B7%AF208%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [殼](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%8D%A6%E5%B1%B1%E8%B7%AF8%E4%B9%8B1%E8%99%9F1%E6%A8%9340%E5%AE%A4) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [角落酒吧](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E5%BD%B0%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B518%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒點](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E9%87%91%E9%A6%AC%E8%B7%AF%E4%B8%89%E6%AE%B5679%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [月夜不眠餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E6%B0%91%E7%94%9F%E8%B7%AF426%E8%99%9F2%E6%A8%93) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小酌時光](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E6%83%A0%E6%98%8E%E8%A1%97291%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [嘢呆 Bistro](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5179%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒室宋宅](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E5%85%89%E6%98%8E%E5%8D%97%E8%A1%97136%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [THE NACH BAR 不醉不歸](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E9%BE%8D%E5%AF%8C%E8%A1%9750%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BourbonBar 波苯飛鏢吧](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E8%82%B2%E8%8B%B1%E8%B7%AF149%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hi Relax](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E8%90%AC%E5%B9%B4%E8%B7%AF%E4%BA%8C%E6%AE%B535%E5%B7%B71%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [THE HOPE BAR](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E5%8D%97%E6%98%8C%E8%B7%AF39%E4%B9%8B112%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Ben Bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E8%82%B2%E8%8B%B1%E8%B7%AF57-9%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [6956半線鏢局](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E6%B5%AE%E5%9C%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5660%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [舞天狗日式串燒](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%93%A1%E6%9E%97%E5%B8%82%E6%96%B0%E7%BE%A9%E8%A1%97267%E8%99%9F) · 員林市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [禾醺 HEXUN 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E4%B8%AD%E8%88%88%E8%B7%AF163%E8%99%9F) · 彰化市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [樂畇音樂咖啡町](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E5%BE%8C%E8%BB%8A%E5%B7%B765%E8%99%9F) · 鹿港鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [冰箱酒吧 Fridge bar](https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%A6%8F%E8%88%88%E9%84%89%E4%B8%AD%E6%AD%A3%E8%B7%AF52%E8%99%9F) · 福興鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 南投縣（3 間待補）
+### 南投縣（26 間待補）
 
 - [ ] [Michael Bar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E5%A4%A7%E5%90%8C%E8%A1%97148%E8%99%9F) · 南投市 — 缺 **評分**
 - [ ] [漫。島美式餐酒館 ChillBar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5436%E8%99%9F) · 埔里鎮 — 缺 **評分**
-- [ ] [家竹 Homebamboo](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AB%B9%E5%B1%B1%E9%8E%AE%E9%9B%86%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B51149%E8%99%9F) · 竹山鎮 — 缺 **評分、營業時間、電話**
+- [ ] [海神殿 PUB & SPORT BAR](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E7%A7%80%E6%B0%B4%E8%B7%AF69%E8%99%9F) · 魚池鄉 — 缺 **評分、價位、電話**
+- [ ] [天首閣 紅茶．酒茶試驗所](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E4%B8%AD%E6%AD%A3%E8%B7%AF58%E8%99%9F) · 魚池鄉 — 缺 **評分、價位、電話**
+- [ ] [蔡氏釀酒](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E8%8D%89%E5%B1%AF%E9%8E%AE%E7%A2%A7%E5%B1%B1%E8%B7%AF1146%E8%99%9F) · 草屯鎮 — 缺 **評分、價位、電話**
+- [ ] [春花炭火串燒](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E4%BF%A1%E7%BE%A9%E8%B7%AF260%E8%99%9F) · 南投市 — 缺 **評分、價位、電話**
+- [ ] [ｼﾖー犬大家居酒屋 總店](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E6%B0%91%E6%97%8F%E8%B7%AF236%E8%99%9F) · 南投市 — 缺 **評分、價位、電話**
+- [ ] [小串居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E8%8D%89%E5%B1%AF%E9%8E%AE%E8%82%B2%E8%8B%B1%E8%A1%979%E8%99%9F) · 草屯鎮 — 缺 **評分、價位、電話**
+- [ ] [天照大神居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%97%E8%A1%9772%E8%99%9F) · 南投市 — 缺 **評分、價位、電話**
+- [ ] [舊丘串燒](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E8%A5%BF%E5%AF%A7%E8%B7%AF72%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小山島串燒專門店](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%8C%97%E7%92%B0%E8%B7%AF140%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、電話**
+- [ ] [MUSA 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E6%A8%B9%E4%BA%BA%E8%B7%AF192%E8%99%9F) · 埔里鎮 — 缺 **評分、價位**
+- [ ] [小上海 × 海潮部落](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%8D%97%E6%98%8C%E8%A1%97208%E8%99%9F1%E6%A8%93) · 埔里鎮 — 缺 **評分、價位**
+- [ ] [Siotan 拾山](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%8C%97%E7%92%B0%E8%B7%AF188%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [3JD HOME Lim Bar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E7%93%8A%E6%96%87%E5%B7%B736%E4%B9%8B36%E8%99%9F) · 魚池鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [十三樓 日咖夜酒](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E4%BB%81%E5%BE%B7%E8%B7%AF25%E8%99%9F) · 南投市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [1985音樂公寓](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%8D%97%E6%8A%95%E5%B8%82%E5%85%89%E6%98%8E%E4%BA%8C%E8%B7%AF64%E8%99%9F) · 南投市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [月嶼 Moon Isle Bar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E6%97%A5%E6%9C%88%E8%A1%9712%E8%99%9F2%E6%A8%93) · 魚池鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [蓮 Lien PUB](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E6%97%A5%E6%9C%88%E8%A1%972%E8%99%9F) · 魚池鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [布望2.0餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%BB%BA%E5%9C%8B%E8%B7%AF131%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [AZ Bar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E8%8D%89%E5%B1%AF%E9%8E%AE%E4%B8%AD%E6%AD%A3%E8%B7%AF1037%E8%99%9F) · 草屯鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小瑞士花園星空酒吧 SKY BAR](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%91%9E%E5%A3%AB%E8%8A%B1%E5%9C%92%E6%98%9F%E7%A9%BA%E9%85%92%E5%90%A7%20SKY%20BAR%20%E5%8D%97%E6%8A%95%E7%B8%A3%E4%BB%81%E6%84%9B%E9%84%89) · 仁愛鄉 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [雲品酒店大廳酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E4%B8%AD%E6%AD%A3%E8%B7%AF23%E8%99%9F) · 魚池鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [基地酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%85%AB%E5%BE%B7%E8%B7%AF122-5%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [布爾喬亞咖啡館](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E5%8C%97%E8%BE%B0%E8%A1%97100%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [9527 Music Bar](https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E5%9F%94%E9%87%8C%E9%8E%AE%E4%BF%A1%E7%BE%A9%E8%B7%AF972-1%E8%99%9F) · 埔里鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 雲林縣（2 間待補）
+### 雲林縣（34 間待補）
 
 - [ ] [艾澤拉斯小酒館](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E5%85%A7%E7%92%B0%E8%B7%AF772%E8%99%9F) · 斗六市 — 缺 **評分**
 - [ ] [Moon Lounge 月廊天台酒吧](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E4%BF%A1%E7%BE%A9%E8%B7%AF69%E8%99%9F10%E6%A8%93) · 虎尾鎮 — 缺 **評分**
+- [ ] [RELAX 酒吧](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E8%B7%AF124%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [日光下的貓 Café & bar](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E6%9E%97%E6%A3%AE%E8%B7%AF%E4%BA%8C%E6%AE%B5350%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [貳樓BAR](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%BB%81%E7%BE%A9%E8%B7%AF25-25%E8%99%9F2%E6%A8%93) · 斗六市 — 缺 **評分、價位**
+- [ ] [老闆不在 Boss is not here Bar](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%B8%AD%E5%A0%85%E6%9D%B1%E8%B7%AF59%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [Border 邊界](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF37%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [淡金合作社 Bar Tamking](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E5%A4%A7%E5%AD%B8%E8%B7%AF%E4%BA%8C%E6%AE%B5357%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [Feels studio 餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%B8%AD%E5%A0%85%E8%A5%BF%E8%B7%AF731%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [Knight's Bar (K-BAR)](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF6%E8%99%9F13%E6%A8%93) · 斗六市 — 缺 **評分、價位**
+- [ ] [酒世無雙Bar](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E6%BC%A2%E5%8F%A3%E8%B7%AF11%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [印地安貓pub](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF412%E8%99%9F) · 斗六市 — 缺 **評分、價位**
+- [ ] [Bar cool 酒酷](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%B7%A5%E5%B0%88%E8%B7%AF146%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [老爹PUB Old parr pub](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%BE%B7%E8%88%88%E8%B7%AF27%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [101 Bistro餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E6%9E%97%E6%A3%AE%E8%B7%AF%E4%BA%8C%E6%AE%B5205%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [聚堡時尚酒館 虎尾店](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E6%9E%97%E6%A3%AE%E8%B7%AF%E4%B8%80%E6%AE%B561%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [bar daily 日常雞尾酒](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%9C%9F%E5%BA%AB%E9%8E%AE%E5%A4%A7%E5%90%8C%E8%B7%AF90%E8%99%9F) · 土庫鎮 — 缺 **評分、價位、電話**
+- [ ] [Lin Bar](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%9C%9F%E5%BA%AB%E9%8E%AE%E8%B6%8A%E6%B8%AF%E9%87%8C74%E5%B7%B725%E8%99%9F) · 土庫鎮 — 缺 **評分、價位**
+- [ ] [一杯一杯酒吧](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E7%A6%8F%E8%88%88%E8%B7%AF173%E5%B7%B72%E8%99%9F) · 西螺鎮 — 缺 **評分、價位、電話**
+- [ ] [玖捌BAR](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%8F%B0%E8%A5%BF%E9%84%89%E4%BA%94%E6%B8%AF%E6%9D%91%E4%BA%94%E6%B8%AF%E8%B7%AF239-1%E8%99%9F) · 台西鄉 — 缺 **評分、價位、電話**
+- [ ] [虎尾釀](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%BB%B6%E5%B9%B3%E9%87%8C%E4%B8%8B%E5%8D%9715%E4%B9%8B5%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位、電話**
+- [ ] [三輪仔串燒 酒戶](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E6%B0%91%E6%97%8F%E8%B7%AF82%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位、電話**
+- [ ] [豪客居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E6%96%87%E5%8C%96%E8%B7%AF610%E8%99%9F) · 斗六市 — 缺 **評分、價位、電話**
+- [ ] [柳町 拉麵&串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E5%8C%97%E7%A5%A5%E8%A1%973%E8%99%9F) · 斗六市 — 缺 **評分、價位、電話**
+- [ ] [拽貓](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E6%98%8E%E5%BE%B7%E8%B7%AF5%E8%99%9F) · 斗六市 — 缺 **評分、價位、電話**
+- [ ] [串香珍串燒](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%8C%97%E6%B8%AF%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF178%E8%99%9F) · 北港鎮 — 缺 **評分、價位、電話**
+- [ ] [爵客精釀啤酒](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%BE%A9%E8%88%88%E8%B7%AF205%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位**
+- [ ] [好日子咖啡 goodnight cafe bar](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF293%E5%B7%B71%E8%99%9F1%E6%A8%93) · 西螺鎮 — 缺 **評分、價位**
+- [ ] [Sunflower 黑膠搖滾屋](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E9%9B%B2%E6%9E%97%E8%B7%AF%E4%BA%8C%E6%AE%B551%E8%99%9F) · 斗六市 — 缺 **評分、價位、電話**
+- [ ] [酒空招待所](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E4%BB%81%E7%BE%A9%E8%B7%AF57-2%E8%99%9F) · 斗六市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Sötinn 滴所](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF9%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SUPER 8](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82%E9%95%B7%E6%98%A5%E8%B7%AF8%E8%99%9F) · 斗六市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [home 肝酒吧](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%A4%A7%E5%B1%AF45-1%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [後院 houyuan](https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E5%BF%A0%E5%AD%9D%E8%B7%AF2%E8%99%9F) · 虎尾鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 嘉義市（13 間待補）
+### 嘉義市（63 間待補）
 
-- [ ] [秉森酒室 Bar Bingsen](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9E%97%E6%A3%AE%E8%A5%BF%E8%B7%AF528%E8%99%9F) · 西區 — 缺 **評分、電話**
+- [ ] [秉森酒室 Bar Bingsen](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9E%97%E6%A3%AE%E8%A5%BF%E8%B7%AF528%E8%99%9F) · 西區 — 缺 **評分**
 - [ ] [COP bar - Cocktails Of Pioneers](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%A1%9754-1%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [斗酒 BAR DOUJIOU](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%88%90%E4%BB%81%E8%A1%9782%E8%99%9F) · 東區 — 缺 **評分、電話**
 - [ ] [CASA bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%89%E5%BD%A9%E8%A1%97132%E8%99%9F) · 東區 — 缺 **評分、電話**
 - [ ] [Bar Skitz 過門](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%B0%91%E6%AC%8A%E8%B7%AF330-1%E8%99%9F) · 東區 — 缺 **評分**
 - [ ] [Bar door to dream](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E8%A5%BF%E6%A6%AE%E8%A1%97164-3%E8%99%9F) · 西區 — 缺 **評分**
-- [ ] [hot hi-end of tiki](https://www.google.com/maps/search/?api=1&query=hot%20hi-end%20of%20tiki%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80) · 西區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [hot hi-end of tiki](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%85%89%E5%BD%A9%E8%A1%97605%E8%99%9F) · 西區 — 缺 **評分、電話**
 - [ ] [BLACK i 黑眼圈 Live & Lounge](https://www.google.com/maps/search/?api=1&query=BLACK%20i%20%E9%BB%91%E7%9C%BC%E5%9C%88%20Live%20%26%20Lounge%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80) · 西區 — 缺 **評分、地址、營業時間、電話**
 - [ ] [聰明吧](https://www.google.com/maps/search/?api=1&query=%E8%81%B0%E6%98%8E%E5%90%A7%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80) · 東區 — 缺 **評分、地址、營業時間、電話**
 - [ ] [J-Biiru 嘉啤酒](https://www.google.com/maps/search/?api=1&query=J-Biiru%20%E5%98%89%E5%95%A4%E9%85%92%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80) · 西區 — 缺 **評分、地址、營業時間、電話**
-- [ ] [諾塔及亞 Nostalgia Pub](https://www.google.com/maps/search/?api=1&query=%E8%AB%BE%E5%A1%94%E5%8F%8A%E4%BA%9E%20Nostalgia%20Pub%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80) · 東區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [諾塔及亞 Nostalgia Pub](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF474%E8%99%9F) · 西區 — 缺 **評分、營業時間、電話**
 - [ ] [卡加利美式餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8D%A1%E5%8A%A0%E5%88%A9%E7%BE%8E%E5%BC%8F%E9%A4%90%E5%BB%B3%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80) · 東區 — 缺 **評分、地址、營業時間、電話**
-- [ ] [Bar to The Past](https://www.google.com/maps/search/?api=1&query=Bar%20to%20The%20Past%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80) · 西區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [明明 MingMing](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF432%E5%B7%B71%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、電話**
+- [ ] [A.D. 1977](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9E%82%E6%A5%8A%E8%B7%AF289%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [S.c星城小酒吧](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E8%98%AD%E4%BA%95%E8%A1%9797%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [The JiaJiu Place 呷酒餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9E%82%E6%A5%8A%E8%B7%AF818%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [N23.5 Sky Lounge](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF516%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [水母麥酒人](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%AD%E6%96%B0%E8%B7%AF9%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [短褲餐廳 tekhoo 餐酒生活](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9E%82%E6%A5%8A%E8%B7%AF557%E5%B7%B71%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [福芳酒食](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF27%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [燃 手串](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF157%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [碳少年](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9E%82%E6%A5%8A%E8%B7%AF317%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [大麦小麦日式酒食](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E8%9E%8D%E5%92%8C%E8%A1%9757%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [禪一爐端燒](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E5%8D%97%E8%B7%AF96%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [一串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E9%95%B7%E6%A6%AE%E8%A1%97260%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [龍太串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E5%8C%97%E8%B7%AF67%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [酉酒 Would you](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E8%88%88%E7%BE%8E%E8%B7%AF256%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [福助商店 嘉義元祖はっしょう](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97117%E5%B7%B71%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [鵲鷗 Chill](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E8%88%88%E4%B8%AD%E8%A1%9742%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [燃後 丼飯精釀燒烤](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E5%8D%97%E8%B7%AF465%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [孜然烤肉](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF134%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [興 烤串海鮮鍋燒](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E8%88%88%E4%B8%AD%E8%A1%97128%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [IN COFFEE](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E7%BE%A9%E8%A1%9750%E8%99%9F) · 西區 — 缺 **評分、價位、電話**
+- [ ] [壹酒捌Bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%85%89%E5%BD%A9%E8%A1%97575%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [眠月餐酒](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF449%E8%99%9F1%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [極光酒吧](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E8%88%88%E9%80%9A%E8%B7%AF36%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [U&ME 酒吧](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF410%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [N97 House](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF297%E5%B7%B711%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [摩吧 More Bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9E%82%E6%A5%8A%E8%B7%AF517%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [暮之熊 BrownBearBAR](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%8B%E6%84%9B%E8%B7%AF252%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [JOIN'S CAFÉ & BISTRO](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%96%E8%B3%A2%E8%B7%AF%E4%B8%80%E6%AE%B5789%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [荒廟 Temple](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF423%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [山丘威力](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF676%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hoppy Express Bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF69%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [享酌105](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E8%88%88%E9%81%94%E8%B7%AF105%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Babylon Chiayi](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF150%E8%99%9F7%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [456 Join Bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E9%9B%85%E8%B7%AF%E4%BA%8C%E6%AE%B5456%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [肆樓](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E8%98%AD%E4%BA%95%E8%A1%97248%E8%99%9F4%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [遞酒樓餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BF%A0%E7%BE%A9%E8%A1%97143%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [伴醉 Banzui](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%AC%E5%9C%92%E8%A1%97147%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [NCB餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%BD%AD%E9%A0%82%E8%B7%AF82%E8%99%9F7%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [O'my bar](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97322-13%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [齊爾斯 Cheers](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9E%97%E6%A3%AE%E8%A5%BF%E8%B7%AF193%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [餐寶居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%8B%E5%BF%A0%E8%B7%AF619%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar kilogram](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%88%90%E5%8A%9F%E8%A1%9720%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [The Paradise](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF639%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜貓音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E9%81%A0%E6%9D%B1%E8%A1%97163%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [誠侍酒吧](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97332-2%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [煽時酒食](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%AE%89%E6%A8%82%E8%A1%971%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [串亦燒 嘉義保安店](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BF%9D%E5%AE%89%E5%9B%9B%E8%B7%AF1%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一鳥一炭](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF491%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [邊境串燒 SIDE BBQ 嘉義諸羅](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%BA%B7%E6%A8%82%E8%A1%9790-11%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [嗜物所x串燒酒場 嘉義店](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF193%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
 
-### 嘉義縣（1 間待補）
+### 嘉義縣（8 間待補）
 
+- [ ] [Bar to The Past](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E4%B8%AD%E6%A8%82%E5%B8%82%E5%A0%B417%E8%99%9F) · 民雄鄉 — 缺 **評分、營業時間、電話**
 - [ ] [打貓廚房 Hit Cat Kitchen](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E5%BB%BA%E5%9C%8B%E8%B7%AF%E4%BA%8C%E6%AE%B542%E8%99%9F) · 民雄鄉 — 缺 **評分**
+- [ ] [槍與玫瑰](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E8%A3%95%E8%BE%B2%E4%B8%80%E8%A1%9723%E8%99%9F) · 民雄鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [久聚](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E8%A3%95%E8%BE%B2%E4%B8%80%E8%A1%9711%E8%99%9F) · 民雄鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Ga Nono 吧嘎耨耨](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%A7%E6%9E%97%E9%8E%AE%E5%8D%97%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B560%E8%99%9F) · 大林鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [微醺餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%AA%E4%BF%9D%E5%B8%82%E7%A5%A5%E5%92%8C%E4%B8%89%E8%B7%AF%E6%9D%B1%E6%AE%B58%E8%99%9F) · 太保市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [串酒](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E5%A4%AA%E4%BF%9D%E5%B8%82%E6%A3%92%E7%90%83%E4%B8%89%E8%A1%97122%E8%99%9F) · 太保市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [淳井義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%B7%B3%E4%BA%95%E7%BE%A9%E5%BC%8F%E9%A4%90%E9%85%92%E9%A4%A8%20%E5%98%89%E7%BE%A9%E7%B8%A3%E7%95%AA%E8%B7%AF%E9%84%89) · 番路鄉 — 缺 **評分、價位、地址、營業時間、電話**
 
-### 台南市（17 間待補）
+### 台南市（202 間待補）
 
 - [ ] [Bar TCRC 前科累累俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97117%E8%99%9F) · 中西區 — 缺 **評分**
 - [ ] [Phowa 頗瓦](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97121%E8%99%9F) · 中西區 — 缺 **評分**
@@ -325,11 +1809,196 @@
 - [ ] [水晶廊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%92%8C%E6%84%8F%E8%B7%AF1%E8%99%9F%EF%BC%88%E6%99%B6%E8%8B%B1%E9%85%92%E5%BA%974%E6%A8%93%EF%BC%89) · 中西區 — 缺 **評分、營業時間**
 - [ ] [Horno 澋酐](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5106%E8%99%9F) · 中西區 — 缺 **評分、電話**
 - [ ] [Bar Alter](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B522%E8%99%9F) · 東區 — 缺 **評分**
-- [ ] [先緩 Slow Down](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%A1%97116%E5%B7%B72%E8%99%9F) · 中西區 — 缺 **評分、電話**
-- [ ] [鵺珈琲](https://www.google.com/maps/search/?api=1&query=%E9%B5%BA%E7%8F%88%E7%90%B2%20%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80) · 中西區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [先緩 Slow Down](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%A1%97114%E8%99%9F) · 中西區 — 缺 **評分、電話**
 - [ ] [小黃門](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E9%BB%83%E9%96%80%20%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80) · 中西區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [沃隼釀造 WE Drink Beer Company](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A5%9E%E8%BE%B2%E8%A1%97108%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [1949 Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%B8%80%E6%AE%B5148%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [胖廚西式餐廳](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF128%E4%B9%8B32%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [VIXIV 六·十四俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E9%96%80%E8%B7%AF%E4%BA%8C%E6%AE%B5365%E5%B7%B713%E8%99%9F) · 東區 — 缺 **評分、電話**
+- [ ] [Bar16 桂田書坊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E6%B0%B8%E5%AE%89%E4%B8%80%E8%A1%9799%E8%99%9F) · 永康區 — 缺 **評分、價位、電話**
+- [ ] [GOIN](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%92%8C%E5%B9%B3%E8%A1%9770%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Cosby Saloon](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF128%E8%99%9F1F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [BlueMonk](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%A4%A7%E5%BE%B7%E8%A1%97103%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bark2 輕餐食酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF33%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [LOOK CAFE&BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E4%BB%81%E8%A1%9772%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [Bar21 廿一酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E4%B8%AD%E8%8F%AF%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B5368%E8%99%9F5%E6%A8%93) · 東區 — 缺 **評分、價位、電話**
+- [ ] [HOUSE BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%AB%8B%E5%BE%B7%E4%BA%8C%E8%B7%AF17%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [New MALIBU Bar 馬里布一店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E8%A1%9B%E6%B0%91%E8%A1%9718%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [2060 Space Bar 太空吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E5%85%89%E8%B7%AF%E4%BA%8C%E6%AE%B547%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [Bar Whisper](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E5%AF%A7%E8%B7%AF162%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [SWALLOW TAINAN 嚥·台南](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%B4%87%E5%AE%89%E8%A1%9727%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [No.24Planet](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E8%87%AA%E5%BC%B7%E8%A1%9724%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [鯤島 x Soshow 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%9D%B1%E8%B1%90%E8%B7%AF257%E8%99%9F) · 北區 — 缺 **評分、價位**
+- [ ] [Bar Stair 樓梯](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF184%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [後面還有 小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%89%E6%AE%B554%E5%B7%B7) · 北區 — 缺 **評分、價位、電話**
+- [ ] [沒有咖啡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%8C%97%E5%9C%92%E8%A1%9746%E5%B7%B713%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [RAH Bar / Dessert 甜點酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%AE%89%E5%B9%B3%E8%B7%AF49%E8%99%9F) · 安平區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hērá](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5260%E8%99%9F2%E6%A8%93) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar B&B](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5703%E5%B7%B76%E8%99%9F%E4%B9%8B1) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bark 露天茶飲酒吧 台南海安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B519%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [33025_Tainan 自然酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5330%E5%B7%B725%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [宅·J House Coffee Bar & Jazz](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%BA%8C%E6%AE%B525%E5%B7%B71%E8%99%9F3%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Tunnel Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5291%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [MexCafe 老墨酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5268%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Eureka Bar 發現酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A7%80%E4%BA%AD%E8%A1%9743%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [FLISS 餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%9D%92%E5%B9%B4%E8%B7%AF68%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [酒精案內所 AIC BAR & Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BB%A3%E6%85%88%E8%A1%9732%E5%B7%B721%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Simple Plan 咖啡小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%80%E6%AE%B5186%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [存憶 Cafe Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%A1%9745%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [GECKO BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5348%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [漂浪.啤啤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%A1%9793%E5%B7%B779%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [威夢旅人 x WhiSky PicNic](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF%E4%BA%8C%E6%AE%B528%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [晚酌 樹下キノシタ](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%BA%8C%E6%AE%B564%E5%B7%B719%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [oganna 黑瓶子酒藏燒肉](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5180%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [On.The.Cellar 葡萄酒窖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%92%8C%E6%84%8F%E8%B7%AF5%E8%99%9FA11) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Cuckoo Bar 咕咕吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9717%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [木目麦酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%96%8B%E5%B1%B1%E8%B7%AF151%E5%B7%B78%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [畢氏酒精 Pista Alcohol](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5138%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [殘響 Reverb Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5136%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Dark Circles](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%8F%8B%E6%84%9B%E8%A1%97152%E8%99%9F2%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [散漫酒館 Bar Acedia](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%A4%A7%E5%BE%B7%E8%A1%97114%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [不苦 Bittersweet](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A5%9E%E8%BE%B2%E8%A1%97105%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [隱酌 Bar InJoy](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%BA%8C%E6%AE%B583%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [塩露](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5489%E8%99%9F%E4%BA%8C%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [嶼海餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5248%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [The Little Yellow Door 小黃門](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF79%E5%B7%B722%E4%B9%8B64%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [拾捌樓的小酒場 Sparrow Brewing](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%B8%89%E6%AE%B593%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [稍爾](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%9D%E5%AE%89%E8%B7%AF112%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Long Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5185%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [The Thinking BAR 還在想](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%9775%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [一萌Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5227%E5%B7%B735%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜闌 Ye-Lan Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%AD%A3%E8%88%88%E8%A1%97133%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bar Mirage 海市蜃樓](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B522%E5%B7%B71%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Classics by Swallow](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5366%E5%B7%B71%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [串工房 一鈴屋 日本酒Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9743%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [水晶廊 Glass House](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%92%8C%E6%84%8F%E8%B7%AF1%E8%99%9F4%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [敘酒 Hang Out Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5703%E5%B7%B730%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [TAIKOO 太古百貨店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A5%9E%E8%BE%B2%E8%A1%9794%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [響琥 kohaku](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%9739%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [關於一杯調酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%8F%8B%E6%84%9B%E8%A1%97154%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [BAR CRAZY](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E4%B8%AD%E6%AD%A3%E5%8D%97%E8%B7%AF378%E4%B9%8B2%E8%99%9F) · 永康區 — 缺 **評分、價位、電話**
+- [ ] [夜貓子啤酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF107%E8%99%9F) · 永康區 — 缺 **評分、價位、電話**
+- [ ] [艾柏達咖啡餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BA%9C%E5%89%8D%E8%B7%AF%E4%BA%8C%E6%AE%B5283%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [萬昌起義](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF%E4%BA%8C%E6%AE%B557%E5%B7%B75%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [墨閣 Moger](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BA%94%E5%A6%83%E8%A1%97309%E5%B7%B72%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [The Sober Foodie 食上主義](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E9%AB%94%E8%82%B2%E8%B7%AF5%E5%B7%B71%E8%99%9F) · 南區 — 缺 **評分、價位、電話**
+- [ ] [赤崁中藥行 Speakeasy Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9745%E8%99%9F%E5%B7%B73%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [杏花村 Dinner & Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%AD%A3%E5%BE%B7%E8%A1%9713%E5%B7%B74%E8%99%9F) · 中西區 — 缺 **評分、價位**
+- [ ] [宮後食酒號 GongHou no.19](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%AE%AE%E5%BE%8C%E8%A1%9719%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [LOLA 蘿拉 酒吧咖啡館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%97110%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bo Bar & 鏢吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E5%81%A5%E5%BA%B7%E8%B7%AF%E4%BA%8C%E6%AE%B5331%E8%99%9F) · 南區 — 缺 **評分、價位、電話**
+- [ ] [Corner Square 咫尺角落](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%AD%A6%E5%BE%B7%E8%A1%9722%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Millie's Bistro 米莉餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E8%93%AE%E6%BD%AD%E9%87%8C%E7%9B%AE%E5%8A%A0%E9%81%9B%E7%81%A3%E5%A4%A7%E9%81%93535%E8%99%9F) · 善化區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [沙x爆 水果茶調酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%BA%8C%E6%AE%B5214%E8%99%9F%E5%B0%8D%E9%9D%A2) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [天馬星空餐酒館 Tian Ma Xing Kong](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%BB%BA%E5%B9%B3%E8%B7%AF680%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [台南秘氏咖啡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%B8%89%E6%AE%B5123%E8%99%9F2%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [小滿](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E5%B9%B3%E8%B7%AF38%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [漫草玖零](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E8%87%AA%E5%BC%B7%E8%A1%9750%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [鵺 珈琲 Nue Café](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%9741%E8%99%9F1%E6%A8%93) · 中西區 — 缺 **評分、電話**
+- [ ] [請上桌](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%90%8C%E5%B9%B3%E8%B7%AF127%E5%B7%B716%E5%BC%841%E4%B9%8B5%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [娜咖啡 Hannah's Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%96%B0%E7%87%9F%E5%8D%80%E5%BE%A9%E8%88%88%E8%B7%AF620%E5%B7%B761%E5%BC%8438%E8%99%9F) · 新營區 — 缺 **評分、價位、電話**
+- [ ] [Eyes Drinks](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%8F%A4%E5%A0%A1%E8%A1%9766%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [永福邸 YongFu Mansion](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%B8%E7%A6%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5197%E5%B7%B73%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [走走 to tour](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF5%E5%B7%B74%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [暮嶼 Muyu 義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BA%94%E5%A6%83%E8%A1%97227%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bar C•L•C 招待所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%97108%E5%B7%B71%E8%99%9F%E4%B9%8B%E4%B8%80) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [角窟酒吧咖啡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%96%8B%E5%B1%B1%E8%B7%AF16%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [岐門 keymem café and bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9745%E5%B7%B78%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [浮聲 The Floating Sound Room](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B5128%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [JODOBE](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%85%88%E8%81%96%E8%A1%9743%E8%99%9F1%E6%A8%93) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Bistro L'arc 池畔餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF252%E8%99%9F) · 善化區 — 缺 **評分、價位、電話**
+- [ ] [Rio Loco Bistro 瘋狂小河餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%8F%8B%E6%84%9B%E8%A1%97115%E5%B7%B75%E8%99%9F%E4%B9%8B5) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [C.F.B Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF162%E8%99%9F) · 善化區 — 缺 **評分、價位、電話**
+- [ ] [貓野嫩間食酌坊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%83%A1%E8%A5%BF%E8%B7%AF146%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [鯨吞燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%89%E6%AE%B547%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [聚聚台南店 燒鳥専門おちば屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%BB%BA%E5%B9%B3%E8%B7%AF528%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [好男人酒窩 食事酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5204%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [老厝1933燒烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%8C%97%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B551%E5%B7%B727%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [芙蓉鳥燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9731%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [聚樂炭燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5481%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [三十八番](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%83%A1%E7%B7%AF%E8%A1%976%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [吳留手 串燒居酒屋 台南店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A5%9E%E8%BE%B2%E8%A1%9749%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [壺川居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E5%92%8C%E8%B7%AF28%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [岬角 燒烤居酒飛鏢吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF%E4%BA%8C%E6%AE%B5208%E5%B7%B76%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [酒河原居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E6%98%8E%E8%B7%AF391%E4%B9%8B397%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [HomeRoots 家根創意酒肴](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF%E4%BA%8C%E6%AE%B5257%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [朋友居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97156%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [初衷](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A5%9E%E8%BE%B2%E8%A1%9795%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [小方舟串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E8%B7%AF%E4%BA%8C%E6%AE%B559%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [酒河豚](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%BA%8C%E6%AE%B553%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [番 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E6%B0%91%E6%97%8F%E8%B7%AF138%E8%99%9F) · 新市區 — 缺 **評分、價位、電話**
+- [ ] [朝酒碗舞](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%B5%A4%E5%B5%8C%E8%A1%9715%E5%B7%B72%E8%99%9F%E4%B9%8B3) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [おかんとO KAN Do 大眾酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%9D%E5%AE%89%E8%B7%AF8%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [東京益田居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B510%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [藏富居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF273%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [山代目酒藏](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9737%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [日川居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%A4%A7%E5%8B%87%E8%A1%9774%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [只今居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%AE%AE%E5%BE%8C%E8%A1%979%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [根うなぎ串居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BA%B7%E6%A8%82%E8%A1%97341%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [樂樂日式本格居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BA%9C%E4%B8%AD%E8%A1%9722%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [里定食居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E8%A1%9B%E5%9C%8B%E8%A1%9756%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [川本家居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%AE%89%E5%8C%97%E8%B7%AF124%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [銅鈊炭火日式燒鳥串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF457%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [大手燒 海安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E8%A1%9710%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [Dining & BAR 和-nagomi-](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E8%B7%AF128%E4%B9%8B25%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [戶炎炉端專門](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%B8%89%E6%AE%B5273%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [威仕德](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%A1%9760%E5%B7%B740%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [羊羽串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%96%B0%E7%87%9F%E5%8D%80%E6%B0%91%E6%B2%BB%E8%B7%AF21%E8%99%9F%E4%B9%8B7) · 新營區 — 缺 **評分、價位、電話**
+- [ ] [塩上串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%8D%97%E9%96%80%E8%B7%AF90%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [歐野基屋台](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E6%88%90%E8%B7%AF56%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [武串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%8D%97%E5%8D%80%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5106%E8%99%9F) · 安南區 — 缺 **評分、價位、電話**
+- [ ] [炭水化合物](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%B8%80%E6%AE%B56%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [喜多燒烤 台南萬年店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E8%90%AC%E5%B9%B4%E4%BA%8C%E8%A1%978%E8%99%9F) · 南區 — 缺 **評分、價位、電話**
+- [ ] [路邊烤肉 wildbbq 台南](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%9D%B1%E8%B1%90%E8%B7%AF30%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [老東村碳烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B0%8F%E6%9D%B1%E8%B7%AF294%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [蕪麦酒食 UMAI](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E9%95%B7%E5%8C%97%E8%A1%9752%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [繭小料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BA%9C%E5%89%8D%E8%B7%AF%E4%BA%8C%E6%AE%B5206%E5%B7%B76%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [串亦燒 台南海安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B515%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [舞鶴燒烤舖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%B0%8A%E7%8E%8B%E8%B7%AF92%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [富治串燒 台南店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E5%8D%97%E8%B7%AF180%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [穆木 Mummu](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E8%A3%95%E8%BE%B2%E8%B7%AF87%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [澪三酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E6%98%8E%E8%B7%AF115%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [職人焼き鳥 Yakitori](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%89%E6%AE%B5219%E5%B7%B737%E4%B9%8B1%E8%99%9F) · 北區 — 缺 **評分、價位、電話**
+- [ ] [醉夜貓串燒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E5%B4%91%E5%A4%A7%E8%B7%AF212%E8%99%9F) · 永康區 — 缺 **評分、價位、電話**
+- [ ] [橫菁料理 串燒酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%AD%B8%E4%BB%81%E5%8D%80%E5%85%89%E6%98%8E%E8%A1%97408%E8%99%9F) · 歸仁區 — 缺 **評分、價位、電話**
+- [ ] [Nest 炭火燒肉專門](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%9711%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [酌 二次會](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E5%A4%8F%E6%9E%97%E8%B7%AF32%E8%99%9F) · 南區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [日本再生酒場 台南店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5753%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [福島串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E8%B7%AF%E4%BA%8C%E6%AE%B526%E8%99%9F) · 東區 — 缺 **評分、價位、電話**
+- [ ] [喧宵 いざかや](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%A5%BF%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B5706%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [咪咪笑串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%87%91%E8%8F%AF%E8%B7%AF%E5%9B%9B%E6%AE%B5160%E8%99%9F%E4%B9%8B5) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [念水町 鐵牛行動食堂](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B542%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [達人碳烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%BB%81%E5%BE%B7%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF%E4%BA%8C%E6%AE%B5238%E8%99%9F) · 仁德區 — 缺 **評分、價位、電話**
+- [ ] [窩燒man](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B72%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [賀串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E9%BA%BB%E8%B1%86%E5%8D%80%E5%8D%97%E5%8B%A2%E9%87%8C38%E4%B9%8B6) · 麻豆區 — 缺 **評分、價位、電話**
+- [ ] [愛夏子 海安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%80%E6%AE%B5%E5%BA%B7%E6%A8%82%E5%B8%82%E5%A0%B441%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [阿龎燒烤](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97125%E5%B7%B71%E8%99%9F) · 中西區 — 缺 **評分、價位、電話**
+- [ ] [精一杯串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%BB%BA%E5%B9%B3%E5%8D%81%E4%B8%80%E8%A1%97108%E8%99%9F) · 安平區 — 缺 **評分、價位、電話**
+- [ ] [Lost n' Found](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97135%E8%99%9F1%E6%A8%93) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [微醺餐酒館 南紡旗艦店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E4%B8%AD%E8%8F%AF%E6%9D%B1%E8%B7%AF%E4%B8%80%E6%AE%B5358%E8%99%9FA2%E6%A3%9F7%E6%A8%93) · 東區 — 缺 **評分、價位、營業時間**
+- [ ] [Bar Firestone 打火石](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%B8%89%E6%AE%B5311%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間**
+- [ ] [Dotch Bistro 兜齊餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%90%8C%E8%B7%AF%E4%B8%80%E6%AE%B5111%E8%99%9F) · 東區 — 缺 **評分、價位**
+- [ ] [泉發 chuanfa](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E6%9D%B1%E9%96%80%E8%B7%AF%E4%B8%80%E6%AE%B565%E8%99%9F3%E6%A8%93) · 東區 — 缺 **評分、價位、電話**
+- [ ] [奏匯 ToGather Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E8%A3%95%E8%BE%B2%E8%B7%AF117%E8%99%9F) · 東區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [尋琴記 Find Gin Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%B8%89%E6%AE%B5123-225%E8%99%9F%EF%BC%88%E6%B0%B8%E6%A8%82%E5%B8%82%E5%A0%B42%E6%A8%93%EF%BC%89) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [King&Queen Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%92%8C%E5%B9%B3%E8%A1%9732-7%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [玖克JK•Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%85%AC%E5%9C%92%E5%8D%97%E8%B7%AF82%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [純愛酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%BA%8C%E6%AE%B573%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [朝茶暮酒 DAY TEA NIGHT BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BA%9C%E5%89%8D%E8%B7%AF%E4%B8%80%E6%AE%B5122%E5%B7%B78%E4%B9%8B2%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Midnight Tainan 午夜勒戒所](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E5%B0%8F%E6%9D%B1%E8%B7%AF296%E8%99%9F) · 永康區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [L'Océanic Oyster Bar 生蠔酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF68%E5%B7%B79%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Tipsy & Co. Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E8%90%AC%E6%98%8C%E8%A1%97129%E8%99%9F2%E6%A8%93) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [共酗會](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%B8%80%E6%AE%B5279%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [依舊室](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97185%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [擺渡人 Bistro](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%B8%80%E6%AE%B534%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [二頭龍 榕樹酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5130%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [賊仔坊酒吧 Den of thieves](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%9C%8B%E8%8F%AF%E8%A1%97%E4%B8%89%E6%AE%B5123-184%E8%99%9F%EF%BC%88%E6%B0%B8%E6%A8%82%E5%B8%82%E5%A0%B42%E6%A8%93%EF%BC%89) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar often常酒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E8%87%AA%E5%BC%B7%E8%A1%9724%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [沙野 Sprawl](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5194%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [萬老木炭行 LOUDMOON BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E9%9D%92%E5%B9%B4%E8%B7%AF66%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar Tannin 鞣](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%AE%AE%E5%BE%8C%E8%A1%972%E8%99%9F1%E6%A8%93) · 中西區 — 缺 **評分、價位、營業時間、電話**
 
-### 高雄市（12 間待補）
+### 高雄市（288 間待補）
 
 - [ ] [MALTAIL](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF349%E4%B9%8B1%E8%99%9F) · 前金區 — 缺 **評分**
 - [ ] [Marc L³](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%97231%E8%99%9F) · 前金區 — 缺 **評分、電話**
@@ -342,25 +2011,442 @@
 - [ ] [癮吧 Inn bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E5%85%AD%E5%90%88%E4%BA%8C%E8%B7%AF128%E8%99%9F2%E6%A8%93) · 前金區 — 缺 **評分**
 - [ ] [浪人酒造](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF76%E8%99%9F) · 新興區 — 缺 **評分**
 - [ ] [If You 若你餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF260%E8%99%9F30%E6%A8%93) · 前鎮區 — 缺 **評分**
-- [ ] [Bar Dip](https://www.google.com/maps/search/?api=1&query=Bar%20Dip%20%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80) · 新興區 — 缺 **評分、地址、營業時間、電話**
+- [ ] [Bar Dip](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E8%8B%93%E9%9B%85%E4%B8%80%E8%B7%AF404-16%E8%99%9F) · 苓雅區 — 缺 **評分、營業時間、電話**
+- [ ] [BAR KAO Kaohsiung](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E5%9B%9B%E8%B7%AF189%E8%99%9F27%E6%A8%93) · 前鎮區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [今日島 Today Island](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E7%8E%89%E7%AB%B9%E4%B8%80%E8%A1%9717%E5%B7%B72%E5%BC%841%E8%99%9F2%E6%A8%93) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BAR GAZ](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E8%87%AA%E5%BC%B7%E4%BA%8C%E8%B7%AF64%E8%99%9F2%E6%A8%93) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [肆意咖啡酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8D%9A%E6%84%9B%E4%B8%80%E8%B7%AF142%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [一點 · 空間 Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF293%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [雲垂酒吧 In Jade Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF199%E8%99%9F28%E6%A8%93) · 前鎮區 — 缺 **評分、電話**
+- [ ] [MADKER 美德客音樂餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%B8%83%E8%B3%A2%E4%B8%89%E8%B7%AF43%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Iners bistro & hair](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%9C%9F%E5%BA%AB%E4%B8%80%E8%B7%AF180%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [紅瀰 Homie bistro & coffee](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E9%BC%93%E5%B1%B1%E4%B8%80%E8%B7%AF32%E4%B9%8B6%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [双黃 hhbar & cuisine](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E8%88%88%E8%A1%97172%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [眺吧餐酒館 The Lookout Bistro & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF14%E4%B9%8B26%E8%99%9FRF%E6%A8%93) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [食獻 Donburi & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%AD%A3%E5%BF%83%E8%A1%978%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Roof．屋頂](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E7%AB%8B%E6%96%87%E8%B7%AF51%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Jiu Gan 倘賣無](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E7%AB%8B%E6%96%87%E8%B7%AF48%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Double Soul coffee & bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E8%82%B2%E8%B7%AF1%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Roma Roma Pizzeria & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%BE%9B%E4%BA%A5%E8%B7%AF115%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [LN_bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E5%BA%B7%E8%B7%AF189%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [傳奇漢堡披薩 Legends Zuoying](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%A3%95%E8%AA%A0%E8%B7%AF273%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Bar Horoyoi 穂露夜井](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%BE%9B%E4%BA%A5%E8%B7%AF125%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [壹酒酒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%9C%9D%E9%99%BD%E8%A1%97199%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [Chun Bar 春 酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E4%B9%9D%E5%A6%82%E4%B8%80%E8%B7%AF823%E8%99%9F2F) · 三民區 — 缺 **評分、價位**
+- [ ] [Fine 30 bistro 好吧參拾餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8C%97%E5%B9%B3%E4%B8%80%E8%A1%97172%E5%B7%B722%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [灣兜 The Wan-Daw](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%A4%A7%E9%A0%86%E4%BA%8C%E8%B7%AF733%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [Bar Error404](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E8%87%AA%E7%AB%8B%E4%B8%80%E8%B7%AF324%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [Lion餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%B1%B1%E6%9D%B1%E8%A1%979%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [雫 Shizuku_Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%BE%B7%E8%88%88%E8%A1%9712%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [鵬程酒室 Bistro & Cafe](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%BE%B7%E8%88%88%E8%A1%979%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [鳥藏Bar Tori](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E9%BC%8E%E5%B1%B1%E8%A1%97165%E8%99%9F1%E6%A8%93) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [後站酒館‧咖啡](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8D%9A%E6%84%9B%E4%B8%80%E8%B7%AF66%E8%99%9F) · 三民區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [啤酒瘋 Beer Bee](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8D%9A%E6%84%9B%E4%B8%80%E8%B7%AF200%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [澳私町迷你吧 Austin MINI-bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%B0%91%E6%97%8F%E4%B8%80%E8%B7%AF72%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [Roots](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%B0%91%E6%97%8F%E4%B8%80%E8%B7%AF8%E4%B9%8B8%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [圓石禪飲 衛武營](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E4%B8%89%E5%A4%9A%E4%B8%80%E8%B7%AF1%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [Gallery 20.5](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E6%AD%A3%E4%BA%8C%E8%B7%AF56%E5%B7%B733%E5%BC%8420%E8%99%9F1%E6%A8%93) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [酌 Zhuo Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF57%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [BOTTOMS UP SALOON](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%88%90%E5%8A%9F%E4%B8%80%E8%B7%AF236%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [EPA Studio 料理日常](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%9E%97%E6%B3%89%E8%A1%9780%E5%B7%B730%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小酌 FEWdrink](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%96%87%E6%AD%A6%E4%B8%89%E8%A1%9756%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [GIRAR bar & restaurant](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%972%E4%B9%8B3%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [一點/酒意1.91](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%9E%97%E6%B3%89%E8%A1%9738%E5%B7%B79%E5%BC%845%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [鸚鵡螺 BAR SSN-117 餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%BA%94%E7%A6%8F%E5%9B%9B%E8%B7%AF117%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [廢墟 Ruins](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E7%80%A8%E5%8D%97%E8%A1%97205%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Hush Drinker 小聲點酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%BA%94%E7%A6%8F%E5%9B%9B%E8%B7%AF11%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [是曾相識咖啡酒館 Is Déjà vu](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E7%BE%A9%E8%A1%972-1%E8%99%9FC8-15) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [高雄溫室酒吧 The Warm House Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E4%BB%81%E8%B7%AF55%E8%99%9F2%E6%A8%93) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [ヒゲMao HigeMao 日本焼酎Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%BB%BA%E5%9C%8B%E5%9B%9B%E8%B7%AF136%E8%99%9F1%E6%A8%93) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Beer Talk Cafe & Bar 細酌牛飲 駁二店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E7%BE%A9%E8%A1%972%E4%B9%8B6%E8%99%9FC11%E4%B9%8B2) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Drunk Crow](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E8%8E%92%E5%85%89%E8%A1%971%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [似水年華咖啡餐酒館 Le Souvenir](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%BA%94%E7%A6%8F%E5%9B%9B%E8%B7%AF119%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [THE SIP Bistro x 啜事餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E7%94%9F%E4%B8%80%E8%B7%AF211%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [小島茶酒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%85%AD%E5%90%88%E4%B8%80%E8%B7%AF148%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [AMENGIN 梅琴洋行](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E7%B7%AF%E5%8D%81%E4%B8%80%E8%B7%AF22%E8%99%9F) · 左營區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [風BAR 高級日式酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%87%E6%A9%AB%E4%B8%80%E8%B7%AF5%E5%B7%B723%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [鋼鐵星球餐酒館 Iron Planet Dining & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF112%E8%99%9F2%E6%A8%93) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [TACB 人文餐酒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%9E%97%E6%A3%AE%E4%BA%8C%E8%B7%AF135%E5%B7%B735%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [Honki 本気餐廳](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%B0%91%E6%AC%8A%E4%BA%8C%E8%B7%AF333%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [BL.T33 大廳酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%96%B0%E5%85%89%E8%B7%AF33%E8%99%9F1F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [Warm&Co 暖舍](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%BB%A3%E8%A5%BF%E8%B7%AF218%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [T³ Bistro 沉浸餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E5%9B%9B%E8%B7%AF189%E8%99%9F6%E6%A8%93) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [酒哲](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%89%E8%B7%AF193%E5%B7%B710%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [Pier No. 1](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF4%E8%99%9F15%E6%A8%93) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [昨日 Yesterday Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%87%E6%A9%AB%E4%B8%80%E8%B7%AF25%E5%B7%B720%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [CORNER](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%98%8E%E6%98%9F%E8%A1%9769%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [Ruelle Bar & Dining 巷子餐與酒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%9E%97%E6%A3%AE%E4%BA%8C%E8%B7%AF135%E5%B7%B732%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [酉酒 Bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%BF%A0%E5%AD%9D%E4%B8%80%E8%B7%AF22%E4%B9%8B1%E8%99%9F2%E6%A8%93) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [Rumway](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%80%E8%B7%AF43%E5%B7%B729%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [Barbican 望樓](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%83%E8%B3%A2%E4%B8%80%E8%B7%AF122%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [雨BAR](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%87%E6%A9%AB%E4%BA%8C%E8%B7%AF169%E8%99%9F%E4%BA%8C%E6%A8%93) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [朱紅酒室](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF53%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [KAO Chair & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BB%81%E6%99%BA%E8%A1%97228%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [渡鴉商行](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%96%87%E6%A9%AB%E4%BA%8C%E8%B7%AF90%E4%B9%8B1%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [微醺走走 ZO ZO BUZZ](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%85%89%E8%8F%AF%E4%B8%80%E8%B7%AF148%E4%B9%8B76%E8%99%9F2%E6%A8%93) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [無念 Munen Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%BB%81%E5%BE%B7%E8%A1%9711%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [不醉居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E4%B8%89%E8%B7%AF130%E4%B9%8B3%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [ARK BISTRO 方舟酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF352%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [Bar Whiskeen](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%97153%E4%B9%8B2%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [洛克仕音樂餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%B5%B7%E9%82%8A%E8%B7%AF46%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [Cocktail Bistro 雞尾酒餐坊](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E5%9B%9B%E8%B7%AF256%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [Vale Dining & Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E4%B8%89%E8%B7%AF151%E4%B9%8B2%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [九度空間 9° Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF468%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [曦 Nikko Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%85%89%E6%98%8E%E8%A1%97155%E8%99%9F2F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [MiNi Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%B0%91%E6%97%8F%E4%B8%80%E8%B7%AF463%E8%99%9F) · 三民區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [gin mind](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%97273%E8%99%9F1%E6%A8%93) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [蘼樂餐酒吧 Lee's Garden Wine Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%88%90%E5%8A%9F%E4%B8%80%E8%B7%AF266%E4%B9%8B1%E8%99%9FB3F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Recall bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%9B%9B%E4%B8%80%E8%A1%9726%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [窗吧 Thang-á-bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF300%E8%99%9F) · 前金區 — 缺 **評分、價位**
+- [ ] [LIL GAZ](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%BA%94%E7%A6%8F%E4%B8%89%E8%B7%AF50%E8%99%9FB1) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [腹閒 hiima](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E6%AD%A3%E5%9B%9B%E8%B7%AF169%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [BAR From](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%BA%8C%E8%A1%9722%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [哇！Tiki Bar 現代居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E5%85%89%E6%98%8E%E8%A1%972%E4%B9%8B2%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [Bar 粋 iki](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF253%E5%B7%B712%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [Luxe Kaohsiung](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF282%E8%99%9F1%E6%A8%93) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [谷山映相館 Good Sun Bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E6%BF%B1%E6%B5%B7%E4%B8%80%E8%B7%AF58%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [失格遇所 Bar Lost & Inn](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E5%A4%A7%E6%A6%AE%E8%A1%9722%E5%B7%B737%E5%BC%8448%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [Dhyana De Cyber Bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E6%98%8C%E7%9B%9B%E8%B7%AF302%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [G-KO 金庫吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BE%8E%E8%A1%93%E5%8C%97%E4%B8%80%E8%A1%9759%E8%99%9F%E4%B9%8B5%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [浪際 WAVESTELLAR Open Seafood & Cocktail Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E8%93%AC%E8%90%8A%E8%B7%AF6%E4%B9%8B6%E8%99%9F%E5%A4%A7%E6%B8%AF%E5%80%89%E4%B8%83%E5%BA%AB) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [徠寵 LAP Cat Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E9%9D%92%E6%B5%B7%E8%B7%AF396%E8%99%9F2F) · 鼓山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [WASA Café & Sake](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E5%AD%B8%E8%B7%AF332%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Staccato Whisky Bistro 威士忌餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E6%83%A0%E6%B0%91%E8%B7%AF296%E8%99%9F1%E6%A8%93) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [海洋微光 音樂Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E6%8F%B4%E4%B8%AD%E8%B7%AF550%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [Relax Bar 放輕鬆](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%BE%B7%E8%B3%A2%E8%B7%AF133%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [BOOZE BAR](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%8F%B3%E6%98%8C%E8%A1%97316%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [Local Bistro 在地餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%BE%B7%E6%83%A0%E8%B7%AF72%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [苦水](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%BE%B7%E8%B3%A2%E8%B7%AF550%E5%B7%B714%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [迴廊](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%A4%A7%E5%AD%B8%E4%BA%8C%E5%8D%81%E4%B8%89%E8%A1%978%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [La Face Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%88%90%E5%8A%9F%E4%B8%80%E8%B7%AF230%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [南喃至嶼 nan nan](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%8D%97%E8%8F%AF%E8%B7%AF101%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [貳拾壹克 21 Grams Bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF134%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [講古吧 Kongkoo](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E9%9D%92%E5%B9%B4%E4%BA%8C%E8%B7%AF148%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [Cijin Sunset Bar 旗津沙灘吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%97%97%E6%B4%A5%E5%8D%80%E6%97%97%E6%B4%A5%E4%B8%89%E8%B7%AF1050%E8%99%9F) · 旗津區 — 缺 **評分、價位、電話**
+- [ ] [崑崙客棧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E6%B0%91%E5%88%A9%E8%A1%975%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [無聲的所在 voice-over](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E4%B8%89%E8%B7%AF158%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [On Air 音樂餐廳](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8D%81%E5%85%A8%E4%BA%8C%E8%B7%AF188%E8%99%9F1%E6%A8%93) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [懶廬 lǎn lú](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%89%E8%B7%AF76%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [留白 BlankCafeLife](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%AD%A6%E5%BB%9F%E8%B7%AF88%E5%B7%B73%E5%BC%844%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [Nooice 餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%A1%82%E6%9E%97%E8%A1%97132%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [在水一方現代居酒屋 ARGO IZAKAYA](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%B5%B7%E9%82%8A%E8%B7%AF110%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [一酒·點意 19.1](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BE%8E%E8%A1%93%E5%8C%97%E4%B8%80%E8%A1%9759%E4%B9%8B2%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [水管餐酒館 pipe bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E4%B8%89%E8%B7%AF130%E4%B9%8B3%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [C'est Bon Bar & Restaurant 河堤店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%98%8E%E8%B3%A2%E8%A1%9786%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [海之星沙灘俱樂部](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%97%97%E6%B4%A5%E5%8D%80%E6%97%97%E6%B4%A5%E4%B8%89%E8%B7%AF887%E8%99%9F) · 旗津區 — 缺 **評分、價位、電話**
+- [ ] [PAVO Lounge Bistro 漢來店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%88%90%E5%8A%9F%E4%B8%80%E8%B7%AF266%E8%99%9F11F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [醉俠酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E4%B8%89%E8%B7%AF172%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [JustIn 入吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%BA%94%E7%A6%8F%E5%9B%9B%E8%B7%AF84%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [畫坊](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E5%93%A8%E8%88%B9%E8%A1%9751%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [空腹虫大酒家](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E7%80%A8%E5%8D%97%E8%A1%97141-7%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [晨晝 cafeBar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%8D%9A%E6%84%9B%E4%B8%89%E8%B7%AF500%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [Lab 駁二](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E7%BE%A9%E8%A1%972%E4%B9%8B1%E8%99%9F%E5%A4%A7%E7%BE%A9%E5%80%89%E5%BA%ABC7%E4%B9%8B5) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [屋物清酒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E6%96%B0%E6%A8%82%E8%A1%97117%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [無·瑣室咖啡 Wu-Suo-Shih](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%BB%81%E6%AD%A6%E5%8D%80%E5%85%AB%E5%BE%B7%E8%A5%BF%E8%B7%AF135%E8%99%9F1%E6%A8%93) · 仁武區 — 缺 **評分、價位、電話**
+- [ ] [無畏 Woo Way Cafe](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%84%9B%E5%9C%8B%E8%B7%AF74%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [17號西班牙餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E6%AD%A3%E4%B8%89%E8%B7%AF80%E5%B7%B736%E8%99%9F1%E6%A8%93) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [掌門精釀啤酒餐廳 棧二庫店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E8%93%AC%E8%90%8A%E8%B7%AF17%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [金色三麥 漢神巨蛋店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%8D%9A%E6%84%9B%E4%BA%8C%E8%B7%AF777%E8%99%9F4%E6%A8%93) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [富治串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E7%8E%89%E7%AB%B9%E4%B8%80%E8%A1%9717%E5%B7%B717%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [串吧 酒食居](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%9B%9B%E4%BA%8C%E8%A1%9754%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [翔 SHOU 居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF250%E4%B9%8B252%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [義の村居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%BB%81%E6%AD%A6%E5%8D%80%E8%B5%A4%E4%BB%81%E8%B7%AF206%E8%99%9F) · 仁武區 — 缺 **評分、價位、電話**
+- [ ] [允久居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%85%81%E6%96%87%E8%A1%97142%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [路地食事処](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%B5%B7%E9%82%8A%E8%B7%AF64%E5%B7%B71%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [日本再生酒場 高雄富民店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%AF%8C%E6%B0%91%E8%B7%AF108%E4%B9%8B1%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [津居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E8%8B%93%E9%9B%85%E4%BA%8C%E8%B7%AF39%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [林桑手串本家](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%83%E8%B3%A2%E4%BA%8C%E8%B7%AF127%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [鐵牛酒號](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E9%8C%A6%E7%94%B0%E8%B7%AF86%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [巴格浪原民居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E7%A6%8F%E5%BB%BA%E8%A1%97379%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [手刀鉄板バル teppan bar shutou](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%BA%8C%E8%B7%AF51%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [柶築晚酌の店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E9%87%8D%E6%B8%85%E8%B7%AF31%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [鹿鳴商店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E6%97%8F%E4%BA%8C%E8%B7%AF11%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [酒吞居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%BB%81%E5%BE%B7%E8%A1%97238%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [千夏居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E5%BA%B7%E8%B7%AF40%E4%B9%8B1%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [金鶴串場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BA%94%E7%A6%8F%E4%BA%8C%E8%B7%AF49%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [串門子日式海鮮串燒餐廳](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E9%9D%92%E5%B9%B4%E4%B8%80%E8%B7%AF152%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [三草串燒き](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%BB%BA%E4%B8%AD%E8%B7%AF27%E4%B9%8B3%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [風見雞 日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E6%96%87%E8%97%9D%E8%A1%97276%E8%99%9F) · 鳳山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一間手烤](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E9%B3%B3%E9%A0%82%E8%B7%AF321%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [十八番串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%BB%BA%E6%A5%A0%E8%B7%AF50%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [不歸居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E8%87%AA%E8%B7%AF512%E4%B9%8B2%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [合羽亭和食居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E4%BA%94%E7%A6%8F%E5%9B%9B%E8%B7%AF30%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [炭暈 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF279%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [醇酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%AD%A3%E8%A8%80%E8%B7%AF76%E4%B9%8B5%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [万x串燒酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%8C%97%E5%B9%B3%E4%B8%80%E8%A1%97175%E8%99%9F1%E6%A8%93) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [太南 Down South](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%B8%89%E8%A1%9797%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [大入串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BB%81%E6%84%9B%E4%B8%80%E8%A1%97100%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [令和酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E6%97%8F%E4%BA%8C%E8%B7%AF7%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [藏湘居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E5%BA%B7%E8%B7%AF135%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [樂匠居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%9E%97%E6%A3%AE%E4%BA%8C%E8%B7%AF134%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [手刀串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%BA%8C%E8%B7%AF57%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [囲 kakoi 日式洋風居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%97289%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [空笑夢居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E4%BA%AB%E8%A1%97167%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [株式串社](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%89%E8%B7%AF193%E5%B7%B72%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [參良居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E8%A6%BA%E6%B0%91%E8%B7%AF618%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [昭和大眾酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF120%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [鳥居炭火燒鳥居酒屋 富民店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%AF%8C%E6%B0%91%E8%B7%AF55%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [黑平居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E5%BA%B7%E8%B7%AF197%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [柒息地串燒居酒屋 高雄明誠店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%98%8E%E8%AA%A0%E4%B8%80%E8%B7%AF366%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [容燒居酒屋 高雄新興店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%B8%80%E8%B7%AF197%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [番太郎日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E7%94%9F%E4%BA%8C%E8%B7%AF40%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [炎上燒物製所 居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BA%94%E7%A6%8F%E4%BA%8C%E8%B7%AF59%E4%B9%8B1%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [不醉居酒屋 鳳山町](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E6%96%87%E6%BF%B1%E8%B7%AF77%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [承 居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%BE%84%E6%B8%85%E8%B7%AF733%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [醇苑串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%BB%BA%E5%B7%A5%E8%B7%AF749%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [碳吉居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF105%E5%B7%B76%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [章三韓式居酒屋 高雄1號店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%80%E8%B7%AF70-5%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [鳥居炭火燒鳥居酒屋 文龍店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E6%96%87%E9%BE%8D%E8%B7%AF77%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [食之八酒居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%83%E8%B3%A2%E4%B8%80%E8%B7%AF527%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [鯨炭吉串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E8%97%8D%E7%94%B0%E8%B7%AF592%E4%B9%8B1%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [樂樂庵之合掌日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E4%BA%AB%E8%A1%97105%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [築炭串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%89%E8%B7%AF173%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [鳥福居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%9E%97%E6%A3%AE%E4%BA%8C%E8%B7%AF61%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [味根 居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%89%E8%B7%AF61%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [藝居酒屋 げいいざかや](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%BE%A9%E8%88%88%E4%BA%8C%E8%B7%AF123%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [蔥錵燒肉居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%B8%80%E8%B7%AF273%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [黑澤居酒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E8%8B%93%E9%9B%85%E4%B8%80%E8%B7%AF404%E8%99%9F%E4%B9%8B13) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [酒精烤場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E9%BC%8E%E5%B1%B1%E8%A1%97472%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [露露](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%BE%A9%E8%88%88%E4%BA%8C%E8%B7%AF231%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [TORI+ 燒鳥專賣店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E6%96%87%E5%BF%A0%E8%B7%AF73%E8%99%9F1%E6%A8%93) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [炙友](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E8%88%88%E4%B8%AD%E4%BA%8C%E8%B7%AF140%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [一點溫宝 廚藝製造所 高雄鹽埕店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%A4%A7%E7%BE%A9%E8%A1%9793%E4%B9%8B2%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [美如小館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E7%8E%89%E7%AB%B9%E4%B8%80%E8%A1%9717%E5%B7%B77%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [城裡的小月光 南屏店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%A4%A7%E4%B8%AD%E4%BA%8C%E8%B7%AF623%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [酒灑職人串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%86%B2%E6%94%BF%E8%B7%AF83%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小烤魚食事處](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%87%E8%87%AA%E8%B7%AF427%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [吾売串燒酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%87%B1%E6%97%8B%E4%B8%80%E8%B7%AF248%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [脂肪肝 深夜小料理](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E5%85%AD%E5%90%88%E4%BA%8C%E8%B7%AF152%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [這間串燒 This Skewers](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%BA%8C%E8%B7%AF143%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [燃串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF25%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [這間串燒 農16店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E8%8F%AF%E6%A6%AE%E8%B7%AF52%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [Natsu 那觶酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF361%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [柚香 居食屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%A4%A7%E4%B8%AD%E4%BA%8C%E8%B7%AF577%E8%99%9F1%E6%A8%93) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [城裡的小月光 單身雞湯](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E8%87%AA%E5%BC%B7%E4%B8%80%E8%B7%AF55%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [望舒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%80%E8%B7%AF43%E5%B7%B79%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [TORITEN とり天](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BE%8E%E8%A1%93%E6%9D%B1%E5%9B%9B%E8%B7%AF2%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [Lavaqua izakaya & wine](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%98%8E%E7%A6%8F%E8%A1%9723%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [一玖 いざかや](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E6%96%87%E8%A1%A1%E8%B7%AF457%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [天神串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%87%B3%E7%9C%9F%E8%B7%AF262%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [小料理食堂 茗喆](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%9B%BE%E5%AD%90%E8%B7%AF147%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [春夏冬小料理店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E8%87%AA%E7%94%B1%E4%B8%80%E8%B7%AF21%E8%99%9F) · 三民區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [松仁串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%B0%91%E6%97%8F%E4%BA%8C%E8%B7%AF140%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [樂一熱炒串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E9%9D%92%E5%B9%B4%E4%BA%8C%E8%B7%AF90%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [銀座酒場 華夏店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%8F%AF%E5%A4%8F%E8%B7%AF328%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [一徹酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B2%A1%E5%B1%B1%E5%8D%80%E5%89%8D%E5%B3%B0%E8%B7%AF118%E8%99%9F) · 岡山區 — 缺 **評分、價位、電話**
+- [ ] [お酒と小料理 真ちゃん](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E7%BF%A0%E8%8F%AF%E8%B7%AF448%E8%99%9F) · 鼓山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒弎居食屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%87%B3%E8%81%96%E8%B7%AF247%E8%99%9F) · 左營區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [富治燒肉 仁愛店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BB%81%E6%84%9B%E4%B8%80%E8%A1%97106%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [i燒肉 炭火內臟啤酒專賣店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%87%B3%E8%81%96%E8%B7%AF183%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [上次那間](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E6%96%B0%E4%B8%8B%E8%A1%977%E5%B7%B726%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [禹人部落串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E9%99%BD%E6%98%8E%E8%B7%AF366%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [伙房燒烤 楠梓樂群店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E6%A8%82%E7%BE%A4%E8%B7%AF9%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [葵烯酒食](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%A5%A0%E6%A2%93%E5%8D%80%E6%9C%9D%E6%96%B0%E8%B7%AF115%E4%B9%8B2%E8%99%9F) · 楠梓區 — 缺 **評分、價位、電話**
+- [ ] [禾秝食堂](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E6%86%B2%E6%94%BF%E8%B7%AF6%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [魚小二 高雄店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E8%87%AA%E5%BC%B7%E4%B8%89%E8%B7%AF275%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [竹串燒 日式海鮮串燒餐廳](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%B8%80%E8%B7%AF121%E8%99%9F) · 苓雅區 — 缺 **評分、價位、電話**
+- [ ] [食事処桜亭](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E9%8E%AE%E6%9D%B1%E8%A1%97109%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [燒鳥橫丁](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF10%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [夜葉食堂 建工店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E5%BB%BA%E5%B7%A5%E8%B7%AF499%E4%B9%8B2%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [肉聿串場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B2%A1%E5%B1%B1%E5%8D%80%E7%B6%AD%E6%96%B0%E6%9D%B1%E8%A1%9740%E8%99%9F) · 岡山區 — 缺 **評分、價位、電話**
+- [ ] [酒番海鮮燒烤](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF270%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [鷺足 sagiashi 關東煮天婦羅專門店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF239%E5%B7%B712%E8%99%9F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [鳳鳴 日式串燒丼飯](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E5%8D%97%E8%8F%AF%E8%B7%AF3%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [王拓串燒壽司屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E7%91%9E%E9%9A%86%E6%9D%B1%E8%B7%AF59%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [喜樂天串燒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF1%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [鰺十丼](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E6%96%B0%E7%94%B0%E8%B7%AF31%E8%99%9F) · 新興區 — 缺 **評分、價位、電話**
+- [ ] [我們家酒場](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%BA%8C%E8%A1%97148%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [夜葉食堂 鳳山店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E7%AB%8B%E5%BE%B7%E8%A1%97230%E5%B7%B720%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [祥好碳烤](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E9%BC%8E%E9%87%91%E5%BE%8C%E8%B7%AF111%E8%99%9F) · 三民區 — 缺 **評分、價位、電話**
+- [ ] [弄爹洋行 和酒バー](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%AF%8C%E5%9C%8B%E8%B7%AF65%E8%99%9F) · 左營區 — 缺 **評分、價位、電話**
+- [ ] [串世紀 瑞隆店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E7%91%9E%E9%9A%86%E8%B7%AF394%E8%99%9F) · 前鎮區 — 缺 **評分、價位、電話**
+- [ ] [燒呼呼串燒屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B2%A1%E5%B1%B1%E5%8D%80%E5%B9%B3%E5%92%8C%E8%B7%AF6%E8%99%9F) · 岡山區 — 缺 **評分、價位、電話**
+- [ ] [九日串燒](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E6%BF%B1%E6%B5%B7%E4%B8%80%E8%B7%AF72%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [Join Tavern 餐酒館](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E8%8F%AF%E6%A6%AE%E8%B7%AF38%E8%99%9F) · 鼓山區 — 缺 **評分、價位、電話**
+- [ ] [ITAKO 潮來御食事處](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%BA%8C%E8%A1%9722%E4%B9%8B%E4%B8%80%E8%99%9F) · 前金區 — 缺 **評分、價位、電話**
+- [ ] [五味藏 酒肴屋](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E6%BF%B1%E5%B1%B1%E8%A1%9746%E8%99%9F) · 鳳山區 — 缺 **評分、價位、電話**
+- [ ] [老地方 Bar Old Place](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%972-4%E8%99%9F1%E6%A8%93) · 苓雅區 — 缺 **評分、價位、營業時間**
+- [ ] [Look 瞧 小巷弄酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E5%AE%89%E7%9F%B3%E8%A1%978%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [酒場 清志郎](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E6%96%B0%E6%A8%82%E8%A1%97213-57%E8%99%9F) · 鹽埕區 — 缺 **評分、價位、電話**
+- [ ] [Jazz 音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%BF%A0%E5%AD%9D%E4%B8%80%E8%B7%AF227%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [迷路小章魚餐酒館 高雄店](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%BC%93%E5%B1%B1%E5%8D%80%E5%AF%8C%E8%BE%B2%E8%B7%AF86%E8%99%9F) · 鼓山區 — 缺 **評分、價位**
+- [ ] [上癮餐酒館 Addiction Bistro](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E8%87%AA%E5%BC%B7%E4%B8%89%E8%B7%AF20%E5%B7%B714%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [初二 HouseSake•Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BB%81%E6%99%BA%E8%A1%97252%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [天空酒吧 Rooftop Bar 22](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E5%9B%9B%E8%B7%AF268%E8%99%9F22%E6%A8%93) · 前鎮區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [飲酒入室1964 Music Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E5%85%AD%E5%90%88%E4%BA%8C%E8%B7%AF160%E8%99%9F4%E6%A8%93) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [OCEAN Kaohsiung](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E5%85%AD%E5%90%88%E4%B8%80%E8%B7%AF53-6%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Nature Talking Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E9%9D%92%E5%B9%B4%E4%B8%80%E8%B7%AF191%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [壹壹零捌酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%B2%B3%E5%8D%97%E4%BA%8C%E8%B7%AF156%E8%99%9F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [悟 Enlightenment Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E6%9E%97%E6%A3%AE%E4%B8%89%E8%B7%AF199%E8%99%9F) · 前鎮區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Mystery Bar 神秘酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF537%E8%99%9F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BOOZE970 BAR](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E5%8D%80%E6%B2%B3%E8%A5%BF%E8%B7%AF126%E8%99%9F2%E6%A8%93) · 鹽埕區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [出獵 Hunting bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E4%B8%AD%E8%8F%AF%E5%9B%9B%E8%B7%AF17%E8%99%9F) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Simple Talking Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%BA%94%E7%A6%8F%E4%BA%8C%E8%B7%AF104%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [南方避難所 Southern Haven](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%85%89%E6%98%8E%E8%A1%97155%E8%99%9F2%E6%A8%93) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [留聲酒吧](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E4%B8%AD%E5%B1%B1%E4%BA%8C%E8%B7%AF244%E8%99%9F) · 前鎮區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [癮酒室 bar 194](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E6%96%87%E6%AD%A6%E4%B8%89%E8%A1%97194%E8%99%9F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [路易斯酒吧 Lewis Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E6%96%B0%E8%88%88%E5%8D%80%E4%B8%AD%E6%AD%A3%E4%B8%89%E8%B7%AF168%E8%99%9F) · 新興區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [YX音樂酒吧Talking Bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%87%91%E5%8D%80%E8%87%AA%E5%BC%B7%E4%BA%8C%E8%B7%AF54%E8%99%9F) · 前金區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [B one bar](https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9F%8E%E8%A5%BF%E8%A1%9739%E8%99%9FB1) · 苓雅區 — 缺 **評分、價位、營業時間、電話**
 
-### 屏東縣（5 間待補）
+### 屏東縣（95 間待補）
 
 - [ ] [30M BAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E5%8D%97%E8%B7%AF125%E5%B7%B76%E8%99%9F) · 恆春鎮 — 缺 **評分**
 - [ ] [恆春3000啤酒博物館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E8%8D%89%E5%9F%94%E8%B7%AF29-1%E8%99%9F) · 恆春鎮 — 缺 **評分、電話**
 - [ ] [如煙人文餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%8B%9D%E7%BE%A9%E5%B7%B710%E8%99%9F%EF%BC%88%E5%8B%9D%E5%88%A9%E6%98%9F%E6%9D%91%E5%85%A7%EF%BC%89) · 屏東市 — 缺 **評分**
 - [ ] [LAYBAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E8%8F%AF%E6%AD%A3%E8%B7%AF55%E8%99%9F) · 屏東市 — 缺 **評分**
 - [ ] [騎士咬一口 Biker Bite](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%80%A2%E7%94%B2%E5%95%86%E5%A0%B422%E8%99%9F) · 屏東市 — 缺 **評分**
+- [ ] [Sea Daze Liuqiu](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E8%82%9A%E4%BB%94%E5%9D%AA%E8%B7%AF13%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [鈕扣倉庫](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E8%A5%BF%E8%B7%AF12%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [小灣酒吧 墾丁凱撒大飯店](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF6%E8%99%9F) · 恆春鎮 — 缺 **評分、電話**
+- [ ] [MOJITO在墾丁](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF237%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Sardine Kitchen & Bar 沙丁嶼餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF%E6%96%87%E5%8C%96%E5%B7%B75%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小琉球酒吧 HighBar 海壩-吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E7%9B%B8%E5%9F%94%E8%B7%AF77%E4%B9%8B3%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [快樂白沙酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E7%99%BD%E6%B2%99%E8%B7%AF31%E4%B9%8B2%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [玩家燒烤啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A4%A7%E7%81%A3%E8%B7%AF20%E4%B9%8B1%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [熱帶島嶼調酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF131%E4%B9%8B2%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [大廳酒吧 The Lobby Bar 墾丁凱撒大飯店](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF6%E8%99%9F) · 恆春鎮 — 缺 **評分、電話**
+- [ ] [小琉球雀爾思燒肉 Cheers Beer & Barbecue](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E8%82%9A%E4%BB%94%E5%9D%AA%E8%B7%AF20%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [小琉球·貳拾有陸Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%B0%91%E7%94%9F%E8%B7%AF2-2%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [春酩](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E4%B8%AD%E5%B1%B1%E8%B7%AF114%E8%99%9F%E4%B8%80%E6%A8%93) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [After Journey 玩玩之後](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E5%92%8C%E5%B9%B3%E8%B7%AF%E4%B8%80%E5%B7%B721%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [Noah bar & coffee](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E7%9B%B8%E5%9F%94%E8%B7%AF137%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [昆汀 Bar & Food](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF115%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [小琉球喔吼Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%B0%91%E6%97%8F%E8%B7%AF75%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [WOOKT 窩墾丁 BARISTRO](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E5%8C%97%E8%B7%AF8%E4%B9%8B16%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [Long Chill Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E5%8D%97%E8%B7%AF142%E4%B9%8B2%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [橘色 Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%88%90%E5%8A%9F%E8%B7%AF28%E5%B7%B78%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [硬漢會所](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%9E%8B%E5%AF%AE%E9%84%89%E6%B2%BF%E6%B5%B7%E8%B7%AF7%E8%99%9F) · 枋寮鄉 — 缺 **評分、價位、電話**
+- [ ] [鮨十二居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E7%91%9E%E6%B0%91%E8%B7%AF26%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [一究居酒屋 鳥の串燒き](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%B0%91%E5%92%8C%E8%B7%AF116%E4%B9%8B1%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [筑安心串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF12%E4%B9%8B3%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [cemapa 煽 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%B0%91%E7%94%9F%E8%B7%AF4%E4%B9%8B10%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [大和酒場小琉球 YAMATO IZAKAYA](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF12%E4%B9%8B3%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、電話**
+- [ ] [喵日式碳烤居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%98%8E%E5%BE%B7%E4%B8%80%E8%B7%AF392%E8%99%9F) · 東港鎮 — 缺 **評分、價位、電話**
+- [ ] [白日夢居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%85%89%E6%98%8E%E8%A1%9719%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [Yoshi嘉 燒物関東煮](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%BB%A3%E6%9D%B1%E5%8D%97%E8%B7%AF216%E4%B9%8B1%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [鬪烤檯](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E8%8F%AF%E6%AD%A3%E8%B7%AF36%E8%99%9F) · 屏東市 — 缺 **評分、價位、電話**
+- [ ] [迷路小章魚餐酒館 墾丁店](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%8D%97%E7%81%A3%E8%B7%AF60%E8%99%9F) · 恆春鎮 — 缺 **評分、價位**
+- [ ] [夜宵森食屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%92%E5%8D%97%E8%B7%AF75-3%E8%99%9F1%E6%A8%93) · 恆春鎮 — 缺 **評分、價位、電話**
+- [ ] [沙灘小酒館 beach bistro](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E8%88%B9%E5%B8%86%E8%B7%AF230%E8%99%9F) · 恆春鎮 — 缺 **評分、價位**
+- [ ] [聚點2P's B&B](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF%E9%80%9A%E6%B5%B7%E5%B7%B73%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間**
+- [ ] [虎炊稻 Höo Triptown](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E5%85%AC%E8%B7%AF970%E5%B7%B743%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [TLB 廢墟餐酒館 Fresh Bistro](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%AD%E8%8F%AF%E8%B7%AF20-105%E8%99%9F) · 琉球鄉 — 缺 **評分、價位**
+- [ ] [巴坦德創意酒吧 Mr. Bartender](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%B0%91%E7%94%9F%E8%B7%AF25%E8%99%9F) · 琉球鄉 — 缺 **評分、價位**
+- [ ] [Story Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF65%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [巴貝多星屋 Barbados beach bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF451%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [轉轉 Run Bar 老屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF%E5%92%8C%E5%B9%B3%E5%B7%B751%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [南風微醺 Tipsy Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF49%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [畔bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%92%E5%8D%97%E8%B7%AF235%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒精路跑](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF109%E4%B9%8B1%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Stephen & Tom bar 酒鳥窩](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E5%A4%A7%E8%A1%97178%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [糠林酒場](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%BE%B7%E5%92%8C%E8%B7%AF36%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Cowboy's Beach Bar & Grill](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%8D%97%E7%81%A3%E8%B7%AF223%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [My醉精神病院](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF111%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [風續玖佰 Fengxu 900](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF21%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [馬的吧子行動吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A4%A7%E7%81%A3%E8%B7%AF266%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [超直白俱樂部 Frankly Social Club](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E7%92%B0%E5%9F%8E%E5%8C%97%E8%B7%AF232%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Alex Reggae Bar 雷鬼燒烤](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A4%A7%E7%81%A3%E8%B7%AF176%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [吉魯吧 GiRu BAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E8%A5%BF%E8%B7%AF12%E4%B9%8B21%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [多久餐酒館 Dojubistro](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E8%A5%BF%E8%B7%AF5%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [D-Bull鏢局飛鏢餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E8%A5%BF%E9%96%80%E8%B7%AF61%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [玛古利兹调酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E5%A2%BE%E4%B8%81%E8%B7%AF82%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [KANAPA LIUQIU CLUB](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E8%82%9A%E4%BB%94%E5%9D%AA%E8%B7%AF15%E4%B9%8B2%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [酒窩 Bar Cave](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E5%BE%A9%E8%88%88%E8%B7%AF63-8%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [靠岸 Shoreside Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%8A%E6%9D%89%E8%B7%AF108%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [琉球拌島](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%89%E6%B0%91%E8%B7%AF1-18%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [BuBBLe PoP](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E5%BE%A9%E8%88%88%E8%B7%AF199%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [9 Bar Nine Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%B0%91%E7%94%9F%E8%B7%AF1%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [綠地俱樂部 Lotti Club](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%9C%AC%E6%BC%81%E8%B7%AF90-7%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [晚點見 SEE YA](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%B0%91%E7%94%9F%E8%B7%AF11-8%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Best Sport bar 貝斯特酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E7%9B%B8%E5%9F%94%E8%B7%AF77-6%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [歡囍餐酒館 ENJOY lifEEE.](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E5%BF%A0%E5%AD%9D%E8%B7%AF%E4%B8%80%E5%B7%B727%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [揪一下bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%AD%E8%88%88%E8%B7%AF32-13%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Rock2餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%89%E6%B0%91%E8%B7%AF124%E4%B9%8B18%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [INN.bar 㱃吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%BA%B7%E5%AE%9A%E8%A1%9721%E4%B9%8B9%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [F18 LOUNGE BAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E8%87%AA%E7%94%B1%E8%B7%AF396%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [李所 Sanders Bar & Lab](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E4%B8%8A%E6%B5%B7%E8%B7%AF15%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [C.B.C經典酒吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%B0%91%E7%94%9F%E8%B7%AF212%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [嵊音樂飛鏢吧](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E7%91%9E%E5%85%89%E8%B7%AF%E4%BA%8C%E6%AE%B5451%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [上海工廠 Factory26](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E4%B8%8A%E6%B5%B7%E8%B7%AF26%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [2F Music Pub](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%9E%97%E6%A3%AE%E8%B7%AF121%E8%99%9F2%E6%A8%93) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [J Pub](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E4%B8%8A%E6%B5%B7%E8%B7%AF31%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Red No.9餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E8%87%AA%E7%94%B1%E8%B7%AF711%E4%B9%8B1%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [蹦迪Bar Boomdi Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%BB%BA%E5%8D%97%E8%B7%AF178%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [烈火青春餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E8%87%AA%E7%94%B1%E8%B7%AF448%E8%99%9F2%E6%A8%93) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [90BAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF417%E4%B9%8B7%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [陸酒 Sixnine](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%BC%A2%E5%8F%A3%E8%A1%975%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SOWHAT dart bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E7%A6%8F%E5%BB%BA%E8%B7%AF57%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [純愛百分百吧 Pure Love 100% Bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%8B%9D%E7%BE%A9%E5%B7%B710%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [阡陌一肆 瑞光總店](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E7%91%9E%E5%85%89%E8%B7%AF%E4%B8%89%E6%AE%B5201%E8%99%9F2%E6%A8%93) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [23號精釀啤酒 勝利星村店](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%9D%92%E5%B3%B6%E8%A1%9795%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [貓耳朵貳店居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E6%9D%AD%E5%B7%9E%E8%A1%972-29%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [X'Fun 釋放餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF483%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [H Bar Continue](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E5%B1%8F%E6%9D%B1%E5%B8%82%E7%91%9E%E6%B0%91%E8%B7%AF18%E8%99%9F) · 屏東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [HU BBQ BAR](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%81%86%E6%98%A5%E9%8E%AE%E6%81%86%E5%85%AC%E8%B7%AF142-1%E8%99%9F) · 恆春鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [氮醉 JoScubar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E6%9C%AC%E6%BC%81%E8%B7%AF90-1%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [High Day bar](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF73-7%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 宜蘭縣（5 間待補）
+### 宜蘭縣（56 間待補）
 
 - [ ] [The Roof 190 星空酒吧](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%AB%99%E6%9D%B1%E8%B7%AF190%E8%99%9F%EF%BC%88%E6%9D%91%E5%8D%B4%E5%9C%8B%E9%9A%9B%E6%BA%AB%E6%B3%89%E9%85%92%E5%BA%97%E9%A0%82%E6%A8%93%EF%BC%89) · 羅東鎮 — 缺 **評分**
 - [ ] [Maison 迴家酒館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%B4%94%E7%B2%BE%E8%B7%AF%E4%B8%89%E6%AE%B5256%E8%99%9F) · 羅東鎮 — 缺 **評分、營業時間、電話**
 - [ ] [飲廊 Corridor](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%85%AC%E6%AD%A3%E8%A1%9756%E8%99%9F) · 羅東鎮 — 缺 **評分**
 - [ ] [西江水坊](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%B7%AF24%E5%B7%B76%E8%99%9F) · 礁溪鄉 — 缺 **評分**
 - [ ] [Bar 清溪（上善若水）](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5156%E8%99%9F) · 礁溪鄉 — 缺 **評分**
+- [ ] [吉姆老爹啤酒工場 Jim & Dad's Brew Company](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%93%A1%E5%B1%B1%E9%84%89%E5%93%A1%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5411%E8%99%9F) · 員山鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [威佬 Get lost in the Whisky 威士忌會所](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%A5%B3%E4%B8%AD%E8%B7%AF%E4%B8%89%E6%AE%B555%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [MU BAR](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%81%A5%E5%BA%B7%E8%B7%AF1%E8%99%9F1F) · 礁溪鄉 — 缺 **評分、價位、電話**
+- [ ] [咖啡酒吧 CAFÉ LOUNGE](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%93%A1%E5%B1%B1%E9%84%89%E6%B0%B8%E5%90%8C%E8%B7%AF%E4%B8%89%E6%AE%B5268%E8%99%9F) · 員山鄉 — 缺 **評分、價位、電話**
+- [ ] [芎城餐酒 Town bistro](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E8%88%8A%E5%9F%8E%E5%8C%97%E8%B7%AF185%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、電話**
+- [ ] [Kanea 廚房 餐酒小館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E9%A0%AD%E5%9F%8E%E9%8E%AE%E5%90%89%E7%A5%A5%E8%B7%AF220%E8%99%9F) · 頭城鎮 — 缺 **評分、價位、電話**
+- [ ] [75號行動吧](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BF%A0%E5%AD%9D%E8%B7%AF75%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、電話**
+- [ ] [藍城燒貨炭火串燒專賣](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%BA%94%E6%AE%B5150%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、電話**
+- [ ] [轉剭喀 Steak & Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89%E7%BE%A9%E6%88%90%E8%B7%AF%E4%B8%89%E6%AE%B5331%E8%99%9F) · 冬山鄉 — 缺 **評分、價位、電話**
+- [ ] [鐵樓居酒Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%AB%99%E6%9D%B1%E8%B7%AF220%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [哲屋義大利餐廳 Lounge Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%9B%9B%E7%B6%AD%E8%B7%AF153%E5%B7%B71%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [Hikouki Café Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%B3%B0%E5%B1%B1%E8%B7%AF%E5%BE%A9%E5%9C%8B%E5%B7%B780%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [九號咖啡 麥田現釀啤酒](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%B7%AF99%E4%B9%8B11%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [林北烤好串燒居酒屋 礁溪店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF48%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、電話**
+- [ ] [林北烤好 羅東店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%85%89%E6%A6%AE%E8%B7%AF215%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [日嚐こんばんは 羅東店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%BA%B7%E6%A8%82%E5%B7%B738%E4%B9%8B8%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [人生百味串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E4%BA%94%E7%B5%90%E8%B7%AF%E4%B8%89%E6%AE%B5373%E8%99%9F) · 五結鄉 — 缺 **評分、價位、電話**
+- [ ] [碳休今呷居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E4%BA%94%E7%B5%90%E8%B7%AF%E4%B8%89%E6%AE%B5667%E8%99%9F) · 五結鄉 — 缺 **評分、價位、電話**
+- [ ] [亀マウンテン居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF85%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [金麻吉熱炒居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E6%B0%91%E6%97%8F%E8%B7%AF88%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [酒窩 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%80%89%E5%89%8D%E8%B7%AF51%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [焦糖楓串燒 羅東店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E8%88%88%E6%9D%B1%E8%B7%AF77%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、電話**
+- [ ] [炙火串燒 居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%AB%99%E5%89%8D%E8%B7%AF60%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [食光1998](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5187%E5%B7%B725%E8%99%9F) · 宜蘭市 — 缺 **評分、價位**
+- [ ] [COZZZY BAR](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%B7%AF28%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Gambling Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E7%A5%9E%E8%BE%B2%E8%B7%AF%E4%B8%80%E6%AE%B5212%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [解憂客棧Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E4%BB%81%E6%84%9B%E8%B7%AF45%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [DCC Draft Cocktail & Cafe 羅東那間](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E8%88%88%E6%9D%B1%E8%B7%AF14%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Slamfire Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF85%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [光影 CAMPING Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%B3%B0%E5%B1%B1%E8%B7%AF421%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [黑膠咖啡微醺時光 NIGHTFALL BAR](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%9B%9B%E7%B6%AD%E8%B7%AF153%E5%B7%B73%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [SHASHA BAR](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%A5%B3%E4%B8%AD%E8%B7%AF%E4%B8%80%E6%AE%B5301%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [時令 Seasons bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BE%B7%E9%99%BD%E8%A1%9721%E8%99%9F1%E6%A8%93%E4%B9%8B4) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Free π Music Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%AE%9C%E8%88%88%E8%B7%AF%E4%B8%80%E6%AE%B5288%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [拾光里酒吧 guang bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E9%9A%86%E6%98%8C%E8%B7%AF6%E8%99%9F) · 五結鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [原調](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%A5%B3%E4%B8%AD%E8%B7%AF%E4%B8%89%E6%AE%B597%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [光頭餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%B0%91%E6%97%8F%E8%B7%AF383%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Blue Bar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%B3%B0%E5%B1%B1%E8%B7%AF319%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [調到你家去](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E5%85%AC%E5%9C%92%E4%B8%89%E8%B7%AF87%E8%99%9F) · 五結鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [橋下 Under Bridge](https://www.google.com/maps/search/?api=1&query=%E6%A9%8B%E4%B8%8B%20Under%20Bridge%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE) · 羅東鎮 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [尖間／啜 Yuhina/Sip](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%9C%8B%E6%A6%AE%E8%B7%AF5%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [解憂客棧Bar 羅東店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%85%AC%E6%AD%A3%E8%B7%AF35%E8%99%9F1%E6%A8%93) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [船酒旦力](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89%E5%86%AC%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5172%E8%99%9F) · 冬山鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [藍調酒館 Blues & Jazz](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E4%B8%AD%E6%AD%A3%E5%8C%97%E8%B7%AF20%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [癸酉 kuiiubar](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%85%AC%E5%9C%92%E8%B7%AF56%E8%99%9F1%E6%A8%93) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [橋Bar Bridge](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%9D%B1%E6%B8%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5388%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [拉覓 烤魚原民餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%85%B6%E5%92%8C%E8%A1%971-1%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [醉甜小酒館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%9F%B9%E8%8B%B1%E8%B7%AF150%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一酤小食](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E6%A0%A1%E8%88%8D%E4%B8%80%E8%B7%AF122%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [新買醉餐酒館 宜蘭旗艦店](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%BE%A9%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5168%E8%99%9F) · 宜蘭市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [奉 sake](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E6%B0%91%E7%94%9F%E8%B7%AF6%E8%99%9F) · 羅東鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 花蓮縣（10 間待補）
+### 花蓮縣（57 間待補）
 
 - [ ] [和嶼 Peace Isle](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%85%89%E5%BE%A9%E8%A1%9780%E8%99%9F1%E6%A8%93) · 花蓮市 — 缺 **評分、價位**
 - [ ] [島東譯電所](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8C%96%E9%81%93%E8%B7%AF18-1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
@@ -372,8 +2458,55 @@
 - [ ] [麥麥小酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%BA%B7%E6%A8%82%E8%A1%975-2%E8%99%9F) · 花蓮市 — 缺 **評分、電話**
 - [ ] [愛玩客酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF302-1%E8%99%9F) · 花蓮市 — 缺 **評分**
 - [ ] [叢林音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%89%E6%B0%91%E8%A1%973%E8%99%9F) · 花蓮市 — 缺 **評分**
+- [ ] [和平公獄 Peace prison cafe Inn](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF306%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [單行道咖啡x酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%94%E8%B7%AF250%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [高大俠海鮮燒烤Bar](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF50%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [大吉 串物酒場](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%B0%91%E5%9C%8B%E8%B7%AF151%E4%B9%8B2%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [老時光燒肉酒肴](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%B0%91%E5%9C%8B%E8%B7%AF88%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [竹汌日式居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E9%80%B2%E8%B1%90%E8%A1%976%E4%B9%8B3%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [上谷串燒](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E8%8A%B1%E5%B4%97%E8%A1%9718%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [炭吉燒烤料理](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF345%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [小串酒場 花蓮店](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%94%E8%B7%AF2%E4%B9%8B7%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
+- [ ] [BAR道 草本堂](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E8%87%AA%E7%94%B1%E8%A1%9794%E8%99%9F1%E6%A8%93) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [雪莉 Wine Only](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%BB%BA%E5%9C%8B%E8%B7%AF6%E5%B7%B72%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜底拾花 Flavor of the Night](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E7%A6%8F%E5%BB%BA%E8%A1%97370%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [settle down](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF178%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [三角形餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%85%89%E5%BE%A9%E8%A1%9752%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜遊 Night Cruising](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%88%90%E5%8A%9F%E8%A1%97185%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [巴各浪餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%97%E4%BA%AC%E8%A1%97330%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [天尼斯茶酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9E%97%E6%A3%AE%E8%B7%AF210-2%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [365Days 酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF58%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [文藝復興音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%BE%A9%E8%88%88%E8%A1%974%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [VT-Bar](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%8C%E8%B7%AF21%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [根室 Root lab BAR](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%88%90%E5%8A%9F%E8%A1%97300%E5%B7%B713%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [宅度假 staycation](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E9%95%B7%E5%AE%89%E8%A1%9746%E5%B7%B73%E5%BC%847-2%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [五米停留 five meters under](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E7%AF%80%E7%B4%84%E8%A1%976%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小酒窩 Tiny Bar](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF15%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Beer需餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF417%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [伍壹玖吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%8E%9F%E8%B7%AF519%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [瀾酒吧 RUM BAR BISTRO](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF474%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [給喝 BAR Come & Drink](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%92%8C%E5%B9%B3%E8%B7%AF548%E8%99%9F1%E6%A8%93) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [AllStar Live House](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9E%97%E6%A3%AE%E8%B7%AF403%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [原醉](https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E9%86%89%20%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82) · 花蓮市 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [蕨情男子的後花園](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%85%89%E5%BE%A9%E8%A1%9764%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [魔咒Bar](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF420%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [谷慕滋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%9A%E6%84%9B%E8%A1%97108%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [祕密酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%94%E8%B7%AF5%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [2Bar spaceship](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%94%E8%B7%AF80%E8%99%9F2%E6%A8%93) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [京祚串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%96%B0%E6%B8%AF%E8%A1%9779%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [瀧寅酔居](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF289%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [CHILL桑 串燒居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%81%AF%E4%BA%94%E8%B7%AF2-7%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [木子食堂](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%9A%E6%84%9B%E8%A1%97238%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [冉冉](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%96%B0%E6%B8%AF%E8%A1%9711%E5%B7%B74%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小巷子串燒](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%85%89%E5%BE%A9%E8%A1%9735%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [花町日式料理居酒屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%BB%BA%E5%9C%8B%E8%B7%AF71%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [漁米串燒](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9E%97%E6%A3%AE%E8%B7%AF315%E5%B7%B756%E4%B9%8B1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [一所懸命小料理](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9E%97%E6%A3%AE%E8%B7%AF293%E5%B7%B78%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [居酒屋しおん（紫苑）](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%97%E4%BA%AC%E8%A1%97231%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [山本屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E6%B0%91%E6%AC%8A%E8%B7%AF96%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Masa go らくらく和食屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E5%90%89%E5%AE%89%E9%84%89%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5101%E8%99%9F) · 吉安鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 台東縣（15 間待補）
+### 台東縣（47 間待補）
 
 - [ ] [Bar Cynic 吧蟲](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%92%8C%E5%B9%B3%E8%A1%97118%E8%99%9F) · 台東市 — 缺 **評分、價位、電話**
 - [ ] [吧東 Bar tung](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E7%A6%8F%E5%BB%BA%E8%B7%AF307%E8%99%9F) · 台東市 — 缺 **評分、價位、電話**
@@ -381,7 +2514,7 @@
 - [ ] [寶桑吧（The Gaya Hotel）](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF169%E8%99%9F) · 台東市 — 缺 **評分、價位**
 - [ ] [喨哥Beer](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF191%E8%99%9F) · 台東市 — 缺 **價位、電話**
 - [ ] [G-night Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%B4%9B%E9%99%BD%E8%A1%97279%E8%99%9F) · 台東市 — 缺 **評分、電話**
-- [ ] [FuLad Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%AD%A3%E6%B0%A3%E8%B7%AF46%E8%99%9F) · 台東市 — 缺 **評分、電話**
+- [ ] [FuLad Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF192%E8%99%9F) · 台東市 — 缺 **評分、電話**
 - [ ] [漫吧 Moon Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%AD%A3%E6%B0%A3%E8%B7%AF316%E8%99%9F) · 台東市 — 缺 **評分、電話**
 - [ ] [海嘯酒Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%AE%89%E6%85%B6%E8%A1%9782%E8%99%9F) · 台東市 — 缺 **評分、電話**
 - [ ] [德周小館 Texas Jo's Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5889%E5%B7%B751-1%E8%99%9F) · 台東市 — 缺 **評分、電話**
@@ -390,8 +2523,40 @@
 - [ ] [不染](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%9D%B1%E6%B2%B3%E9%84%89%E9%83%BD%E8%98%AD%E6%9D%9147%E9%84%B0%E8%88%8A%E9%83%A817%E8%99%9F) · 東河鄉 — 缺 **評分、電話**
 - [ ] [深夜故事。長濱](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89%E9%95%B7%E6%BF%B1%E6%9D%91121%E8%99%9F) · 長濱鄉 — 缺 **評分、電話**
 - [ ] [流浪‧綠境 OASIS](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E7%B6%A0%E5%B3%B6%E9%84%89%E4%B8%AD%E5%AF%AE%E6%9D%91%E4%B8%AD%E5%AF%AE46%E8%99%9F) · 綠島鄉 — 缺 **評分、電話**
+- [ ] [KAOZI 左手邊](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E8%98%AD%E5%B6%BC%E9%84%89%E6%9C%97%E5%B3%B6%E6%9D%9139%E4%B9%8B1%E8%99%9F) · 蘭嶼鄉 — 缺 **評分、價位、電話**
+- [ ] [翠安儂甜點餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%9B%9B%E7%B6%AD%E8%B7%AF%E4%B8%89%E6%AE%B5150%E8%99%9F) · 台東市 — 缺 **評分、價位、電話**
+- [ ] [Mixx Bar 米吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E7%A6%8F%E5%BB%BA%E8%B7%AF193%E4%B9%8B1%E8%99%9F) · 台東市 — 缺 **評分、價位、電話**
+- [ ] [沐嶋 Moon Island](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E7%B6%A0%E5%B3%B6%E9%84%89122%E8%99%9F) · 綠島鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [十三鄰](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E8%98%AD%E5%B6%BC%E9%84%8992%E4%B9%8B5%E8%99%9F) · 蘭嶼鄉 — 缺 **評分、價位、電話**
+- [ ] [十一鄰Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E8%98%AD%E5%B6%BC%E9%84%89) · 蘭嶼鄉 — 缺 **評分、價位、電話**
+- [ ] [蘇菲的小酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%9D%B1%E6%B2%B3%E9%84%89%E9%83%BD%E8%98%AD%E6%9D%91%E6%96%B0%E7%A4%BE%E8%B7%AF46%E9%84%B033%E4%B9%8B1%E8%99%9F) · 東河鄉 — 缺 **評分、價位、電話**
+- [ ] [饗嚮星空](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%B9%BF%E9%87%8E%E9%84%89%E9%AB%98%E5%8F%B0%E8%B7%AF42%E5%B7%B795%E8%99%9F) · 鹿野鄉 — 缺 **評分、價位、電話**
+- [ ] [毛利居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE%E4%B8%AD%E8%8F%AF%E8%B7%AF57%E8%99%9F) · 成功鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [夜月 酒食](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89%E7%9C%9F%E6%9F%8447%E4%B9%8B13%E8%99%9F) · 長濱鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [薩哩咖咖居食屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%BC%A2%E9%99%BD%E5%8C%97%E8%B7%AF25%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [天地人創藝料理](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E9%90%B5%E8%8A%B1%E8%B7%AF129%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [轆間 Tatihi no lalan](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%AE%89%E6%85%B6%E8%A1%9723%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [有海 東岸露天酒吧](https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E6%B5%B7%20%E6%9D%B1%E5%B2%B8%E9%9C%B2%E5%A4%A9%E9%85%92%E5%90%A7%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82) · 台東市 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [拉鏈 UNZIP BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF105%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [地酒天餐酒館 DI JIU TIAN](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF423%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [燈塔 LightHouse BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E7%A6%8F%E5%BB%BA%E8%B7%AF193-1%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [時光小酒吧 BAR.TIME](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF105%E8%99%9F3%E6%A8%93) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Kasa](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%92%8C%E5%B9%B3%E8%A1%97102%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [哪卡西大樂隊酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%BC%A2%E9%99%BD%E5%8C%97%E8%B7%AF72%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [悄悄杯BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF232%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [小森林x五個木](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF273%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [深黑義法餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5191%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [海夜 Haiya](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%BC%A2%E9%99%BD%E5%8C%97%E8%B7%AF186%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [台東酒窩串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%AD%A3%E6%B0%A3%E5%8C%97%E8%B7%AF386%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [98.9音樂酒吧](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%B8%80%E6%AE%B5284%E8%99%9F1%E6%A8%93) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [米白樹 Mipaisu](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%85%89%E6%98%8E%E8%B7%AF273%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [邊境串燒 SIDE BBQ 臺東](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%9B%B4%E7%94%9F%E8%B7%AF487%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [村田餐酒館](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%A4%A7%E5%90%8C%E8%B7%AF219%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [肆零陸串燒酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF406%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [壺烤瞎烤日式串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E5%85%89%E6%98%8E%E8%B7%AF261%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [串燒吃漢居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%8F%B0%E6%9D%B1%E5%B8%82%E6%9B%B4%E7%94%9F%E8%B7%AF265%E8%99%9F) · 台東市 — 缺 **評分、價位、營業時間、電話**
 
-### 澎湖縣（7 間待補）
+### 澎湖縣（23 間待補）
 
 - [ ] [Beacon 說酒人](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E8%87%A8%E6%B5%B7%E8%B7%AF15-3%E8%99%9F) · 馬公市 — 缺 **評分、電話**
 - [ ] [弗洛伊得音樂·餐酒 Freud Bar](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF2%E8%99%9F) · 馬公市 — 缺 **評分**
@@ -399,17 +2564,39 @@
 - [ ] [Swave 微浮酒吧](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%96%B0%E5%BA%97%E8%B7%AF197%E8%99%9FB2%EF%BC%88%E7%A6%8F%E6%9C%8B%E5%96%9C%E4%BE%86%E7%99%BB%EF%BC%89) · 馬公市 — 缺 **評分**
 - [ ] [Krump 野礦酒吧](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%B0%91%E7%A6%8F%E8%B7%AF61%E8%99%9F) · 馬公市 — 缺 **評分、電話**
 - [ ] [1818 餐酒館 Bistro](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%B5%B7%E5%9F%94%E8%B7%AF48%E8%99%9F) · 馬公市 — 缺 **評分、電話**
-- [ ] [菜宅裡的小酒館 The Garden Tapas & Bar](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%B1%B1%E6%B0%B4%E9%87%8C109-2%E8%99%9F) · 馬公市 — 缺 **評分、電話**
+- [ ] [菜宅裡的小酒館 The Garden Tapas & Bar](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%87%8D%E6%85%B6%E8%A1%9726%E8%99%9F) · 馬公市 — 缺 **評分**
+- [ ] [SWAVE BAR 微浮酒吧](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%96%B0%E5%BA%97%E8%B7%AF197%E8%99%9FB2) · 馬公市 — 缺 **評分、價位、電話**
+- [ ] [Bar young 青春](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%85%89%E6%98%8E%E8%B7%AF57%E8%99%9F) · 馬公市 — 缺 **評分、價位**
+- [ ] [Red Bar & Coffee](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF20%E8%99%9F) · 馬公市 — 缺 **評分、價位**
+- [ ] [Hoda 吼搭](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E4%BB%81%E6%84%9B%E8%B7%AF21%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Island 嶼](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%85%AD%E5%90%88%E8%B7%AF22%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Bar dou](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%96%B0%E7%94%9F%E8%B7%AF125%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [嶼釀精釀酒吧](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%B0%B8%E8%88%88%E8%A1%9711%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [天嚐遞酒餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%8E%96%E7%AE%A1%E6%B8%AF236%E8%99%9F1%E6%A8%93) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [七號貨櫃 Container No.7](https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E8%99%9F%E8%B2%A8%E6%AB%83%20Container%20No.7%20%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82) · 馬公市 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [澎湖島啤酒小売所](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%BE%A9%E5%9C%8B%E8%B7%AF29%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Shelter 庇護所](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%85%89%E6%98%8E%E8%B7%AF1-80%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [洛克先生酒吧](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E5%85%89%E6%AD%A6%E8%A1%975%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [The Beach Break](https://www.google.com/maps/search/?api=1&query=The%20Beach%20Break%20%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82) · 馬公市 — 缺 **評分、價位、地址、營業時間、電話**
+- [ ] [源 餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E4%B8%AD%E6%AD%A3%E8%B7%AF93%E5%B7%B72%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [榮町居酒屋](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E6%95%AC%E6%A5%AD%E8%A1%979%E8%99%9F) · 馬公市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Nick Bar](https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E7%B8%A3%E6%B9%96%E8%A5%BF%E9%84%89%E5%8D%97%E5%AF%AE%E6%9D%91133%E8%99%9F) · 湖西鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 金門縣（5 間待補）
+### 金門縣（8 間待補）
 
 - [ ] [夢酒館 MOJO](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E8%8E%92%E5%85%89%E8%B7%AF110%E5%B7%B74%E8%99%9F) · 金城鎮 — 缺 **評分**
 - [ ] [金城飯店｜金門威士忌博物館](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E4%B8%AD%E8%88%88%E8%B7%AF67%E5%B7%B710-1%E8%99%9F) · 金城鎮 — 缺 **評分、價位**
 - [ ] [遇見 Meet Bar](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%AF%A7%E9%84%89%E7%92%B0%E5%B3%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B5369%E8%99%9F1%E6%A8%93) · 金寧鄉 — 缺 **評分、價位**
 - [ ] [帕堤 Let's party](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E8%A5%BF%E6%B5%B7%E8%B7%AF%E4%B8%89%E6%AE%B572%E5%B7%B73%E5%BC%845%E8%99%9F) · 金城鎮 — 缺 **評分、價位**
 - [ ] [談醺室](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E8%8E%92%E5%85%89%E8%B7%AF118%E8%99%9F) · 金城鎮 — 缺 **評分、價位、電話**
+- [ ] [金門夜貓 Night Owl](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E6%B0%91%E6%AC%8A%E8%B7%AF92-1%E8%99%9F2%E6%A8%93) · 金城鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [茫Bar](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E7%92%B0%E5%B3%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B540%E8%99%9F1%E6%A8%93) · 金城鎮 — 缺 **評分、價位、營業時間、電話**
+- [ ] [藝耕 LIVE HOUSE](https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B9%96%E9%8E%AE%E5%A1%94%E5%90%8E43%E8%99%9F) · 金湖鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 連江縣（2 間待補）
+### 連江縣（5 間待補）
 
 - [ ] [懿家小酒館 Yi Jia Bistro](https://www.google.com/maps/search/?api=1&query=%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E9%A6%AC%E7%A5%96%E6%9D%9155%E8%99%9F) · 南竿鄉 — 缺 **評分**
 - [ ] [海島波波](https://www.google.com/maps/search/?api=1&query=%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89) · 南竿鄉 — 缺 **評分、營業時間、電話**
+- [ ] [暖堂 Warm hall](https://www.google.com/maps/search/?api=1&query=%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E4%BB%8B%E5%A3%BD%E6%9D%9169%E8%99%9F) · 南竿鄉 — 缺 **評分、價位**
+- [ ] [宅BAR小酒吧](https://www.google.com/maps/search/?api=1&query=%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8C%97%E7%AB%BF%E9%84%89%E5%8C%97%E7%AB%BF%E5%A4%A7%E9%81%9349%E8%99%9F) · 北竿鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [飲就飲串串燒烤BAR](https://www.google.com/maps/search/?api=1&query=%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8C%97%E7%AB%BF%E9%84%89%E5%A1%98%E5%B2%90%E6%9D%91273%E8%99%9F) · 北竿鄉 — 缺 **評分、價位、營業時間、電話**
