@@ -1,6 +1,6 @@
 # 待補欄位檢查表
 
-產生時間：2026/12/24 下午3:04:04
+產生時間：2026/12/24 下午3:54:54
 
 補資料的方式：點店名開 Google 地圖 → 抄下需要的欄位 → 回 `data.js` 找到該行加上去。
 格式範例（欄位順序不拘，沒查到的就不要加）：
@@ -22,29 +22,29 @@
 
 | 縣市 | 總數 | 缺評分 | 缺價位 | 缺地址 | 缺時間 | 缺電話 |
 |---|---|---|---|---|---|---|
-| 台北市 | 1242 | 1240 | 1230 | 13 | 733 | 1183 |
+| 台北市 | 1244 | 1242 | 1232 | 13 | 735 | 1185 |
 | 新北市 | 485 | 485 | 473 | 0 | 289 | 472 |
 | 基隆市 | 43 | 43 | 37 | 0 | 23 | 37 |
 | 桃園市 | 309 | 308 | 297 | 3 | 248 | 299 |
 | 新竹市 | 125 | 124 | 119 | 0 | 89 | 117 |
 | 新竹縣 | 54 | 54 | 51 | 0 | 35 | 45 |
 | 苗栗縣 | 36 | 36 | 32 | 0 | 22 | 32 |
-| 台中市 | 535 | 535 | 514 | 3 | 322 | 503 |
+| 台中市 | 536 | 536 | 515 | 3 | 323 | 504 |
 | 彰化縣 | 70 | 70 | 66 | 0 | 55 | 67 |
 | 南投縣 | 35 | 35 | 33 | 1 | 22 | 30 |
 | 雲林縣 | 51 | 51 | 50 | 1 | 24 | 33 |
 | 嘉義市 | 70 | 70 | 58 | 0 | 44 | 67 |
 | 嘉義縣 | 9 | 9 | 7 | 1 | 8 | 8 |
-| 台南市 | 347 | 346 | 329 | 0 | 198 | 328 |
+| 台南市 | 348 | 347 | 330 | 0 | 199 | 329 |
 | 高雄市 | 546 | 540 | 530 | 0 | 313 | 529 |
 | 屏東縣 | 120 | 120 | 114 | 2 | 85 | 112 |
-| 宜蘭縣 | 90 | 89 | 84 | 3 | 68 | 84 |
-| 花蓮縣 | 69 | 68 | 65 | 1 | 53 | 62 |
+| 宜蘭縣 | 91 | 90 | 85 | 3 | 69 | 85 |
+| 花蓮縣 | 70 | 69 | 66 | 1 | 54 | 63 |
 | 台東縣 | 51 | 50 | 42 | 2 | 31 | 49 |
 | 澎湖縣 | 26 | 26 | 20 | 3 | 17 | 19 |
 | 金門縣 | 11 | 11 | 10 | 1 | 6 | 7 |
 | 連江縣 | 7 | 7 | 5 | 1 | 5 | 4 |
-| **全台** | **4331** | **4317** | **4166** | **35** | **2690** | **4087** |
+| **全台** | **4337** | **4323** | **4172** | **35** | **2696** | **4093** |
 
 ---
 
@@ -52,7 +52,7 @@
 
 只列出有缺欄位的店家。已經齊全的不會出現在這裡。
 
-### 台北市（1241 間待補）
+### 台北市（1243 間待補）
 
 - [ ] [隧道](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E9%87%91%E9%BE%8D%E8%B7%AF180%E8%99%9F) · 內湖區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [小後苑 大直](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%A8%82%E7%BE%A4%E4%B8%89%E8%B7%AF303%E8%99%9F1%E6%A8%93) · 中山區 — 缺 **評分、價位、營業時間、電話**
@@ -1295,6 +1295,8 @@
 - [ ] [鳥貴族 Torikizoku ATT 4 FUN信義店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E6%9D%BE%E5%A3%BD%E8%B7%AF12%E8%99%9F3%E6%A8%93) · 信義區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [Waybar Taipei](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E9%95%B7%E6%B2%99%E8%A1%97%E4%BA%8C%E6%AE%B571%E8%99%9F2%E6%A8%93) · 萬華區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [The Pub](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9D%BE%E6%B1%9F%E8%B7%AF25%E5%B7%B73%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Enso Shisha Bar + Cafe](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B534%E8%99%9F) · 中山區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [Central Park by Saru](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%B7%AF14%E5%B7%B77%E8%99%9F1%E6%A8%93) · 大安區 — 缺 **評分、價位、營業時間、電話**
 
 ### 新北市（485 間待補）
 
@@ -2364,7 +2366,7 @@
 - [ ] [炭少年串燒](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82%E5%BF%A0%E5%AD%9D%E4%B8%80%E8%B7%AF284%E8%99%9F) · 頭份市 — 缺 **評分、價位、營業時間、電話**
 - [ ] [燒夜串燒 竹南大埔店](https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AB%B9%E5%8D%97%E9%8E%AE%E7%A7%91%E5%B0%88%E4%B8%80%E8%B7%AF237%E8%99%9F) · 竹南鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 台中市（535 間待補）
+### 台中市（536 間待補）
 
 - [ ] [Vender 販](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E4%BA%94%E6%AC%8A%E8%A5%BF%E5%9B%9B%E8%A1%97118%E8%99%9F) · 西區 — 缺 **評分**
 - [ ] [栖 Habitatto](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF217%E5%B7%B722%E8%99%9F) · 西區 — 缺 **評分、電話**
@@ -2901,6 +2903,7 @@
 - [ ] [Somm Mixing Glass](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E4%BA%8C%E6%AE%B599%E5%B7%B73%E8%99%9F2%E6%A8%93) · 西區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [WIN-9 BAR](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E8%A5%BF%E8%B7%AF%E4%B8%89%E6%AE%B516%E8%99%9F) · 中區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [CASTLE 城堡](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E6%9F%B3%E5%B7%9D%E8%A5%BF%E8%B7%AF%E4%B8%89%E6%AE%B516%E8%99%9F9%E6%A8%93) · 中區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [奉珠](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97316%E8%99%9F) · 西區 — 缺 **評分、價位、營業時間、電話**
 
 ### 彰化縣（70 間待補）
 
@@ -3152,7 +3155,7 @@
 - [ ] [淳井義式餐酒館](https://www.google.com/maps/search/?api=1&query=%E6%B7%B3%E4%BA%95%E7%BE%A9%E5%BC%8F%E9%A4%90%E9%85%92%E9%A4%A8%20%E5%98%89%E7%BE%A9%E7%B8%A3%E7%95%AA%E8%B7%AF%E9%84%89) · 番路鄉 — 缺 **評分、價位、地址、營業時間、電話**
 - [ ] [547 音樂餐廳](https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E5%BB%BA%E5%9C%8B%E8%B7%AF%E4%B8%89%E6%AE%B5424%E8%99%9F) · 民雄鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 台南市（346 間待補）
+### 台南市（347 間待補）
 
 - [ ] [Bar TCRC 前科累累俱樂部](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97117%E8%99%9F) · 中西區 — 缺 **評分**
 - [ ] [Phowa 頗瓦](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97121%E8%99%9F) · 中西區 — 缺 **評分**
@@ -3500,6 +3503,7 @@
 - [ ] [One Way Bar](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B0%91%E7%94%9F%E8%B7%AF%E4%BA%8C%E6%AE%B5489%E8%99%9F2%E6%A8%93) · 中西區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [火気酒場](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%B8%89%E6%AE%B5219%E5%B7%B737-1%E8%99%9F) · 北區 — 缺 **評分、價位、營業時間、電話**
 - [ ] [岄食串燒](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E6%88%90%E8%B7%AF56%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
+- [ ] [衫樽串燒居酒屋 台南海安店](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%BF%A0%E6%98%8E%E8%A1%9710%E8%99%9F) · 中西區 — 缺 **評分、價位、營業時間、電話**
 
 ### 高雄市（540 間待補）
 
@@ -4167,7 +4171,7 @@
 - [ ] [貓吉大人](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E4%B8%89%E6%B0%91%E8%B7%AF227%E8%99%9F) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
 - [ ] [小琉球史奇波餐酒館 Skipper Bar & Kitchen](https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89%E8%82%9A%E4%BB%94%E5%9D%AA%E8%B7%AF20%E8%99%9F1%E6%A8%93) · 琉球鄉 — 缺 **評分、價位、營業時間、電話**
 
-### 宜蘭縣（89 間待補）
+### 宜蘭縣（90 間待補）
 
 - [ ] [The Roof 190 星空酒吧](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%AB%99%E6%9D%B1%E8%B7%AF190%E8%99%9F%EF%BC%88%E6%9D%91%E5%8D%B4%E5%9C%8B%E9%9A%9B%E6%BA%AB%E6%B3%89%E9%85%92%E5%BA%97%E9%A0%82%E6%A8%93%EF%BC%89) · 羅東鎮 — 缺 **評分**
 - [ ] [Maison 迴家酒館](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%BE%85%E6%9D%B1%E9%8E%AE%E7%B4%94%E7%B2%BE%E8%B7%AF%E4%B8%89%E6%AE%B5256%E8%99%9F) · 羅東鎮 — 缺 **評分、營業時間、電話**
@@ -4258,8 +4262,9 @@
 - [ ] [蔥澡啤酒吧](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E7%A4%81%E6%BA%AA%E8%B7%AF%E4%BA%94%E6%AE%B577%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
 - [ ] [一酔居酒屋](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E6%BA%AB%E6%B3%89%E8%B7%AF11%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
 - [ ] [一杯起鐵板串燒酒食](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89%E5%BF%A0%E5%AD%9D%E8%B7%AF45%E8%99%9F) · 礁溪鄉 — 缺 **評分、價位、營業時間、電話**
+- [ ] [啤咖酒](https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E7%B8%A3%E9%A0%AD%E5%9F%8E%E9%8E%AE%E5%92%8C%E5%B9%B3%E6%9D%B1%E8%B7%AF37%E8%99%9F) · 頭城鎮 — 缺 **評分、價位、營業時間、電話**
 
-### 花蓮縣（69 間待補）
+### 花蓮縣（70 間待補）
 
 - [ ] [和嶼 Peace Isle](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%85%89%E5%BE%A9%E8%A1%9780%E8%99%9F1%E6%A8%93) · 花蓮市 — 缺 **評分、價位**
 - [ ] [島東譯電所](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8C%96%E9%81%93%E8%B7%AF18-1%E8%99%9F) · 花蓮市 — 缺 **評分、價位、電話**
@@ -4330,6 +4335,7 @@
 - [ ] [Lucy酒吧](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E5%90%89%E5%AE%89%E9%84%89%E4%B8%AD%E5%8E%9F%E8%B7%AF%E4%B8%80%E6%AE%B5110%E5%B7%B76%E8%99%9F) · 吉安鄉 — 缺 **評分、價位、營業時間、電話**
 - [ ] [酒肉朋友 燒酒店](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%BF%A0%E5%AD%9D%E8%A1%9753%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
 - [ ] [涮嘴串燒屋](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF415%E8%99%9F) · 花蓮市 — 缺 **評分、價位、營業時間、電話**
+- [ ] [深夜故事餐酒館](https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%8E%89%E9%87%8C%E9%8E%AE%E4%BB%81%E6%84%9B%E8%B7%AF%E4%BA%8C%E6%AE%B532%E8%99%9F) · 玉里鎮 — 缺 **評分、價位、營業時間、電話**
 
 ### 台東縣（51 間待補）
 

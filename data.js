@@ -1262,6 +1262,8 @@ const BARS = [
   {name: "鳥貴族 Torikizoku ATT 4 FUN信義店", city: "台北市", district: "信義區", category: "居酒屋", address: "台北市信義區松壽路12號3樓", lat: 25.03532, lng: 121.566},
   {name: "Waybar Taipei", city: "台北市", district: "萬華區", address: "台北市萬華區長沙街二段71號2樓", lat: 25.04062, lng: 121.50509},
   {name: "The Pub", city: "台北市", district: "中山區", address: "台北市中山區松江路25巷3號", lat: 25.04725, lng: 121.53365},
+  {name: "Enso Shisha Bar + Cafe", city: "台北市", district: "中山區", address: "台北市中山區復興南路一段34號", lat: 25.046291, lng: 121.543683},
+  {name: "Central Park by Saru", city: "台北市", district: "大安區", style: "葡萄酒吧", address: "台北市大安區四維路14巷7號1樓", lat: 25.036948, lng: 121.547709},
 
   // ───── 新北市 ─────
   {name: "多崎作 — The Ferrymen", city: "新北市", district: "淡水區", type: "特調", purpose: "聚會或一個人", address: "新北市淡水區中正路328號1樓", lat: 25.17304, lng: 121.43613, note: "淡水人推薦｜便宜"},
@@ -2863,6 +2865,7 @@ const BARS = [
   {name: "Somm Mixing Glass", city: "台中市", district: "西區", address: "台中市西區台灣大道二段99巷3號2樓", lat: 24.14951, lng: 120.67059},
   {name: "WIN-9 BAR", city: "台中市", district: "中區", address: "台中市中區柳川西路三段16號", lat: 24.1426, lng: 120.67664},
   {name: "CASTLE 城堡", city: "台中市", district: "中區", address: "台中市中區柳川西路三段16號9樓", lat: 24.1426, lng: 120.67664},
+  {name: "奉珠", city: "台中市", district: "西區", category: "餐酒館", address: "台中市西區華美街316號", lat: 24.150363, lng: 120.658907, note: "原在花蓮吉安（奉珠吧），後來搬到台中"},
 
   // ───── 彰化縣 ─────
   {name: "GUTS Cocktail Bar 蓋茲", city: "彰化縣", district: "彰化市", type: "經典特調", purpose: "聚會或一個人", style: "茶酒、專業雞尾酒吧", price: 2, address: "彰化縣彰化市吉祥街3號", phone: "0928-962-999", hours: "週日至四 18:30–01:00、週五六至02:00", lat: 24.078365, lng: 120.537704, note: "彰化市代表性專業調酒吧，以 TWG 茶葉特製茶酒（皇家婚禮、經典1837等）聞名，一個人小酌也自在。"},
@@ -3457,6 +3460,7 @@ const BARS = [
   {name: "One Way Bar", city: "台南市", district: "中西區", address: "台南市中西區民生路二段489號2樓", lat: 22.9976, lng: 120.18744},
   {name: "火気酒場", city: "台南市", district: "北區", address: "台南市北區海安路三段219巷37-1號", lat: 23.00652, lng: 120.19858},
   {name: "岄食串燒", city: "台南市", district: "中西區", address: "台南市中西區中成路56號", lat: 22.99789, lng: 120.20535},
+  {name: "衫樽串燒居酒屋 台南海安店", city: "台南市", district: "中西區", address: "台南市中西區忠明街10號", lat: 22.99611, lng: 120.197102},
 
   // ───── 高雄市 ─────
   {name: "MALTAIL", city: "高雄市", district: "前金區", type: "經典特調", purpose: "聚會或一個人", style: "威士忌×調酒", price: 3, address: "高雄市前金區中華四路349之1號", phone: "07-2218086", hours: "20:00–02:00", lat: 22.620994, lng: 120.298889, awards: ["Asia's 50 Best Bars 2026 #68","Asia's 50 Best Bars 2025 #75"], note: "由烈酒作家創立，一樓供應汲飲雞尾酒、二樓為威士忌與經典調酒，以單一麥芽威士忌重新詮釋亞洲風味，全預約制，高雄登上亞洲榜的代表酒吧。"},
@@ -4219,6 +4223,7 @@ const BARS = [
   {name: "蔥澡啤酒吧", city: "宜蘭縣", district: "礁溪鄉", type: "啤酒", address: "宜蘭縣礁溪鄉礁溪路五段77號", lat: 24.82803, lng: 121.77263},
   {name: "一酔居酒屋", city: "宜蘭縣", district: "礁溪鄉", address: "宜蘭縣礁溪鄉溫泉路11號", lat: 24.827, lng: 121.7751},
   {name: "一杯起鐵板串燒酒食", city: "宜蘭縣", district: "礁溪鄉", address: "宜蘭縣礁溪鄉忠孝路45號", lat: 24.83047, lng: 121.77224},
+  {name: "啤咖酒", city: "宜蘭縣", district: "頭城鎮", address: "宜蘭縣頭城鎮和平東路37號", lat: 24.85864, lng: 121.825513, note: "原在基隆孝一路，後來搬到頭城"},
 
   // ───── 花蓮縣 ─────
   {name: "和嶼 Peace Isle", city: "花蓮縣", district: "花蓮市", type: "經典特調", purpose: "聚會或一個人", style: "質感都會酒吧", address: "花蓮縣花蓮市光復街80號1樓", phone: "03-8320183", hours: "約 19:00–01:00", lat: 23.9782954, lng: 121.6065322, note: "花蓮市區指標性質感酒吧，多篇媒體與在地跑吧文章列為花蓮必訪，調酒師可依客人喜好客製，威士忌基底調酒選擇多。"},
@@ -4290,6 +4295,7 @@ const BARS = [
   {name: "Lucy酒吧", city: "花蓮縣", district: "吉安鄉", address: "花蓮縣吉安鄉中原路一段110巷6號", lat: 23.97875, lng: 121.58917},
   {name: "酒肉朋友 燒酒店", city: "花蓮縣", district: "花蓮市", category: "居酒屋", address: "花蓮縣花蓮市忠孝街53號", lat: 23.97369, lng: 121.60664},
   {name: "涮嘴串燒屋", city: "花蓮縣", district: "花蓮市", address: "花蓮縣花蓮市中山路415號", lat: 23.9826, lng: 121.60481},
+  {name: "深夜故事餐酒館", city: "花蓮縣", district: "玉里鎮", address: "花蓮縣玉里鎮仁愛路二段32號", lat: 23.336223, lng: 121.319038, note: "原在台東長濱（深夜故事。長濱），後來搬到玉里"},
 
   // ───── 台東縣 ─────
   {name: "吧東 Bar tung", city: "台東縣", district: "台東市", type: "特調", purpose: "聚會或一個人", style: "日式老屋餐酒館", address: "台東縣台東市福建路307號", hours: "週日至四 19:00–00:30；週五六至02:30（週一休）", lat: 22.750281, lng: 121.150242, status: "CLOSED_PERMANENTLY", note: "隱身巷弄的日式建築酒吧，招牌為把檳榔香氣化為液體的「檳榔特調」與洛神調酒，充滿部落與台東風味。"},
