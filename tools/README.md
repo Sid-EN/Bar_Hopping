@@ -28,6 +28,12 @@ Nominatim 查店名常會配到別的地方（Kitty Taipei → Hello Kitty 餐�
 
 ## enrich.js：用 Google 官方資料補齊
 
+> **使用前先看這段。** Google 的
+> [Places API 政策](https://developers.google.com/maps/documentation/places/web-service/policies)
+> 不允許把查到的內容存起來或重新發布，只有地點 ID 可以長期保存，經緯度最多 30 天
+> （2026-12 查閱）。這支工具會把評分、電話、營業時間寫進公開的 `data.js`，與這項規定衝突，
+> 所以目前沒有用它更新資料。要補電話和營業時間，請用觀光署開放資料、店家官方頁或自己打電話問。
+
 ### 取得 API 金鑰（約 5 分鐘）
 
 1. 到 https://console.cloud.google.com/ 建立一個專案
@@ -41,7 +47,7 @@ Nominatim 查店名常會配到別的地方（Kitty Taipei → Hello Kitty 餐�
 [定價表](https://developers.google.com/maps/billing-and-pricing/pricing)屬於 Text Search Enterprise 以上的等級，
 每月免費 1,000 次，超過後每 1,000 次 35 美元起（2026-12 查詢，以官方頁面為準）。
 
-店家已經超過 4,400 間，**一次全查會超過免費額度**，所以工具會分批：
+店家已經超過 4,300 間，**一次全查會超過免費額度**，所以工具會分批：
 每次最多查 500 間，查過的存在快取，下次接著查。每月跑兩次以內就不會超過免費額度。
 
 ### 使用
