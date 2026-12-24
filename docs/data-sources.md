@@ -25,46 +25,17 @@
 
 下面這些**還沒有定論**，知道的人歡迎直接改資料或開 issue。
 
-**跟新店同一個門牌，可能已經換店或改名（目前都保留）**
+**同一個門牌，Google 地圖上找到的是別家店（目前保留）**
+
+前 14 間等複查後移除，其餘是 v3.11.0 核對時新發現的。
 
 | 原有店家 | 同門牌、Google 地圖上找得到的店 |
 |---|---|
 | 如煙人文餐酒館（屏東市） | 純愛百分百吧 |
-| Bistro 121（桃園區） | 酒氧 |
-| 玖迴餐酒吧（桃園區） | JOJO啾久餐酒吧 |
-| 小串酒場 花蓮店 | CHILL桑 串燒居酒屋 |
-| 屋物清酒（高雄鹽埕） | 有木田 |
-| 啜飲室 Landmark（信義區） | 臺虎信義 |
-| Driftwood 漂流木（萬華區） | 臺虎西門 |
-| wake up bar（士林區） | 首爾夜 SEOUL TONIGHT |
-| 三藩市 Some Fun.（大安區） | EXIT16 16號出口 |
-| 杯盃 PuiBui Cafe & Lounge（大安區） | 水哥咖啡 |
 | 容燒居酒屋 松山加盟店（松山區） | Velvet Alley 絲絨巷餐酒館 |
 | 飲酒廊 Drink Corridor（松山區） | FINANCIER BISTRO |
 | 鶏の料理専門 大地（中山區） | 居酒屋 TAKUMI |
-| 哎呦好味酒食（大安區） | 山葵大眾酒場 |
-| 芳樂稷串燒居酒屋（三重區） | 誰有空串燒居酒屋 |
 | 和本津居酒屋（蘆洲區） | 隱居居酒屋 蘆洲三民店 |
-| Mr.Q 炭火小酒館（桃園區） | 聚鼎小酒館 |
-| Bar Celona 吧塞隆納（台中南屯） | Bar Twist |
-| 薩克森比利時餐酒館旗艦店（台中西屯） | 奧特羅餐酒館 OutlawSaloon |
-| Horno 澋酐（台南中西區） | 巧然 |
-| 塩露（台南中西區） | One Way Bar |
-| 職人焼き鳥 Yakitori（台南北區） | 火気酒場 |
-| 歐野基屋台（台南中西區） | 岄食串燒 |
-| 今日島 Today Island（高雄新興） | Starlight bar |
-| 路易斯酒吧 Lewis Lounge Bar（高雄新興） | MAKE |
-| 腹閒 hiima（高雄前金） | 落浮 Bar Loafin |
-| 酌 Zhuo Bar（高雄苓雅） | Urban Soul Music Bar |
-| 九度空間 9° Lounge Bar（高雄苓雅） | The Bar 惹吧 |
-| 橋下2.0 Restaurant & Bar（新竹竹北） | 醺士雪茄餐酒館 Cigar Lounge |
-| 布望2.0餐酒館（南投埔里） | 環山居酒屋 |
-| Moon Lounge 月廊天台酒吧（雲林虎尾） | 沐砌天台酒吧 |
-| 半杯 HALF CUP（松山區） | HALF-TIME Cafe & Bar（未另外收錄） |
-| Gato Bonheur Bar & Jazz Lounge（松山區） | Gato Luna Cafe' Bar（未另外收錄） |
-| 阿薄郎台式小酒館 三郎南西店（中山區） | 阿薄郎薄皮餃子 南西店（未另外收錄） |
-| 攪勤 Stirred（台中西區） | 攪拌寓所（未另外收錄） |
-| Jizzer 汲舍（大安區） | Below Taipei |
 | LOkey Taipei（台北市） | Enso Shisha Bar + Cafe |
 | 午后，日光 Afternoon Delight（台北市） | 那邊 THERE |
 | pm wine to chill（大安區） | Central Park by Saru |
@@ -74,34 +45,42 @@
 | Beehive by Origin（松山區） | 一號地鍋雞 |
 | 大穀居酒屋（信義區） | 山口小鼎膾 |
 | 舞鶴居酒食（永和區） | 文化養生豆漿豆花 |
+| 享喝吧（基隆中正區） | 享住旅店 |
+| 木庵食事處 日式居酒屋（台中南屯區） | 客觀炭火小料理 |
+| 武將日式食堂（台中西區） | 燒肉盛世 |
+| 容燒居酒屋 北屯文心二店（台中北屯區） | 温和苑燒肉 北屯文心店 |
+| 森川丼丼 梅亭橫町（台中北區） | 叁男燒肉酒場 梅亭店（暫時關閉） |
+| 酒戰場大阪燒（台中西區） | MEN EIJI 拉麵 台中精誠店 |
+| 拽貓（雲林斗六市） | 點點小怪獸雲林 |
+| 孜然烤肉（嘉義西區） | 森鳥蛋 |
+| LOOK CAFE&BAR（台南東區） | 溜酒溜酒餐酒館 崇仁店（永久歇業） |
+| Bo Bar & 鏢吧（台南南區） | Meet bar & 鏢吧 |
+| Eyes Drinks（台南安平區） | 注目 Tranity |
+| 根うなぎ串居酒屋（台南中西區） | カツ丼 |
+| 大手燒 海安店（台南中西區） | 衫樽串燒居酒屋 台南海安店 |
+| 浪人酒造（高雄新興區） | 高雄啤酒直營店（暫時關閉） |
+| If You 若你餐酒館（高雄前鎮區） | 道和星空餐酒館（永久歇業） |
+| 日本再生酒場 高雄富民店（高雄左營區） | 新宿ホルモン燒肉 北高店 |
+| 酒吞居酒屋（高雄前金區） | 初燦和食（暫時關閉） |
+| 一究居酒屋 鳥の串燒き（屏東屏東市） | SHiORi 栞 |
 
-**可能是同一間店登錄了兩次**
+**在 Google 地圖上用店名找不到（目前保留，沒有標歇業）**
 
-- Bitter Burro／Bitter Burro Cocktail Bar（台北市）
-- 舟舟 Bar Boat／舟舟酒館 Bar Boat（台中市）
-- 赤崁中藥行／赤崁中藥行 Speakeasy Bar（台南市）
-- 水晶廊／水晶廊 Glass House（台南市）
-- V&J Bistro 音樂餐酒館／夏夜音樂餐酒館 Music Bar（高雄市，這次新增，地圖上兩筆同門牌、同樓層，都標示營業中）
-- C Park by A Train／C PARK Re:Creation by A Train（台北市）
-- 銀座酒向／Ginza Sakoh 銀座酒向（台北市）
-- 異塵／異塵 CELLAR LOUNGE BAR（台北市）
-- 澤山／Bar 澤山（台北市）
-- 羊吧／羊吧 Sheep Bar（台北市）
-- DUO Taipei／DUO Taipei Bar & Bistro（台北市）
-- 路易奇洗衣公司 Luigi／Luigi 路易奇洗衣公司（台北市）
-- 小谷／BAR 小谷（台北市）
-- 玉露／玉露 YORU Bar&Bistro（台北市）
-- 如詩／Poetry 如詩（台北市）
-- 暖流／暖流 WarmFlow（新北市）
-- Swave 微浮酒吧／SWAVE BAR 微浮酒吧（澎湖縣）
+- 等複查後移除：HP-Herbal Prescription 花草處方籤、Barber's Select 紳室商號、烤串兒 Barbecue & Bar、一鷺炭火燒鳥工房、遊樂嘻窟居酒屋、掌門精釀啤酒餐廳 台北大巨蛋店、鯉魚樂樂、赫炙串燒、築月 居酒餐屋、呷霸串燒、串燒吧!火鳥、Healer治癒酒吧、愛好人串燒酒場、貳玖道場串燒
+- v3.11.0 核對時新發現的：啤咖酒（基隆仁愛區）、Somm Juice 索瑪莉亞（台中西區）、Lazy Bar 累了吧（台中東區）、Kohakushin 琥珀心（台中北區）、宜妹碳烤 漢口店（台中北區）、猛 海鮮燒烤番屋（台中南屯區）、77's Bistro&bar（台中西屯區）、New MALIBU Bar 馬里布一店（台南東區）、鯨吞燒（台南北區）、繭小料理（台南中西區）、MiNi Bar（高雄三民區）、Join Tavern 餐酒館（高雄鼓山區）、九號咖啡 麥田現釀啤酒（宜蘭礁溪鄉）、奉珠吧（花蓮吉安鄉）、T³ Bistro 沉浸餐酒館（高雄前鎮區）
+- 找得到相同或相近的店名，但地點不同：屋物清酒（高雄鹽埕，地圖上的標記相距約 300 公尺）、
+  春吉串燒烤肉（三重，自強路有「春吉串燒」）、鳩澤郎居酒屋（蘆洲，地圖上只有淡水新市店）
 
-**雙北原有店家，在 Google 地圖上用店名找不到（目前保留，沒有標歇業）**
+**雙北以外還沒查到的 33 間**
 
-覓到by bar mood、試營運、MONO MONO、Zoom Inn、SELF Oasis 綠洲、HP-Herbal Prescription 花草處方籤、LOADING TAIPEI 黑膠酒吧、Barber's Select 紳室商號、烤串兒 Barbecue & Bar、一鷺炭火燒鳥工房、醬串 日式串燒居酒屋、好朋友居酒屋、酒肉朋友串燒Bar 忠孝店、山手串物專門店、老串角居酒屋 忠孝店、遊樂嘻窟居酒屋、掌門精釀啤酒餐廳 台北大巨蛋店、鯉魚樂樂、赫炙串燒、築月 居酒餐屋、呷霸串燒、串燒吧!火鳥、Healer治癒酒吧、101 柏克金啤酒吧、春吉串燒烤肉、鳩澤郎居酒屋、愛好人串燒酒場、ALcademy 酒學堂、貳玖道場串燒
+躲迷藏主題廚房（桃園中壢區）、睦月 むつき 食事町日式居酒屋（桃園桃園區）、ISMAN 男士情報局（台中西屯區）、布娜飛比利時啤酒餐廳 台中店（台中西屯區）、咋樣 Wassup（台中西區）、臺虎精釀啜飲室 台中（台中西區）、日魂手作料理（台中南屯區）、馬酒屋（台中西屯區）、sōzai by LayLow（台中西區）、Lin Bar（雲林土庫鎮）、關於一杯調酒（台南中西區）、Rio Loco Bistro 瘋狂小河餐酒館（台南中西區）、聚樂炭燒居酒屋（台南中西區）、朝酒碗舞（台南中西區）、Old.Trick 佬掉牙商行（高雄鹽埕區）、癮吧 Inn bistro（高雄前金區）、Iners bistro & hair（高雄楠梓區）、EPA Studio 料理日常（高雄苓雅區）、ヒゲMao HigeMao 日本焼酎Bar（高雄鹽埕區）、昨日 Yesterday Bar（高雄新興區）、水管餐酒館 pipe bistro（高雄苓雅區）、無畏 Woo Way Cafe（高雄三民區）、天神串燒（高雄左營區）、伙房燒烤 楠梓樂群店（高雄楠梓區）、弄爹洋行 和酒バー（高雄左營區）、Jazz 音樂酒吧（高雄新興區）、如煙人文餐酒館（屏東屏東市）、金麻吉熱炒居酒屋（宜蘭羅東鎮）、1709音樂吧（花蓮花蓮市）、Bar Cynic 吧蟲（台東台東市）、台11 Highway11（台東東河鄉）、深夜故事。長濱（台東長濱鄉）、夜月 酒食（台東長濱鄉）
 
-**地圖上有同名店標示歇業，但門牌與這裡登記的不同（目前保留）**
+**可能是同一間店登錄了兩次（尚未合併）**
 
-Twilight、涓邸居酒屋、串鼓 串燒酒吧、紙醉金迷 RELAX TAIPEI、杯盃 PuiBui Cafe & Lounge
+- V&J Bistro 音樂餐酒館／夏夜音樂餐酒館 Music Bar（高雄市，地圖上兩筆同門牌、同樓層，都標示營業中）
+- 綠門老酒吧／Green Door（台北市，同門牌）
+- 花酒蔵餐酒館／花酒藏（台北市，同門牌）
+- 小黃門／The Little Yellow Door 小黃門（台南市，同門牌）
 
 **查過但沒有收錄**
 
@@ -111,13 +90,112 @@ Twilight、涓邸居酒屋、串鼓 串燒酒吧、紙醉金迷 RELAX TAIPEI、�
   雷門酒場、W-Z 蝦窟（台東市）
 - 資料不足：17小酌（嘉義市，地圖上有兩個地址）、LOVELAND（台東市，地圖上找不到）
 
+## v3.11.0（2026-12-24）的更動
+
+雙北以外的原有店家共 1,534 間，用「店名＋縣市」在 Google 地圖上逐間查，查到 1,501 間，
+剩下 33 間列在前面的待查清單。
+
+### 標為歇業的 74 間
+
+- 永久歇業（52，其中 4 間同時在下面的合併或移除名單裡）
+  - 桃園市：醉生夢室、船饕大漁居酒屋、品炭焼き
+  - 新竹市：Bar Resurf、名古屋料亭 經國店
+  - 苗栗縣：D&F 音樂餐廳
+  - 台中市：Bar Saito 齋藤、Bar 明治、舟舟 Bar Boat、Matches、Chill Play 去憂不累、Puzzle-Cuisine、Tipsy room 酉浥室、那晚 餐酒館、Quizas Bistrot、薩克森比利時餐酒館旗艦店、美滿小料理、日月水台、月見藏 和食割烹、御三家 備長炭串料理、海酒食堂、孃家串燒店、薩克森餐酒館 Sachsen Beer Bar、喬克船長 Captain Joker、舟舟酒館 Bar Boat
+  - 嘉義市：短褲餐廳 tekhoo 餐酒生活
+  - 台南市：Horno 澋酐、酌 二次會、愛夏子 海安店
+  - 高雄市：Marc L³、三千 - Atman Space、行者酒吧 The Walkers、一點 · 空間 Bar、MADKER 美德客音樂餐酒館、Bar Horoyoi 穂露夜井、九度空間 9° Lounge Bar、Recall bistro、WASA Café & Sake、翔 SHOU 居酒屋、參良居酒屋、這間串燒 農16店、Natsu 那觶酒場、鷺足 sagiashi 關東煮天婦羅專門店、我們家酒場、五味藏 酒肴屋
+  - 屏東縣：MOJITO在墾丁、WOOKT 窩墾丁 BARISTRO、筑安心串燒居酒屋
+  - 宜蘭縣：75號行動吧、人生百味串燒居酒屋
+  - 台東縣：吧東 Bar tung
+  - 澎湖縣：1818 餐酒館 Bistro
+- 暫時關閉（22）
+  - 桃園市：Discharge 初
+  - 新竹市：極賀燒肉專賣bar
+  - 新竹縣：歡聚堂串燒 精釀啤酒
+  - 台中市：MORR BAR、AZU Restaurant & Bar 酒精治療所、灣茶 Tea House & Bar、№ Future、Blue fox、百饕居酒屋
+  - 彰化縣：Paul Bar 保羅餐酒館
+  - 嘉義市：聰明吧
+  - 高雄市：上善若水 Goodness Bistro、Cijin Sunset Bar 旗津沙灘吧、懶廬 lǎn lú、黑平居酒屋
+  - 屏東縣：Long Chill Bar
+  - 花蓮縣：牧羊人酒吧 Bar Shepherd、麥麥小酒館
+  - 台東縣：寶桑吧（The Gaya Hotel）、不趕時間 brunch & Bar、不染、流浪‧綠境 OASIS
+
+### 搬家的 9 間
+
+地圖上同縣市只有一間同名的店，而且門牌不同，視為搬家：
+
+- 叁匠居酒屋：中壢區中央西路二段120之5號 → 中壢區裕民街33號
+- 十八兆居酒屋：桃園區民生路138號 → 桃園區中正路5號
+- 90後餐酒館：北區文化街10號 → 中區自由路二段129-11號
+- 養瀧酒藏居酒屋：南屯區文昌街355號 → 西屯區福雅路81號
+- 鏡居酒屋：北斗鎮斗苑路一段32號 → 北斗鎮宮後街14號
+- 沙x爆 水果茶調酒：中西區國華街二段214號對面 → 東區中華東路二段96巷42之1號
+- 貓野嫩間食酌坊：中西區郡西路146號 → 中西區友愛街331巷20號
+- 百樂門：三民區民族一路70號 → 新興區中山一路276號
+- 啤酒瘋 Beer Bee：三民區博愛一路200號 → 三民區博愛一路258號
+
+另有 17 間是門牌號碼有出入，改用地圖上的：老石上、Jess 161 beer bar、掌門精釀啤酒 台中勤美店、Sigma 西閣 餐酒館、港町十三番地 雙十店、神串串燒 精誠店、酌鳥串串、Cosby Saloon、The Sober Foodie 食上主義、壺川居酒屋、酒河豚、海洋微光 音樂Bar、鐵牛酒號、藏湘居酒屋、沙灘小酒館 beach bistro、林北烤好串燒居酒屋 礁溪店、酒窩 居酒屋。
+
+### 移除的 36 間
+
+v3.10.0 的待查清單裡，這次複查仍然找不到、門牌已經是別家店，或確認歇業的：
+
+- 台北市：啜飲室 Landmark、Driftwood 漂流木、杯盃 PuiBui Cafe & Lounge、哎呦好味酒食、半杯 HALF CUP、Gato Bonheur Bar & Jazz Lounge、阿薄郎台式小酒館 三郎南西店、Jizzer 汲舍、MONO MONO、Zoom Inn、SELF Oasis 綠洲、LOADING TAIPEI 黑膠酒吧、醬串 日式串燒居酒屋、好朋友居酒屋、酒肉朋友串燒Bar 忠孝店、山手串物專門店、101 柏克金啤酒吧、ALcademy 酒學堂、Twilight、涓邸居酒屋、串鼓 串燒酒吧、紙醉金迷 RELAX TAIPEI
+- 新北市：芳樂稷串燒居酒屋
+- 桃園市：Bistro 121、玖迴餐酒吧、Mr.Q 炭火小酒館
+- 台中市：Bar Celona 吧塞隆納、薩克森比利時餐酒館旗艦店、攪勤 Stirred
+- 雲林縣：Moon Lounge 月廊天台酒吧
+- 台南市：Horno 澋酐、歐野基屋台
+- 高雄市：今日島 Today Island、腹閒 hiima、九度空間 9° Lounge Bar
+- 花蓮縣：小串酒場 花蓮店
+
+其中 4 間的門牌現在是 HALF-TIME Cafe & Bar、Gato Luna Cafe' Bar、阿薄郎薄皮餃子 南西店、攪拌寓所，
+這 4 間目前沒有收錄。
+
+**複查後仍在營業，所以留下的**：wake up bar、三藩市 Some Fun.、塩露、職人焼き鳥 Yakitori、
+路易斯酒吧 Lewis Lounge Bar、酌 Zhuo Bar、橋下2.0 Restaurant & Bar、布望2.0餐酒館、老串角居酒屋 忠孝店。
+「試營運」要用「重本書店」才找得到，也留下。
+
+### 合併的 24 組
+
+保留先登錄的那一筆（「覓到」例外，保留資料較完整的那筆），店名差異大的寫進備註，仍搜尋得到。
+後 7 組是 v3.10.0 新增時重複收進來的：
+
+- Bitter Burro Cocktail Bar ← Bitter Burro（台北市）
+- 舟舟 Bar Boat ← 舟舟酒館 Bar Boat（台中市）
+- 赤崁中藥行 ← 赤崁中藥行 Speakeasy Bar（台南市）
+- 水晶廊 ← 水晶廊 Glass House（台南市）
+- C Park by A Train ← C PARK Re:Creation by A Train（台北市）
+- 銀座酒向 ← Ginza Sakoh 銀座酒向（台北市）
+- 異塵 ← 異塵 CELLAR LOUNGE BAR（台北市）
+- 澤山 ← Bar 澤山（台北市）
+- 羊吧 ← 羊吧 Sheep Bar（台北市）
+- DUO Taipei ← DUO Taipei Bar & Bistro（台北市）
+- 路易奇洗衣公司 Luigi ← Luigi 路易奇洗衣公司（台北市）
+- 小谷 ← BAR 小谷（台北市）
+- 玉露 ← 玉露 YORU Bar&Bistro（台北市）
+- 如詩 ← Poetry 如詩（台北市）
+- 暖流 ← 暖流 WarmFlow（新北市）
+- Swave 微浮酒吧 ← SWAVE BAR 微浮酒吧（澎湖縣）
+- 覓到酒吧 圓山大飯店 ← 覓到by bar mood（台北市）
+- 百樂門 ← 百樂門酒館（高雄市）
+- 90後餐酒館 ← 90后餐酒館（台中市）
+- 養瀧酒藏居酒屋 ← 養瀧酒藏居酒屋 西屯店（台中市）
+- 岐門 keymem café and bar ← 岐門酒吧 KEY MEM（台南市）
+- miso izakaya 美村店 ← miso izakaya 日式串燒居酒屋 美村店（台中市）
+- Millie's Bistro 米莉餐酒館 ← 米莉餐酒 Millie's bistro（台南市）
+- 一酒·點意 19.1 ← 一酒點意 美術館 1.91 BISTRO（高雄市）
+
+合併時兩筆的營業時間不同、還沒查證的有：C Park by A Train、暖流、Swave 微浮酒吧，先沿用原本那筆。
+
 ## v3.10.0（2026-12-22）的新增與更動
 
 全部在 Google 地圖上逐區搜尋「酒吧」「餐酒館」「居酒屋」取得：雙北、桃園、台中、台南、高雄逐個行政區搜，
 其他縣市只搜主要市鎮。收錄條件：地圖上沒有標示歇業或暫停營業、至少 15 則評論、
 類別或店名屬於酒吧／餐酒館／居酒屋。以 KTV、便當、酒類零售、外燴為主的店不收。
 
-**還沒做到的**：雙北以外的原有店家，這次沒有逐間查是否歇業；鄉鎮地區沒有逐一搜尋。
+**還沒做到的**：鄉鎮地區沒有逐一搜尋。雙北以外的原有店家在 v3.11.0 補查。
 
 ### 新增的 1,979 間
 
@@ -168,7 +246,7 @@ Twilight、涓邸居酒屋、串鼓 串燒酒吧、紙醉金迷 RELAX TAIPEI、�
 ### 標為歇業的 54 間
 
 雙北原有的店這次都比對過：區域搜尋有出現的視為營業中，沒出現的 470 間用店名逐間查。
-以下依地圖上的標示，找不到的列在前面的待查清單：
+以下依地圖上的標示：
 
 - 永久歇業（40）
   - 台北市：HiBoRu、Histoire 隅意、崎白湯屋、Kitty Taipei、AHA Saloon、Yen Bar 紫豔酒吧、Drunk Play 爛醉不累、宜窩 EQUAL by TKLAB、Le Kief 菱玖洋服、Renga47 靈魂收容所、解鎖 J@YSOUL、隱侍餐酒館 The Samurai Bistro、WHEE! 下來玩、The Oasis Tavern 綠洲酒館、再聚 Reunion Place 港式餐酒、Irene's Lounge、TRIO Wine 三重奏、輪輪1976 和食茶酒駅、臥虎藏龍 Izakaya & Bar、PS Sake Bar 日本酒食処、Tavern D the RUM BAR、悄悄杯居酒屋 The Cup、LIFT FOOD & DRINKS、串燒殿 中山、歐買尬日式海鮮串燒 市民二店、一緒串燒酒場、吳留手 市民店、inari Izakaya 現代居酒屋、多桑串燒居酒屋、蔦燒日式居酒屋 安和店
