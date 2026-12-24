@@ -25,12 +25,13 @@ const PURPOSES = ['一個人', '聚會', '聚會或一個人'];
 const STATUSES = ['CLOSED_PERMANENTLY', 'CLOSED_TEMPORARILY'];
 const KNOWN_KEYS = new Set(['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'price', 'budget',
                             'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
-                            'awards', 'special', 'status', 'note', 'friend', '_id']);
+                            'awards', 'special', 'status', 'note', 'friend', 'placeId', '_id']);
 
 const errors = [];
 const warnings = [];
 const seen = new Map();
 const seenNorm = new Map();
+const seenPlace = new Map();
 
 // 忽略大小寫、空白與常見標點後比對，抓出「Bar Weekend」與「BAR  Weekend」這種實質重複
 const normName = s => String(s || '').toLowerCase().replace(/[\s'’`．.·、，,\-_–—&＆()（）]/g, '');
@@ -55,6 +56,12 @@ BARS.forEach((b, i) => {
     if (b.purpose !== undefined && !PURPOSES.includes(b.purpose)) errors.push(`${at}：purpose「${b.purpose}」不合法`);
     if (b.price !== undefined && ![1, 2, 3].includes(b.price)) errors.push(`${at}：price 須為 1、2 或 3`);
     if (b.status !== undefined && !STATUSES.includes(b.status)) errors.push(`${at}：status「${b.status}」不合法`);
+
+    if (b.placeId !== undefined) {
+        if (!/^[\w-]{20,}$/.test(b.placeId)) errors.push(`${at}：placeId 格式不對`);
+        else if (seenPlace.has(b.placeId)) warnings.push(`${at}：與「${seenPlace.get(b.placeId)}」的 placeId 相同，是否為同一間店？`);
+        else seenPlace.set(b.placeId, b.name);
+    }
 
     if (b.rating !== undefined) {
         if (typeof b.rating !== 'number' || b.rating < 0 || b.rating > 5) errors.push(`${at}：rating 須為 0~5 的數字`);

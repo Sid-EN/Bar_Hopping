@@ -379,6 +379,9 @@ const isFriend = b => b.friend || (b.note || '').includes('脆友推薦');
 const hasAward = b => Array.isArray(b.awards) && b.awards.length > 0;
 const cityCount = city => BARS.filter(b => b.city === city).length;
 const mapQuery = b => encodeURIComponent(b.address || `${b.name} ${b.city}${b.district || ''}`);
+// 有地點 ID 就直接開到那間店；Google 找不到這個 ID 時會退回用 query 搜尋
+const mapsUrl = b => `https://www.google.com/maps/search/?api=1&query=${mapQuery(b)}` +
+    (b.placeId ? `&query_place_id=${encodeURIComponent(b.placeId)}` : '');
 const hasGeo = b => typeof b.lat === 'number' && typeof b.lng === 'number';
 
 const priceSymbol = b => b.price
@@ -607,7 +610,7 @@ function renderCard(b, now) {
                 <button class="icon-btn ${isWant(b) ? 'on-want' : ''}" data-act="want" data-key="${k}" title="${isWant(b) ? '移除收藏' : '加入收藏'}" aria-label="收藏">${isWant(b) ? '❤️' : '🤍'}</button>
                 <button class="icon-btn ${isVisited(b) ? 'on-visited' : ''}" data-act="visited" data-key="${k}" title="${isVisited(b) ? '取消已喝過' : '標記已喝過'}" aria-label="已喝過">✓</button>
                 <button class="icon-btn ${inRoute(b) ? 'on-route' : ''}" data-act="route" data-key="${k}" title="${inRoute(b) ? '從今晚路線移除' : '加入今晚路線'}" aria-label="加入路線">🍺</button>
-                <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=${mapQuery(b)}" target="_blank" rel="noopener">🗺️ 導航</a>
+                <a class="btn btn-ghost" href="${mapsUrl(b)}" target="_blank" rel="noopener">🗺️ 導航</a>
             </div>
         </div>`;
 }
@@ -681,7 +684,7 @@ function openDetail(id) {
         <iframe class="modal-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
                 title="${esc(b.name)} 地圖" src="https://maps.google.com/maps?q=${mapQuery(b)}&z=16&output=embed"></iframe>
         <div class="modal-actions">
-            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${mapQuery(b)}" target="_blank" rel="noopener">🗺️ 在 Google Maps 開啟</a>
+            <a class="btn" href="${mapsUrl(b)}" target="_blank" rel="noopener">🗺️ 在 Google Maps 開啟</a>
             ${b.phone ? `<a class="btn btn-ghost" href="tel:${esc(b.phone.replace(/[^0-9+]/g, ''))}">☎️ 撥打電話</a>` : ''}
             <button class="btn btn-ghost" data-act="card" data-id="${b._id}">🖼️ 產生分享圖</button>
             <button class="btn btn-ghost" data-act="edit" data-id="${b._id}">✏️ 編輯資料</button>
@@ -923,7 +926,7 @@ const VALID_TYPES = ['經典', '特調', '經典特調', '啤酒'];
 const VALID_PURPOSES = ['一個人', '聚會', '聚會或一個人'];
 // data.js 的欄位順序。寫回時照這個順序輸出，表單也只處理這些欄位
 const BAR_KEYS = ['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'price', 'budget',
-                  'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
+                  'address', 'phone', 'hours', 'lat', 'lng', 'placeId', 'rating', 'ratingCount',
                   'awards', 'special', 'status', 'note'];
 let editingKey = null;          // 正在編輯哪一筆（null = 新增）
 let formSnapshot = '';          // 開啟當下的表單內容，用來判斷有沒有改過
@@ -955,6 +958,8 @@ function readForm() {
     // 表單上沒有的欄位（例如 friend）原樣帶著走，不然編輯一次就不見了
     const prev = byKey[editingKey] || {};
     for (const k of Object.keys(prev)) if (k !== '_id' && !BAR_KEYS.includes(k)) b[k] = prev[k];
+    // 地點 ID 不在表單上。店名、縣市或地址改了，舊的 ID 可能指向別間店，就不帶過去
+    if (prev.placeId && ['name', 'city', 'address'].every(k => prev[k] === b[k])) b.placeId = prev.placeId;
     return b;
 }
 
@@ -2056,7 +2061,8 @@ function renderRoute() {
     const pt = b => hasGeo(b) ? `${b.lat},${b.lng}` : `${b.name} ${b.city}${b.district || ''}`;
     const go = $('routeGo');
     if (bars.length < 2) {
-        go.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(pt(bars[0]))}`;
+        go.href = bars[0].placeId ? mapsUrl(bars[0])
+            : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(pt(bars[0]))}`;
     } else {
         const mid = bars.slice(1, -1).map(pt).join('|');
         go.href = 'https://www.google.com/maps/dir/?api=1' +

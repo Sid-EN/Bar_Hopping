@@ -7,7 +7,7 @@ const path = require('path');
 const DATA_JS = path.join(__dirname, '..', 'data.js');
 
 const KEY_ORDER = ['name', 'city', 'district', 'category', 'type', 'purpose', 'style', 'price', 'budget',
-                   'address', 'phone', 'hours', 'lat', 'lng', 'rating', 'ratingCount',
+                   'address', 'phone', 'hours', 'lat', 'lng', 'placeId', 'rating', 'ratingCount',
                    'awards', 'special', 'status', 'note'];
 
 const barKey = b => `${b.name}|${b.city}`;

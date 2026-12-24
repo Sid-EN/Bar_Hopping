@@ -126,7 +126,7 @@ function boot(url = 'https://example.com/index.html', seed = null) {
         ' handleAction, update, renderRoute, renderList, openList, selectCity, stateToUrl, autoSortRoute,' +
         ' parseHours, openState, selectedTypes, selectedTraits, distanceKm, routeSchedule, yearStats,' +
         ' sinceText, myNote, visitLog, applyTheme, toggleTheme, randomPick, shareCard, lastFiltered,' +
-        ' budgetText, statusText, openForm, closeForm, readForm, validateBar, toDataJsLine, pushToRepo,' +
+        ' budgetText, statusText, openDetail, openForm, closeForm, readForm, validateBar, toDataJsLine, pushToRepo,' +
         ' rebuildBars, refreshForm, renderPreview, validateNow, CITY_ORDER, normName, findDuplicate,' +
         ' insertIntoDataJs, findDuplicateInSource, parseDataJs, b64encode, b64decode,' +
         ' loadGh, saveGh, fillGhForm, saveGhFromForm, formDirty, snapshotForm, applyLocalChange, removeLocal,' +
@@ -1470,6 +1470,17 @@ await step(async () => {
     t('編輯時營業狀態不變', out.status === 'CLOSED_TEMPORARILY', out.status);
     t('編輯時類型不變', out.category === '餐酒館', out.category);
     t('表單沒有的欄位也保留', out.friend === true && /friend: true/.test(T.toDataJsLine(out)));
+    T.closeForm(true);
+
+    // 地點 ID：導航直接開到那間店；改了地址就不能再沿用舊的 ID
+    const p0 = { ...b0, placeId: 'ChIJtest_0000000000000001' };
+    T.applyLocalChange(p0, T.barKey(b0));
+    T.openDetail(T.BARS.findIndex(b => T.barKey(b) === T.barKey(p0)));
+    t('導航帶上地點 ID', /query=[^"]+&(amp;)?query_place_id=ChIJtest_0000000000000001/.test(e.$('modalContent').innerHTML));
+    T.openForm(T.BARS.find(b => T.barKey(b) === T.barKey(p0)));
+    t('沒改地址時保留地點 ID', T.readForm().placeId === p0.placeId);
+    e.$('barForm').elements.address.value = '台北市內湖區金龍路999號';
+    t('改了地址就拿掉地點 ID', T.readForm().placeId === undefined);
     T.closeForm(true);
 
     // 日期用當地時間：台灣早上八點前，用 UTC 會記成前一天

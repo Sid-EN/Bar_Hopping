@@ -1,4 +1,5 @@
 node_modules
 node_modules/
 tools/.api_key
+tools/place_ids_state.json
 package-lock.json

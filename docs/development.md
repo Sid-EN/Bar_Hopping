@@ -8,7 +8,7 @@
 
 ```bash
 npm install       # 只有測試需要 jsdom
-npm test          # 資料校驗 + 功能測試 + PWA 檢查
+npm test          # 資料校驗 + 功能測試 + PWA 檢查 + 地點 ID 工具
 npm run validate  # 只跑資料校驗，不需要任何套件
 ```
 

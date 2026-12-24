@@ -14,6 +14,7 @@
 | `node tools/geocode_retry.js` | 查無的店換幾種寫法再試 | 是 | 否 |
 | `node tools/geocode_verify.js` | 找出並清掉配錯的座標（`--dry-run` 只列出） | 否 | 否 |
 | `node tools/fetch_stations.js` | 重新產生捷運站資料 `stations.js` | 是 | 否 |
+| `node tools/place_ids.js` | 查 Google 地圖的地點 ID，讓「導航」直接開到正確的店 | 是 | **要** |
 | `node tools/enrich.js` | 用 Google Places API 補評分、地址、時間、歇業狀態 | 是 | **要** |
 
 共用模組：`data_io.js`（讀寫 `data.js`）、`geo_match.js`（判斷座標有沒有配對到正確的店）。
@@ -25,6 +26,31 @@ Nominatim 查店名常會配到別的地方（Kitty Taipei → Hello Kitty 餐�
 對不上就當作查無。標錯位置比沒有位置更糟。
 
 人工確認過的座標直接寫在 `data.js`，不會出現在 `geocode_cache.json`，工具也不會動它。
+
+## place_ids.js：讓導航直接開到正確的店
+
+「導航」原本是拿地址去搜尋，同一個門牌有好幾家店時不一定會開到對的那間。
+存了 Google 的地點 ID（`placeId`）之後，會直接開到那間店的頁面，看得到最新的電話、營業時間和評分。
+
+```bash
+node tools/place_ids.js --set-key     # 貼上金鑰，存成 tools/.api_key（不會上傳到 GitHub）
+node tools/place_ids.js --dry-run     # 只看還剩幾間、這個月還能查幾次
+node tools/place_ids.js --limit=20    # 先查 20 間試試
+node tools/place_ids.js               # 查完剩下的
+```
+
+- **費用**：只要求 Text Search Pro 等級以下的欄位，每月免費 5,000 次
+  （[定價表](https://developers.google.com/maps/billing-and-pricing/pricing)，2026-12 查閱）。
+  工具一個月最多查 4,500 次，次數記在 `tools/place_ids_state.json`。
+  它只算得到自己查的次數，同一個 Google 帳號有別的用途，或刪掉這個檔案，就會算不準，
+  所以 Google Cloud 那邊也要設每日配額
+- **存什麼**：只存地點 ID。回傳的店名、地址只在記憶體裡拿來核對
+- **怎麼核對**：門牌和店名都對得上，或店名幾乎相同而且距離在 300 公尺內，才會存。其餘只列出來。
+  店名寫法差比較多的也會列出來，請看一下是不是同一間
+- 對不上的店不會每次重查。想重查，把它從 `place_ids_state.json` 的 `checked` 刪掉
+- 在網頁上改了店名、縣市或地址，舊的地點 ID 會自動拿掉
+
+金鑰的申請方式見下一節，請限制只能呼叫 Places API (New)。
 
 ## enrich.js：用 Google 官方資料補齊
 

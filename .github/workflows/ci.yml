@@ -36,3 +36,6 @@ jobs:
 
       - name: PWA 檢查
         run: node tests/pwa.test.js
+
+      - name: 地點 ID 工具測試
+        run: node tests/place_ids.test.js

@@ -54,4 +54,4 @@ function mismatch(bar, matched) {
   return norm(matched).includes(road) ? null : '路名不符';
 }
 
-module.exports = { mismatch, roadOf, isSamePlace, norm };
+module.exports = { mismatch, roadOf, isSamePlace, norm, words };

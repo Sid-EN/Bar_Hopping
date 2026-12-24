@@ -75,4 +75,4 @@
 |---|---|
 | 瀏覽 | 近兩年的 Chrome、Edge、Safari、Firefox；離線功能需要 HTTPS |
 | 開發與測試 | Node.js 22.22.2 以上、jsdom 30（唯一的 npm 套件，僅測試使用） |
-| 資料工具 | Node.js；只有 `tools/enrich.js` 需要 Google Places API 金鑰 |
+| 資料工具 | Node.js；只有 `tools/place_ids.js` 與 `tools/enrich.js` 需要 Google Places API 金鑰 |

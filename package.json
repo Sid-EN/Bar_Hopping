@@ -1,13 +1,14 @@
 {
   "name": "taiwan-bar-bible",
-  "version": "3.11.0",
+  "version": "3.12.0",
   "description": "全台知名酒吧查找指南",
   "private": true,
   "scripts": {
-    "test": "node tests/validate-data.js && node tests/app.test.js && node tests/pwa.test.js",
+    "test": "node tests/validate-data.js && node tests/app.test.js && node tests/pwa.test.js && node tests/place_ids.test.js",
     "validate": "node tests/validate-data.js",
     "missing": "node tools/report_missing.js",
     "geocode": "node tools/geocode.js",
+    "place-ids": "node tools/place_ids.js",
     "enrich": "node tools/enrich.js"
   },
   "engines": {
